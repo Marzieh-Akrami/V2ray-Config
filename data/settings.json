@@ -35,7 +35,7 @@
       "http://www.gstatic.com/generate_204"
     ]
   },
-  "protocols": ["vless"],
+  "protocols": ["ss", "vmess", "trojan", "vless"],
   "protocol_order": ["ss", "vmess", "trojan", "vless"],
   "base64_links": [],
   "text_links": [],
