@@ -61,48 +61,754 @@ dns:
 
 proxies:
   - name: "🇯🇵_1"
-    type: vless
-    server: "103.137.215.121"
-    port: 443
-    uuid: "7d68db13-75fc-4b2f-a2c6-e4923dc3d308"
+    type: ss
+    server: "47.91.2.13"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "safari"
-    reality-opts:
-      public-key: "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA"
-      short-id: "9de0781494911ff3"
-    flow: "xtls-rprx-vision"
   - name: "🇯🇵_2"
-    type: vless
-    server: "140.238.55.215"
-    port: 46935
-    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    type: ss
+    server: "47.91.15.175"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "yahoo.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
-      short-id: "e582410c5e3ccd68"
-    flow: "xtls-rprx-vision"
   - name: "🇯🇵_3"
-    type: vless
-    server: "82.47.148.34"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    type: ss
+    server: "47.245.54.15"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_4"
+    type: ss
+    server: "8.216.9.15"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_5"
+    type: ss
+    server: "47.91.18.202"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_6"
+    type: ss
+    server: "8.216.8.135"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_7"
+    type: ss
+    server: "8.209.221.90"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_8"
+    type: ss
+    server: "47.91.29.60"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_9"
+    type: ss
+    server: "8.216.16.102"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_10"
+    type: ss
+    server: "8.216.18.139"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_11"
+    type: ss
+    server: "47.91.16.50"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_12"
+    type: ss
+    server: "8.216.14.94"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_13"
+    type: ss
+    server: "47.245.32.129"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_14"
+    type: ss
+    server: "8.216.9.217"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_15"
+    type: ss
+    server: "8.216.17.52"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_16"
+    type: ss
+    server: "8.209.196.11"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_17"
+    type: ss
+    server: "47.74.9.21"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_18"
+    type: ss
+    server: "8.209.236.2"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_19"
+    type: ss
+    server: "47.74.40.243"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_20"
+    type: ss
+    server: "8.216.5.230"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_21"
+    type: ss
+    server: "8.216.17.86"
+    port: 6666
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_22"
+    type: ss
+    server: "8.211.130.59"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_23"
+    type: ss
+    server: "8.216.11.25"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_24"
+    type: ss
+    server: "104.105.137.70"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "l687GgWVkR2hOKCmp799zA"
+    udp: true
+  - name: "🇯🇵_25"
+    type: ss
+    server: "8.209.253.213"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_26"
+    type: ss
+    server: "8.216.6.19"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_27"
+    type: ss
+    server: "jp.sth-outline.giize.com"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "l687GgWVkR2hOKCmp799zA"
+    udp: true
+  - name: "🇯🇵_28"
+    type: ss
+    server: "8.211.129.80"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_29"
+    type: ss
+    server: "8.209.221.183"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_30"
+    type: ss
+    server: "8.216.17.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_31"
+    type: ss
+    server: "8.216.1.127"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_32"
+    type: ss
+    server: "8.216.15.30"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_33"
+    type: ss
+    server: "8.216.9.41"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_34"
+    type: ss
+    server: "47.74.41.139"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_35"
+    type: ss
+    server: "8.216.5.89"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_36"
+    type: ss
+    server: "47.74.17.125"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_37"
+    type: ss
+    server: "163.8.44.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵_38"
+    type: ss
+    server: "8.209.249.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_39"
+    type: ss
+    server: "8.209.198.176"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_40"
+    type: ss
+    server: "8.216.3.83"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_41"
+    type: ss
+    server: "8.216.10.204"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_42"
+    type: ss
+    server: "8.211.131.30"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_43"
+    type: ss
+    server: "8.216.15.46"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_44"
+    type: ss
+    server: "8.216.4.158"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_45"
+    type: ss
+    server: "8.216.18.167"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_46"
+    type: ss
+    server: "8.209.236.164"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_47"
+    type: ss
+    server: "163.8.44.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵_48"
+    type: ss
+    server: "47.74.18.249"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_49"
+    type: ss
+    server: "47.91.31.150"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_50"
+    type: ss
+    server: "84.247.155.196"
+    port: 80
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵_51"
+    type: ss
+    server: "8.216.18.170"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_52"
+    type: ss
+    server: "8.216.18.189"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_53"
+    type: ss
+    server: "47.74.0.207"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_54"
+    type: ss
+    server: "84.247.155.196"
+    port: 80
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵_55"
+    type: ss
+    server: "8.216.9.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_56"
+    type: ss
+    server: "8.216.8.176"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_57"
+    type: ss
+    server: "8.216.14.14"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_58"
+    type: ss
+    server: "8.216.0.168"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_59"
+    type: ss
+    server: "84.247.155.196"
+    port: 443
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "🇯🇵_60"
+    type: ss
+    server: "8.211.174.60"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_61"
+    type: ss
+    server: "47.74.27.11"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_62"
+    type: ss
+    server: "163.8.44.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵_63"
+    type: ss
+    server: "8.211.154.126"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_64"
+    type: ss
+    server: "8.216.9.142"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_65"
+    type: ss
+    server: "8.209.245.25"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_66"
+    type: ss
+    server: "47.245.40.193"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_67"
+    type: ss
+    server: "8.216.9.42"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_68"
+    type: ss
+    server: "8.216.6.223"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_69"
+    type: ss
+    server: "8.209.197.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_70"
+    type: ss
+    server: "8.216.7.48"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_71"
+    type: ss
+    server: "8.216.4.146"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_72"
+    type: ss
+    server: "8.216.3.160"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_73"
+    type: ss
+    server: "47.245.42.226"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_74"
+    type: ss
+    server: "47.74.24.29"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_75"
+    type: ss
+    server: "8.216.16.98"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_76"
+    type: ss
+    server: "163.8.44.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇯🇵_77"
+    type: ss
+    server: "8.211.174.191"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_78"
+    type: ss
+    server: "8.211.128.146"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_79"
+    type: ss
+    server: "47.74.40.77"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_80"
+    type: ss
+    server: "8.216.9.154"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_81"
+    type: ss
+    server: "8.216.18.173"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_82"
+    type: ss
+    server: "8.216.8.0"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_83"
+    type: ss
+    server: "8.216.7.10"
+    port: 6666
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_84"
+    type: ss
+    server: "8.216.8.185"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_85"
+    type: ss
+    server: "8.211.132.94"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_86"
+    type: ss
+    server: "47.91.15.111"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵_87"
+    type: vmess
+    server: "172.111.146.64"
+    port: 80
+    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vmess/"
+      headers:
+        Host: "zoom.us"
+  - name: "🇯🇵_88"
+    type: vmess
+    server: "82.47.148.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_4"
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_89"
+    type: vmess
+    server: "82.47.148.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_90"
+    type: vmess
+    server: "82.47.148.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_91"
+    type: vmess
+    server: "82.47.148.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_92"
+    type: vmess
+    server: "163.8.44.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_93"
+    type: vmess
+    server: "82.47.148.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_94"
+    type: vmess
+    server: "82.47.148.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇯🇵_95"
+    type: trojan
+    server: "64.176.36.61"
+    port: 443
+    password: "8r<[9'l6hAO#8ZQi"
+    sni: "64.176.36.61"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_96"
+    type: trojan
+    server: "kuame.missionsec.us"
+    port: 443
+    password: "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"
+    sni: "kuame.missionsec.us"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_97"
+    type: trojan
+    server: "logical-kodiak.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "logical-kodiak.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_98"
+    type: trojan
+    server: "138.2.23.80"
+    port: 21044
+    password: "8r<[9'l6hAO#8ZQi"
+    sni: "Koma-YT.PAGeS.Dev"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_99"
+    type: trojan
+    server: "official.tokyometropolis.kherson.ua"
+    port: 2053
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.tokyometropolis.kherson.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_100"
+    type: trojan
+    server: "official.tokyometropolis.odesa.ua"
+    port: 2053
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.tokyometropolis.odesa.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_101"
+    type: trojan
+    server: "94.177.131.173"
+    port: 443
+    password: "UX82473651"
+    sni: "logical-kodiak.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵_102"
     type: vless
     server: "158.101.151.157"
     port: 443
@@ -116,76 +822,21 @@ proxies:
       public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
       short-id: "684c7531e599dec0"
     flow: "xtls-rprx-vision"
-  - name: "🇯🇵_5"
+  - name: "🇯🇵_103"
     type: vless
-    server: "82.41.50.104"
-    port: 20057
-    uuid: "c597ad5d-e376-4681-9d5e-8210cdd0f59e"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "aws.amazon.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4"
-      short-id: "46e3b75cd192562a"
-  - name: "🇯🇵_6"
-    type: vless
-    server: "23.175.24.62"
+    server: "31.76.91.98"
     port: 443
-    uuid: "f0c9d84f-f740-4652-9ebb-d9dcca00c69f"
+    uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.apple.com"
+    servername: "fuji.etherhub.cc"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU"
-      short-id: "a63367d06006b716"
+      public-key: "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg"
+      short-id: "bd6f67b6b2152b45"
     flow: "xtls-rprx-vision"
-  - name: "🇯🇵_7"
-    type: vless
-    server: "82.47.148.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_8"
-    type: vless
-    server: "177.3.88.104"
-    port: 46977
-    uuid: "5ace207a-c6e5-4d76-9341-c0726e628fe1"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.amazon.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0"
-      short-id: ""
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_9"
-    type: vless
-    server: "23.175.24.78"
-    port: 443
-    uuid: "a725456f-d38d-40f7-933b-eb477a25731e"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE"
-      short-id: "24a3286fe092a0c5"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵_10"
+  - name: "🇯🇵_104"
     type: vless
     server: "82.47.148.16"
     port: 52014
@@ -199,21 +850,20 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇯🇵_11"
+  - name: "🇯🇵_105"
     type: vless
-    server: "82.47.148.25"
+    server: "82.47.148.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇯🇵_12"
+  - name: "🇯🇵_106"
     type: vless
     server: "38.207.136.179"
     port: 443
@@ -227,19 +877,101 @@ proxies:
       public-key: "qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co"
       short-id: "e60808a5876b245d"
     flow: "xtls-rprx-vision"
-  - name: "🇯🇵_13"
+  - name: "🇯🇵_107"
     type: vless
-    server: "31.76.91.98"
-    port: 443
-    uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
+    server: "82.47.148.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "fuji.etherhub.cc"
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg"
-      short-id: "bd6f67b6b2152b45"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_108"
+    type: vless
+    server: "177.3.88.104"
+    port: 46977
+    uuid: "5ace207a-c6e5-4d76-9341-c0726e628fe1"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.amazon.com"
+    reality-opts:
+      public-key: "RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_109"
+    type: vless
+    server: "82.41.50.104"
+    port: 20057
+    uuid: "c597ad5d-e376-4681-9d5e-8210cdd0f59e"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "aws.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4"
+      short-id: "46e3b75cd192562a"
+  - name: "🇯🇵_110"
+    type: vless
+    server: "103.137.215.121"
+    port: 443
+    uuid: "7d68db13-75fc-4b2f-a2c6-e4923dc3d308"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA"
+      short-id: "9de0781494911ff3"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_111"
+    type: vless
+    server: "82.47.148.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_112"
+    type: vless
+    server: "140.238.55.215"
+    port: 46935
+    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
+      short-id: "e582410c5e3ccd68"
+    flow: "xtls-rprx-vision"
+  - name: "🇯🇵_113"
+    type: vless
+    server: "116.206.93.33"
+    port: 443
+    uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI"
+      short-id: "9b395e284c122848"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -270,6 +1002,106 @@ proxy-groups:
       - "🇯🇵_11"
       - "🇯🇵_12"
       - "🇯🇵_13"
+      - "🇯🇵_14"
+      - "🇯🇵_15"
+      - "🇯🇵_16"
+      - "🇯🇵_17"
+      - "🇯🇵_18"
+      - "🇯🇵_19"
+      - "🇯🇵_20"
+      - "🇯🇵_21"
+      - "🇯🇵_22"
+      - "🇯🇵_23"
+      - "🇯🇵_24"
+      - "🇯🇵_25"
+      - "🇯🇵_26"
+      - "🇯🇵_27"
+      - "🇯🇵_28"
+      - "🇯🇵_29"
+      - "🇯🇵_30"
+      - "🇯🇵_31"
+      - "🇯🇵_32"
+      - "🇯🇵_33"
+      - "🇯🇵_34"
+      - "🇯🇵_35"
+      - "🇯🇵_36"
+      - "🇯🇵_37"
+      - "🇯🇵_38"
+      - "🇯🇵_39"
+      - "🇯🇵_40"
+      - "🇯🇵_41"
+      - "🇯🇵_42"
+      - "🇯🇵_43"
+      - "🇯🇵_44"
+      - "🇯🇵_45"
+      - "🇯🇵_46"
+      - "🇯🇵_47"
+      - "🇯🇵_48"
+      - "🇯🇵_49"
+      - "🇯🇵_50"
+      - "🇯🇵_51"
+      - "🇯🇵_52"
+      - "🇯🇵_53"
+      - "🇯🇵_54"
+      - "🇯🇵_55"
+      - "🇯🇵_56"
+      - "🇯🇵_57"
+      - "🇯🇵_58"
+      - "🇯🇵_59"
+      - "🇯🇵_60"
+      - "🇯🇵_61"
+      - "🇯🇵_62"
+      - "🇯🇵_63"
+      - "🇯🇵_64"
+      - "🇯🇵_65"
+      - "🇯🇵_66"
+      - "🇯🇵_67"
+      - "🇯🇵_68"
+      - "🇯🇵_69"
+      - "🇯🇵_70"
+      - "🇯🇵_71"
+      - "🇯🇵_72"
+      - "🇯🇵_73"
+      - "🇯🇵_74"
+      - "🇯🇵_75"
+      - "🇯🇵_76"
+      - "🇯🇵_77"
+      - "🇯🇵_78"
+      - "🇯🇵_79"
+      - "🇯🇵_80"
+      - "🇯🇵_81"
+      - "🇯🇵_82"
+      - "🇯🇵_83"
+      - "🇯🇵_84"
+      - "🇯🇵_85"
+      - "🇯🇵_86"
+      - "🇯🇵_87"
+      - "🇯🇵_88"
+      - "🇯🇵_89"
+      - "🇯🇵_90"
+      - "🇯🇵_91"
+      - "🇯🇵_92"
+      - "🇯🇵_93"
+      - "🇯🇵_94"
+      - "🇯🇵_95"
+      - "🇯🇵_96"
+      - "🇯🇵_97"
+      - "🇯🇵_98"
+      - "🇯🇵_99"
+      - "🇯🇵_100"
+      - "🇯🇵_101"
+      - "🇯🇵_102"
+      - "🇯🇵_103"
+      - "🇯🇵_104"
+      - "🇯🇵_105"
+      - "🇯🇵_106"
+      - "🇯🇵_107"
+      - "🇯🇵_108"
+      - "🇯🇵_109"
+      - "🇯🇵_110"
+      - "🇯🇵_111"
+      - "🇯🇵_112"
+      - "🇯🇵_113"
 
 
   - name: "Load Balance"
@@ -291,6 +1123,106 @@ proxy-groups:
       - "🇯🇵_11"
       - "🇯🇵_12"
       - "🇯🇵_13"
+      - "🇯🇵_14"
+      - "🇯🇵_15"
+      - "🇯🇵_16"
+      - "🇯🇵_17"
+      - "🇯🇵_18"
+      - "🇯🇵_19"
+      - "🇯🇵_20"
+      - "🇯🇵_21"
+      - "🇯🇵_22"
+      - "🇯🇵_23"
+      - "🇯🇵_24"
+      - "🇯🇵_25"
+      - "🇯🇵_26"
+      - "🇯🇵_27"
+      - "🇯🇵_28"
+      - "🇯🇵_29"
+      - "🇯🇵_30"
+      - "🇯🇵_31"
+      - "🇯🇵_32"
+      - "🇯🇵_33"
+      - "🇯🇵_34"
+      - "🇯🇵_35"
+      - "🇯🇵_36"
+      - "🇯🇵_37"
+      - "🇯🇵_38"
+      - "🇯🇵_39"
+      - "🇯🇵_40"
+      - "🇯🇵_41"
+      - "🇯🇵_42"
+      - "🇯🇵_43"
+      - "🇯🇵_44"
+      - "🇯🇵_45"
+      - "🇯🇵_46"
+      - "🇯🇵_47"
+      - "🇯🇵_48"
+      - "🇯🇵_49"
+      - "🇯🇵_50"
+      - "🇯🇵_51"
+      - "🇯🇵_52"
+      - "🇯🇵_53"
+      - "🇯🇵_54"
+      - "🇯🇵_55"
+      - "🇯🇵_56"
+      - "🇯🇵_57"
+      - "🇯🇵_58"
+      - "🇯🇵_59"
+      - "🇯🇵_60"
+      - "🇯🇵_61"
+      - "🇯🇵_62"
+      - "🇯🇵_63"
+      - "🇯🇵_64"
+      - "🇯🇵_65"
+      - "🇯🇵_66"
+      - "🇯🇵_67"
+      - "🇯🇵_68"
+      - "🇯🇵_69"
+      - "🇯🇵_70"
+      - "🇯🇵_71"
+      - "🇯🇵_72"
+      - "🇯🇵_73"
+      - "🇯🇵_74"
+      - "🇯🇵_75"
+      - "🇯🇵_76"
+      - "🇯🇵_77"
+      - "🇯🇵_78"
+      - "🇯🇵_79"
+      - "🇯🇵_80"
+      - "🇯🇵_81"
+      - "🇯🇵_82"
+      - "🇯🇵_83"
+      - "🇯🇵_84"
+      - "🇯🇵_85"
+      - "🇯🇵_86"
+      - "🇯🇵_87"
+      - "🇯🇵_88"
+      - "🇯🇵_89"
+      - "🇯🇵_90"
+      - "🇯🇵_91"
+      - "🇯🇵_92"
+      - "🇯🇵_93"
+      - "🇯🇵_94"
+      - "🇯🇵_95"
+      - "🇯🇵_96"
+      - "🇯🇵_97"
+      - "🇯🇵_98"
+      - "🇯🇵_99"
+      - "🇯🇵_100"
+      - "🇯🇵_101"
+      - "🇯🇵_102"
+      - "🇯🇵_103"
+      - "🇯🇵_104"
+      - "🇯🇵_105"
+      - "🇯🇵_106"
+      - "🇯🇵_107"
+      - "🇯🇵_108"
+      - "🇯🇵_109"
+      - "🇯🇵_110"
+      - "🇯🇵_111"
+      - "🇯🇵_112"
+      - "🇯🇵_113"
 
 rules:
   - MATCH,PROXY

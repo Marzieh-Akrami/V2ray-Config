@@ -61,6 +61,35 @@ dns:
 
 proxies:
   - name: "🇮🇩_1"
+    type: ss
+    server: "87.229.48.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇩_2"
+    type: vmess
+    server: "87.229.48.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇮🇩_3"
+    type: vmess
+    server: "87.229.48.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇮🇩_4"
     type: vless
     server: "87.229.48.7"
     port: 52014
@@ -91,6 +120,9 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇮🇩_1"
+      - "🇮🇩_2"
+      - "🇮🇩_3"
+      - "🇮🇩_4"
 
 
   - name: "Load Balance"
@@ -100,6 +132,9 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇮🇩_1"
+      - "🇮🇩_2"
+      - "🇮🇩_3"
+      - "🇮🇩_4"
 
 rules:
   - MATCH,PROXY

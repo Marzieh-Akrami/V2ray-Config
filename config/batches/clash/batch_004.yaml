@@ -1,0 +1,6038 @@
+name: "Standard"
+mixed-port: 7890
+socks-port: 7891
+port: 7892
+allow-lan: true
+bind-address: '*'
+mode: global
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+external-ui: ui
+secret: ""
+unified-delay: true
+tcp-concurrent: true
+global-client-fingerprint: chrome
+find-process-mode: strict
+keep-alive-interval: 15
+
+fragment:
+  enable: true
+  size: "5-40"
+  sleep: "1-2"
+
+ttl: 5
+
+profile:
+  store-selected: true
+  store-fake-ip: false
+
+dns:
+  enable: true
+  ipv6: false
+  listen: 0.0.0.0:5353
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - '*.local'
+    - '*.lan'
+    - '*.localhost'
+    - '+.stun.*.*'
+    - '+.stun.*.*.*'
+    - 'time.*'
+    - 'time.*.com'
+    - 'connectivitycheck.gstatic.com'
+    - 'detectportal.firefox.com'
+    - 'captive.apple.com'
+    - 'www.msftncsi.com'
+    - 'cp.cloudflare.com'
+  default-nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+  nameserver:
+    - 1.1.1.1
+    - 1.0.0.1
+    - 8.8.8.8
+    - 8.8.4.4
+    - 9.9.9.9
+    - 149.112.112.112
+    - 208.67.222.222
+    - 208.67.220.220
+
+proxies:
+  - name: "@DeltaKroneckerGithub_3249"
+    type: vless
+    server: "104.21.6.186"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_663"
+    type: ss
+    server: "82.38.31.205"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "@DeltaKroneckerGithub_3017"
+    type: vless
+    server: "79.127.248.75"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3085"
+    type: vless
+    server: "179.254.94.184"
+    port: 443
+    uuid: "2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.bing.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc"
+      short-id: "e6052385636f0700"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3191"
+    type: vless
+    server: "23.175.24.80"
+    port: 443
+    uuid: "1666cdd5-b83f-4dfd-bc46-3af4325e5d87"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE"
+      short-id: "9c29d5bf24cadfba"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1513"
+    type: vmess
+    server: "185.242.5.234"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2627"
+    type: vless
+    server: "87.83.235.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2012"
+    type: vmess
+    server: "178.93.212.98"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2666"
+    type: vless
+    server: "179.253.160.51"
+    port: 8443
+    uuid: "5cddd303-5908-4838-b90f-edc5044ff969"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "nl20.zelviroi.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE"
+      short-id: "d81829213f791f06"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2788"
+    type: vless
+    server: "104.16.80.73"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_1786"
+    type: vmess
+    server: "142.202.49.106"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2897"
+    type: vless
+    server: "48.102.167.68"
+    port: 443
+    uuid: "9f6cb107-93db-4b1a-baf8-8b557d9f0921"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.asus.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8"
+      short-id: "b79e34c67850ba15"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3084"
+    type: vless
+    server: "173.232.186.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3260"
+    type: vless
+    server: "195.123.226.21"
+    port: 443
+    uuid: "6589c320-db68-43cd-a273-b46299bab355"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "gateway.icloud.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo"
+      short-id: "77bb0d07bddbc832"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2876"
+    type: vless
+    server: "50.7.115.37"
+    port: 443
+    uuid: "202cabf5-3b83-4a32-8d8a-c675f63d5037"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "donaugrid.top"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1994"
+    type: vmess
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "154.47.19.225"
+  - name: "@DeltaKroneckerGithub_480"
+    type: ss
+    server: "31.56.102.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_501"
+    type: ss
+    server: "79.110.53.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_514"
+    type: ss
+    server: "82.38.31.162"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "oZIoA69Q8yhcQV8ka3Pa3A"
+    udp: true
+  - name: "@DeltaKroneckerGithub_159"
+    type: ss
+    server: "40.27.216.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1267"
+    type: ss
+    server: "149.7.16.32"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1354"
+    type: ss
+    server: "82.47.142.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1522"
+    type: vmess
+    server: "68.67.199.141"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2664"
+    type: vless
+    server: "31.76.91.98"
+    port: 443
+    uuid: "7072eeba-94fd-4fb3-92f2-a4506dd84cd8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fuji.etherhub.cc"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg"
+      short-id: "bd6f67b6b2152b45"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2987"
+    type: vless
+    server: "gormesabzi.jafarghasemiturkk.ir"
+    port: 8080
+    uuid: "1ea86880-a42a-4aa5-a8c7-7365596ce932"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "beta.www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k"
+      short-id: "02b5f434b264"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_500"
+    type: ss
+    server: "216.106.183.140"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2632"
+    type: vless
+    server: "178.83.114.115"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2930"
+    type: vless
+    server: "95.173.217.121"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_860"
+    type: ss
+    server: "172.111.36.3"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_776"
+    type: ss
+    server: "213.176.92.148"
+    port: 40647
+    cipher: "aes-256-gcm"
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1129"
+    type: ss
+    server: "79.127.184.75"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2849"
+    type: vless
+    server: "144.31.171.1"
+    port: 443
+    uuid: "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "pl2.omgcloud.ru"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "@DeltaKroneckerGithub_2823"
+    type: vless
+    server: "4cbbbbt.nl28.kettlemoor.icu"
+    port: 443
+    uuid: "5a193882-3672-41cc-aef9-bb69bf6fa353"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "4cbbbbt.nl28.kettlemoor.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
+      short-id: "fa70d1e471ada5da"
+  - name: "@DeltaKroneckerGithub_1625"
+    type: vmess
+    server: "178.208.186.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2497"
+    type: vless
+    server: "176.116.32.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_194"
+    type: ss
+    server: "169.150.221.193"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3155"
+    type: vless
+    server: "178.83.114.88"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1915"
+    type: vmess
+    server: "217.119.143.8"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3009"
+    type: vless
+    server: "185.164.175.97"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_920"
+    type: ss
+    server: "142.202.51.12"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3018"
+    type: vless
+    server: "176.126.194.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2653"
+    type: vless
+    server: "68.67.199.214"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_496"
+    type: ss
+    server: "67.220.73.247"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "DGjtV63aPW3E"
+    udp: true
+  - name: "@DeltaKroneckerGithub_516"
+    type: ss
+    server: "172.111.36.105"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1809"
+    type: vmess
+    server: "69.33.238.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1067"
+    type: ss
+    server: "217.217.207.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3092"
+    type: vless
+    server: "87.86.210.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_21"
+    type: ss
+    server: "23.154.136.167"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_145"
+    type: ss
+    server: "216.106.182.141"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1451"
+    type: ss
+    server: "172.111.36.238"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1837"
+    type: vmess
+    server: "176.126.192.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1278"
+    type: ss
+    server: "8.209.197.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2210"
+    type: vmess
+    server: "202.50.253.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_757"
+    type: ss
+    server: "178.93.212.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2318"
+    type: vmess
+    server: "leviko-tj4084.shopingggg.ir"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1088"
+    type: ss
+    server: "216.152.149.158"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2221"
+    type: vmess
+    server: "178.93.212.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1412"
+    type: ss
+    server: "172.111.38.114"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1221"
+    type: ss
+    server: "178.93.212.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_367"
+    type: ss
+    server: "142.202.49.105"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_457"
+    type: ss
+    server: "216.122.186.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_268"
+    type: ss
+    server: "40.27.216.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1004"
+    type: ss
+    server: "172.99.190.13"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3160"
+    type: vless
+    server: "23.144.124.76"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+  - name: "@DeltaKroneckerGithub_3150"
+    type: vless
+    server: "38.145.220.193"
+    port: 443
+    uuid: "07a4351f-f5c8-4739-b70a-f76c08c9c9a0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY"
+      short-id: "446efed1ff571486"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_713"
+    type: ss
+    server: "23.166.88.147"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_279"
+    type: ss
+    server: "79.176.255.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2082"
+    type: vmess
+    server: "169.197.141.27"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2508"
+    type: vless
+    server: "38.86.135.125"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_247"
+    type: ss
+    server: "158.173.196.82"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_179"
+    type: ss
+    server: "176.116.32.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3244"
+    type: vless
+    server: "lists.soloramtin.cyou"
+    port: 443
+    uuid: "67eb6b17-7797-4ded-bf52-423c4c5f6cbd"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.foxsports.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY"
+      short-id: "91af08b1ce1f"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1594"
+    type: vmess
+    server: "40.27.216.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1991"
+    type: vmess
+    server: "38.64.138.196"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2777"
+    type: vless
+    server: "216.106.183.189"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_813"
+    type: ss
+    server: "31.56.102.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2703"
+    type: vless
+    server: "45.86.61.133"
+    port: 443
+    uuid: "e2f3ddd0-10f1-421f-b684-4c943986da65"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "deepl.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs"
+      short-id: "15affa0af66dfc79"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2000"
+    type: vmess
+    server: "v2ray1.dozapp.xyz"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_206"
+    type: ss
+    server: "8.216.9.217"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2863"
+    type: vless
+    server: "9.247.23.209"
+    port: 443
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "mother-earth.fyi"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1725"
+    type: vmess
+    server: "82.47.148.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3180"
+    type: vless
+    server: "45.43.206.124"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_313"
+    type: ss
+    server: "82.153.62.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_463"
+    type: ss
+    server: "8.216.11.25"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2417"
+    type: trojan
+    server: "216.152.155.158"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "resources.nextjobopportunityandclaimyouridealrole.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_542"
+    type: ss
+    server: "149.7.16.122"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2772"
+    type: vless
+    server: "172.64.146.66"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_2841"
+    type: vless
+    server: "48.102.204.17"
+    port: 2083
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.amd.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "YgWl7PTPUyepnWLa9bAy7P5KJP2aAqhBZ8btviIqFEY"
+      short-id: "28dc0db9e90f71b4"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1687"
+    type: vmess
+    server: "147.90.31.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_116"
+    type: ss
+    server: "151.241.36.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_897"
+    type: ss
+    server: "172.111.36.156"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1616"
+    type: vmess
+    server: "87.249.134.168"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_790"
+    type: ss
+    server: "167.17.69.231"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2888"
+    type: vless
+    server: "153.56.229.45"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "db66aft.ch1.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY"
+      short-id: "8e80a263986b5eac"
+  - name: "@DeltaKroneckerGithub_1877"
+    type: vmess
+    server: "185.164.175.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1181"
+    type: ss
+    server: "151.242.31.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1511"
+    type: vmess
+    server: "64.204.147.132"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1978"
+    type: vmess
+    server: "178.83.114.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2824"
+    type: vless
+    server: "45.144.112.55"
+    port: 443
+    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
+      short-id: "c39cc7310a"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1840"
+    type: vmess
+    server: "120.48.133.162"
+    port: 10086
+    uuid: "c2739007-0b45-4799-8c8f-63265965d926"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_1875"
+    type: vmess
+    server: "45.43.206.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2840"
+    type: vless
+    server: "82.24.154.159"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "62901fg.se1.tidalnest.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "-9BjhPAeRI9jVCSDQ_R0ZL_TQMqwOymyiWe0mgyH-S4"
+      short-id: "f1ef7dc0c7792a28"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "6017dcf0f4ca"
+  - name: "@DeltaKroneckerGithub_2416"
+    type: trojan
+    server: "logical-kodiak.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "logical-kodiak.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_2486"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "376a3c7f-f765-403d-ab16-b8ff7fed1f1a"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/yay"
+      headers:
+        Host: "d37bawnvqx75hf.cloudfront.net"
+  - name: "@DeltaKroneckerGithub_160"
+    type: ss
+    server: "130.49.189.158"
+    port: 43558
+    cipher: "chacha20-ietf-poly1305"
+    password: "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2818"
+    type: vless
+    server: "104.26.12.54"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_1806"
+    type: vmess
+    server: "82.152.192.50"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2233"
+    type: vmess
+    server: "45.43.206.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1845"
+    type: vmess
+    server: "136.176.200.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1318"
+    type: ss
+    server: "188.208.51.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_499"
+    type: ss
+    server: "151.247.88.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_375"
+    type: ss
+    server: "178.93.212.126"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2360"
+    type: vmess
+    server: "178.83.114.96"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1948"
+    type: vmess
+    server: "87.86.208.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1490"
+    type: vmess
+    server: "38.91.107.49"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1514"
+    type: vmess
+    server: "87.249.134.163"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_695"
+    type: ss
+    server: "185.215.132.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1909"
+    type: vmess
+    server: "38.64.138.6"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1807"
+    type: vmess
+    server: "162.251.62.27"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1073"
+    type: ss
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_426"
+    type: ss
+    server: "82.153.233.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1410"
+    type: ss
+    server: "207.210.125.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2551"
+    type: vless
+    server: "82.22.99.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2812"
+    type: vless
+    server: "104.21.70.21"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    client-fingerprint: "safari"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_1640"
+    type: vmess
+    server: "95.177.87.58"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_182"
+    type: ss
+    server: "199.189.85.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1086"
+    type: ss
+    server: "91.134.82.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3064"
+    type: vless
+    server: "76.9.109.61"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2427"
+    type: trojan
+    server: "liked-doe.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_2439"
+    type: trojan
+    server: "157.254.38.210"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3199"
+    type: vless
+    server: "202.50.253.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1209"
+    type: ss
+    server: "82.153.62.190"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1984"
+    type: vmess
+    server: "68.67.199.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_356"
+    type: ss
+    server: "208.69.78.133"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ncIkubmoDGslAA"
+    udp: true
+  - name: "@DeltaKroneckerGithub_3306"
+    type: vless
+    server: "38.114.121.53"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2355"
+    type: vmess
+    server: "82.153.62.71"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1932"
+    type: vmess
+    server: "188.191.111.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_93"
+    type: ss
+    server: "140.150.199.50"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1766"
+    type: vmess
+    server: "217.79.119.67"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2543"
+    type: vless
+    server: "185.164.175.79"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2053"
+    type: vmess
+    server: "104.16.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2825"
+    type: vless
+    server: "31.59.169.9"
+    port: 8443
+    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "de1.seliora.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8"
+      short-id: "7f3a9c1e5b8d2460"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_982"
+    type: ss
+    server: "162.251.61.218"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2013"
+    type: vmess
+    server: "87.82.61.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2982"
+    type: vless
+    server: "87.82.206.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2737"
+    type: vless
+    server: "ws.holograms.media"
+    port: 443
+    uuid: "14288ba3-e8e7-4287-bd29-992eb1c40958"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ws.holograms.media"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "ws.holograms.media"
+  - name: "@DeltaKroneckerGithub_1198"
+    type: ss
+    server: "216.106.178.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2072"
+    type: vmess
+    server: "178.93.212.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2294"
+    type: vmess
+    server: "45.43.206.170"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3078"
+    type: vless
+    server: "185.176.206.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1146"
+    type: ss
+    server: "169.197.140.157"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_616"
+    type: ss
+    server: "202.50.253.18"
+    port: 2999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_220"
+    type: ss
+    server: "155.117.215.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2680"
+    type: vless
+    server: "82.152.192.85"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2755"
+    type: vless
+    server: "172.64.155.209"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_479"
+    type: ss
+    server: "104.105.137.70"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "l687GgWVkR2hOKCmp799zA"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2796"
+    type: vless
+    server: "47.253.226.114"
+    port: 443
+    uuid: "055a1ce8-2a16-4a0d-a2c2-22826c9b2413"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_386"
+    type: ss
+    server: "92.113.194.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3309"
+    type: vless
+    server: "95.155.131.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_218"
+    type: ss
+    server: "3.248.213.57"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "i+Rqtrc13dE2Zj1pVKhubr5DOCdQmwrf+0lckDsKeWU="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1659"
+    type: vmess
+    server: "45.43.206.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_413"
+    type: ss
+    server: "172.111.36.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_80"
+    type: ss
+    server: "82.152.192.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3170"
+    type: vless
+    server: "82.153.62.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1196"
+    type: ss
+    server: "82.38.31.213"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2988"
+    type: vless
+    server: "45.8.147.155"
+    port: 443
+    uuid: "ea773469-7fe9-42fb-9373-a4587bcd29ed"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.asus.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
+      short-id: "66b0cc1f14a27ff9"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1503"
+    type: vmess
+    server: "38.128.66.119"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2782"
+    type: vless
+    server: "62.93.166.168"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_142"
+    type: ss
+    server: "151.241.36.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2858"
+    type: vless
+    server: "23.154.136.150"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2833"
+    type: vless
+    server: "64.50.179.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1014"
+    type: ss
+    server: "8.216.0.168"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1549"
+    type: vmess
+    server: "185.164.175.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1559"
+    type: vmess
+    server: "176.126.194.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_694"
+    type: ss
+    server: "148.72.132.155"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1141"
+    type: ss
+    server: "82.38.31.219"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2190"
+    type: vmess
+    server: "76.9.109.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2542"
+    type: vless
+    server: "9693b9f980.xorvia.ir"
+    port: 443
+    uuid: "7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "e2wvh8.qevdul.ir"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2855"
+    type: vless
+    server: "207.210.125.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_886"
+    type: ss
+    server: "79.127.184.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2039"
+    type: vmess
+    server: "87.85.245.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2679"
+    type: vless
+    server: "84.75.64.239"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  - name: "@DeltaKroneckerGithub_1459"
+    type: ss
+    server: "8.211.132.94"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1041"
+    type: ss
+    server: "169.197.140.180"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2303"
+    type: vmess
+    server: "95.155.131.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1836"
+    type: vmess
+    server: "82.40.51.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2677"
+    type: vless
+    server: "87.83.1.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3235"
+    type: vless
+    server: "172.64.150.43"
+    port: 2052
+    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/rain1226"
+      headers:
+        Host: "eu02.123450908.xyz"
+  - name: "@DeltaKroneckerGithub_885"
+    type: ss
+    server: "178.92.58.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2622"
+    type: vless
+    server: "82.23.165.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_829"
+    type: ss
+    server: "149.102.239.195"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1670"
+    type: vmess
+    server: "38.91.101.201"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "38.91.101.201"
+  - name: "@DeltaKroneckerGithub_1411"
+    type: ss
+    server: "149.7.16.30"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_906"
+    type: ss
+    server: "93.177.115.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_92"
+    type: ss
+    server: "148.72.132.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1297"
+    type: ss
+    server: "47.245.42.226"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1187"
+    type: ss
+    server: "140.150.199.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2704"
+    type: vless
+    server: "91.107.188.129"
+    port: 2083
+    uuid: "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "site.check-looks.space"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "site.check-looks.space"
+  - name: "@DeltaKroneckerGithub_527"
+    type: ss
+    server: "178.92.58.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_95"
+    type: ss
+    server: "178.92.58.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_233"
+    type: ss
+    server: "149.40.57.134"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1919"
+    type: vmess
+    server: "217.217.212.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2144"
+    type: vmess
+    server: "186.190.215.194"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "186.190.215.194"
+  - name: "@DeltaKroneckerGithub_2682"
+    type: vless
+    server: "67.220.95.205"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3319"
+    type: vless
+    server: "68.67.199.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1286"
+    type: ss
+    server: "155.117.141.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1727"
+    type: vmess
+    server: "178.93.212.186"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1295"
+    type: ss
+    server: "158.173.16.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1589"
+    type: vmess
+    server: "67.220.95.3"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1112"
+    type: ss
+    server: "193.29.139.168"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "QCXDxuDlTTMD7jtgHUjIoj"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1810"
+    type: vmess
+    server: "68.67.199.134"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_486"
+    type: ss
+    server: "38.107.226.37"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1038"
+    type: ss
+    server: "23.166.88.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2056"
+    type: vmess
+    server: "38.64.138.108"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2284"
+    type: vmess
+    server: "169.197.141.95"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1119"
+    type: ss
+    server: "162.251.60.31"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2277"
+    type: vmess
+    server: "38.64.138.173"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1145"
+    type: ss
+    server: "82.153.62.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1813"
+    type: vmess
+    server: "151.247.78.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2765"
+    type: vless
+    server: "leviko-be0574.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2321"
+    type: vmess
+    server: "155.117.215.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2998"
+    type: vless
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1979"
+    type: vmess
+    server: "178.93.212.152"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3193"
+    type: vless
+    server: "104.16.149.244"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_1360"
+    type: ss
+    server: "216.152.149.173"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2347"
+    type: vmess
+    server: "151.245.168.3"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2101"
+    type: vmess
+    server: "176.126.194.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2809"
+    type: vless
+    server: "158.173.199.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1364"
+    type: ss
+    server: "151.242.31.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1921"
+    type: vmess
+    server: "104.24.200.94"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2642"
+    type: vless
+    server: "68.67.199.205"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2673"
+    type: vless
+    server: "a5f590g.nl15.fenwould.pics"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a5f590g.nl15.fenwould.pics"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "929bd1552ca3"
+  - name: "@DeltaKroneckerGithub_1396"
+    type: ss
+    server: "141.164.37.134"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_255"
+    type: ss
+    server: "38.109.228.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2874"
+    type: vless
+    server: "64.204.147.106"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_345"
+    type: ss
+    server: "82.40.51.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3224"
+    type: vless
+    server: "leviko-be5260.shopingggg.ir"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_635"
+    type: ss
+    server: "169.197.141.139"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2198"
+    type: vmess
+    server: "178.83.114.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_666"
+    type: ss
+    server: "151.241.19.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_50"
+    type: ss
+    server: "216.106.178.238"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1525"
+    type: vmess
+    server: "178.83.114.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1167"
+    type: ss
+    server: "40.27.216.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2596"
+    type: vless
+    server: "45.43.206.115"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_634"
+    type: ss
+    server: "82.153.62.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1712"
+    type: vmess
+    server: "185.222.203.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_849"
+    type: ss
+    server: "news.bushyjenz.cyou"
+    port: 42878
+    cipher: "chacha20-ietf-poly1305"
+    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2192"
+    type: vmess
+    server: "38.64.138.119"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1340"
+    type: ss
+    server: "108.181.121.170"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2326"
+    type: vmess
+    server: "216.122.186.26"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1352"
+    type: ss
+    server: "38.121.43.208"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_909"
+    type: ss
+    server: "80.174.120.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3001"
+    type: vless
+    server: "38.109.228.180"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_780"
+    type: ss
+    server: "162.251.60.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_768"
+    type: ss
+    server: "169.197.141.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1061"
+    type: ss
+    server: "213.176.92.148"
+    port: 40647
+    cipher: "aes-256-gcm"
+    password: "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3145"
+    type: vless
+    server: "178.92.58.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1127"
+    type: ss
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_854"
+    type: ss
+    server: "8.216.15.46"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_361"
+    type: ss
+    server: "149.88.106.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2980"
+    type: vless
+    server: "194.26.229.207"
+    port: 2200
+    uuid: "f2d2907c-1d74-43eb-8fd2-fc55dfd92427"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/v1"
+  - name: "@DeltaKroneckerGithub_3286"
+    type: vless
+    server: "185.122.130.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1699"
+    type: vmess
+    server: "68.67.199.204"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_412"
+    type: ss
+    server: "68.67.199.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_493"
+    type: ss
+    server: "172.99.190.111"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2065"
+    type: vmess
+    server: "147.90.31.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1085"
+    type: ss
+    server: "130.49.189.158"
+    port: 43558
+    cipher: "chacha20-ietf-poly1305"
+    password: "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2600"
+    type: vless
+    server: "92.6.221.155"
+    port: 26261
+    uuid: "0a66dfee-7f0c-4a19-b2de-ba632facc32e"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "w-7Zi8h9ZuTV9WKJdWr5x1HkOQWnrBorOqJIdgNsHRg"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_221"
+    type: ss
+    server: "139.64.165.6"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3065"
+    type: vless
+    server: "cli3211.ch2-dlw31.wcloud.su"
+    port: 443
+    uuid: "78a6a052-b09d-4004-b6f0-0afcf6dba8cd"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cli3211.ch2-dlw31.wcloud.su"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qpjKZU9NAc8OQPtoi7bHOZ5hbTi0x9enWL1K2Wo4lwU"
+      short-id: "5e482e2e95764cee"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1981"
+    type: vmess
+    server: "142.202.49.69"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_712"
+    type: ss
+    server: "68.67.199.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2939"
+    type: vless
+    server: "92.118.206.218"
+    port: 8443
+    uuid: "c53ea5e9-ed8b-4990-805d-7f1d6451426c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "dur.sky-vault.top"
+    reality-opts:
+      public-key: "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI"
+      short-id: "3cbc3d737fb9c4af"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_828"
+    type: ss
+    server: "82.152.192.87"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1553"
+    type: vmess
+    server: "193.108.117.61"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_320"
+    type: ss
+    server: "45.86.50.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2305"
+    type: vmess
+    server: "38.64.138.187"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2557"
+    type: vless
+    server: "45.86.50.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_134"
+    type: ss
+    server: "79.127.184.76"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2186"
+    type: vmess
+    server: "68.67.199.105"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3072"
+    type: vless
+    server: "83.243.86.215"
+    port: 8443
+    uuid: "c53ea5e9-ed8b-4990-805d-7f1d6451426c"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "durov.sky-vault.top"
+    reality-opts:
+      public-key: "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI"
+      short-id: "3cbc3d737fb9c4af"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1714"
+    type: vmess
+    server: "38.83.113.86"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1009"
+    type: ss
+    server: "3.254.111.250"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "ZaslsUU2nAoKV+WmXTjeR9R2Jt/pCfnIRZx+RTNNTSo="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1773"
+    type: vmess
+    server: "140.150.199.50"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3206"
+    type: vless
+    server: "172.99.189.133"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1012"
+    type: ss
+    server: "167.88.61.119"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_827"
+    type: ss
+    server: "45.129.133.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1693"
+    type: vmess
+    server: "188.191.111.36"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2609"
+    type: vless
+    server: "45.90.59.15"
+    port: 443
+    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
+      short-id: "19253fae84102271"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1827"
+    type: vmess
+    server: "104.24.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2152"
+    type: vmess
+    server: "151.247.44.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1256"
+    type: ss
+    server: "18.195.49.174"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "@DeltaKroneckerGithub_512"
+    type: ss
+    server: "178.93.212.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1955"
+    type: vmess
+    server: "82.153.233.80"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1556"
+    type: vmess
+    server: "82.152.192.183"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_868"
+    type: ss
+    server: "38.91.101.116"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3038"
+    type: vless
+    server: "217.216.246.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_288"
+    type: ss
+    server: "176.116.32.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1510"
+    type: vmess
+    server: "45.43.206.89"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_817"
+    type: ss
+    server: "198.244.202.215"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2848"
+    type: vless
+    server: "167.17.64.244"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_956"
+    type: ss
+    server: "216.106.183.96"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1782"
+    type: vmess
+    server: "193.151.160.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3229"
+    type: vless
+    server: "64.50.179.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2002"
+    type: vmess
+    server: "158.173.140.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1380"
+    type: ss
+    server: "64.204.147.135"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2389"
+    type: vmess
+    server: "82.153.62.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2265"
+    type: vmess
+    server: "38.121.43.38"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "38.121.43.38"
+  - name: "@DeltaKroneckerGithub_3108"
+    type: vless
+    server: "38.64.138.138"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1741"
+    type: vmess
+    server: "64.204.147.96"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_453"
+    type: ss
+    server: "152.233.17.98"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2636"
+    type: vless
+    server: "172.252.128.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2878"
+    type: vless
+    server: "141.94.240.100"
+    port: 8443
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1218"
+    type: ss
+    server: "87.82.61.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_930"
+    type: ss
+    server: "23.162.152.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3186"
+    type: vless
+    server: "145.223.68.58"
+    port: 443
+    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
+      short-id: "a44ff7d2e80213c2"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_466"
+    type: ss
+    server: "23.154.136.231"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1035"
+    type: ss
+    server: "141.164.34.105"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1494"
+    type: vmess
+    server: "142.202.49.103"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3275"
+    type: vless
+    server: "node-uk.connectsuite.org"
+    port: 8443
+    uuid: "c08f0056-7a6d-4931-813b-aaa3cdd00aed"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "node-uk.connectsuite.org"
+  - name: "@DeltaKroneckerGithub_2856"
+    type: vless
+    server: "67.220.73.204"
+    port: 16016
+    uuid: "814bd064-544d-4255-a070-5705c03f6da9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
+      short-id: "48050fab"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2781"
+    type: vless
+    server: "172.111.38.169"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1822"
+    type: vmess
+    server: "178.83.209.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2946"
+    type: vless
+    server: "82.153.62.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2139"
+    type: vmess
+    server: "45.86.50.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_971"
+    type: ss
+    server: "216.106.178.221"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3168"
+    type: vless
+    server: "aisplay.ais.co.th"
+    port: 80
+    uuid: "12a4595e-70f1-4bbe-8ae8-eae3363c4891"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ggf"
+      headers:
+        Host: "dz1wsoabehhmc.cloudfront.net"
+  - name: "@DeltaKroneckerGithub_1998"
+    type: vmess
+    server: "91.134.82.254"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_238"
+    type: ss
+    server: "82.40.51.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1935"
+    type: vmess
+    server: "178.93.212.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1468"
+    type: ss
+    server: "108.181.88.2"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "6yzcGxLalx0T"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2394"
+    type: vmess
+    server: "212.60.154.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_244"
+    type: ss
+    server: "89.40.166.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2176"
+    type: vmess
+    server: "188.114.97.6"
+    port: 80
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws?ed"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2442"
+    type: trojan
+    server: "t21.emnode.top"
+    port: 8773
+    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    sni: "t21.emnode.top"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_1077"
+    type: ss
+    server: "172.111.38.241"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_374"
+    type: ss
+    server: "38.107.226.39"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2607"
+    type: vless
+    server: "ov-germany1.09vpn.com"
+    port: 80
+    uuid: "18535741-e8b3-4b43-9348-785b55936751"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-germany1.09vpn.com"
+  - name: "@DeltaKroneckerGithub_2045"
+    type: vmess
+    server: "172.67.84.174"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_1366"
+    type: ss
+    server: "82.38.31.200"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "k1dBOmOB4oqi7Ump37a1bQ"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2114"
+    type: vmess
+    server: "151.242.31.195"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_762"
+    type: ss
+    server: "67.220.73.139"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2421"
+    type: trojan
+    server: "ja304.magiclampcloud.cn"
+    port: 59443
+    password: "828b96278358962c945c18913e3ce5b7"
+    sni: "ja304.magiclampcloud.cn"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_1075"
+    type: ss
+    server: "64.204.147.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_643"
+    type: ss
+    server: "173.249.164.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2514"
+    type: vless
+    server: "163.128.98.104"
+    port: 443
+    uuid: "ea4aec36-df85-4369-b8f1-1d8da83ab1c7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    reality-opts:
+      public-key: "fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs"
+      short-id: "147ee475565ba91c"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2257"
+    type: vmess
+    server: "188.191.111.16"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_796"
+    type: ss
+    server: "172.111.38.69"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3112"
+    type: vless
+    server: "144.31.129.48"
+    port: 443
+    uuid: "991a2857-4944-42d7-b5da-cd62e102efee"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "fi1.s812331.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE"
+      short-id: "e5853a24e1dcb789"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_191"
+    type: ss
+    server: "67.220.85.198"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2975"
+    type: vless
+    server: "173.232.201.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1658"
+    type: vmess
+    server: "45.129.133.208"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2873"
+    type: vless
+    server: "76.9.109.52"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1413"
+    type: ss
+    server: "51.79.85.185"
+    port: 8118
+    cipher: "aes-256-gcm"
+    password: "cdBIDV42DCwnfIN"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2533"
+    type: vless
+    server: "155.117.141.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2246"
+    type: vmess
+    server: "69.33.238.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1214"
+    type: ss
+    server: "82.153.62.154"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3091"
+    type: vless
+    server: "158.173.199.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1176"
+    type: ss
+    server: "38.109.228.53"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1646"
+    type: vmess
+    server: "151.245.115.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1147"
+    type: ss
+    server: "23.154.136.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_623"
+    type: ss
+    server: "38.107.226.111"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_200"
+    type: ss
+    server: "63.33.189.80"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "kK4iTBF9SUDtvcm0HEneotBqAfF38wj6QR1Jdoj+4y8="
+    udp: true
+  - name: "@DeltaKroneckerGithub_144"
+    type: ss
+    server: "79.127.184.104"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3315"
+    type: vless
+    server: "50.3.39.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1440"
+    type: ss
+    server: "178.83.209.135"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1772"
+    type: vmess
+    server: "38.128.66.83"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_56"
+    type: ss
+    server: "167.17.69.247"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_953"
+    type: ss
+    server: "82.153.62.163"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_889"
+    type: ss
+    server: "158.173.197.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2662"
+    type: vless
+    server: "55661dt.nl15.hopnode.icu"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "55661dt.nl15.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "@DeltaKroneckerGithub_2179"
+    type: vmess
+    server: "82.152.192.31"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_3012"
+    type: vless
+    server: "104.18.20.69"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "@DeltaKroneckerGithub_311"
+    type: ss
+    server: "15.204.247.206"
+    port: 4444
+    cipher: "aes-256-gcm"
+    password: "pKEW8JPByTVTLtM"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2581"
+    type: vless
+    server: "82.153.62.188"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2048"
+    type: vmess
+    server: "185.176.204.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_399"
+    type: ss
+    server: "23.166.88.113"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2996"
+    type: vless
+    server: "104.21.34.106"
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "jp3.yohototo.top"
+    network: ws
+    ws-opts:
+      path: "/tyxyws"
+      headers:
+        Host: "jp3.yohototo.top"
+  - name: "@DeltaKroneckerGithub_104"
+    type: ss
+    server: "186.190.215.171"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3157"
+    type: vless
+    server: "38.107.232.36"
+    port: 80
+    uuid: "18cf8db1-9f86-43f7-baa0-382efb7f2dfa"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless/"
+  - name: "@DeltaKroneckerGithub_801"
+    type: ss
+    server: "178.93.91.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2916"
+    type: vless
+    server: "185.125.50.21"
+    port: 2096
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "st3b6e5.rumedia-cdn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/cdn/v3/live"
+      headers:
+        Host: "st3b6e5.rumedia-cdn.com"
+  - name: "@DeltaKroneckerGithub_549"
+    type: ss
+    server: "143.244.46.241"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3053"
+    type: vless
+    server: "45.8.146.172"
+    port: 443
+    uuid: "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.logitech.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
+      short-id: "f78bf48629ccc913"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1988"
+    type: vmess
+    server: "178.93.212.177"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_938"
+    type: ss
+    server: "173.232.182.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2435"
+    type: trojan
+    server: "188.114.98.0"
+    port: 443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
+  - name: "@DeltaKroneckerGithub_385"
+    type: ss
+    server: "172.111.38.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_543"
+    type: ss
+    server: "23.154.136.86"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2030"
+    type: vmess
+    server: "216.122.186.60"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2312"
+    type: vmess
+    server: "167.17.64.238"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_408"
+    type: ss
+    server: "87.82.61.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2820"
+    type: vless
+    server: "104.247.222.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_545"
+    type: ss
+    server: "149.102.239.195"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3144"
+    type: vless
+    server: "82.47.148.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2655"
+    type: vless
+    server: "216.106.176.123"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1637"
+    type: vmess
+    server: "66.163.123.39"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_379"
+    type: ss
+    server: "147.90.31.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1976"
+    type: vmess
+    server: "185.164.175.151"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1341"
+    type: ss
+    server: "167.88.63.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_553"
+    type: ss
+    server: "23.175.145.21"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3117"
+    type: vless
+    server: "85.117.240.159"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
+  - name: "@DeltaKroneckerGithub_2354"
+    type: vmess
+    server: "67.220.95.205"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2032"
+    type: vmess
+    server: "104.18.0.1"
+    port: 8443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_3253"
+    type: vless
+    server: "188.208.51.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_414"
+    type: ss
+    server: "82.152.192.103"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_979"
+    type: ss
+    server: "8.216.9.190"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_1816"
+    type: vmess
+    server: "67.220.73.139"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2023"
+    type: vmess
+    server: "64.204.147.107"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_118"
+    type: ss
+    server: "40.27.216.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2684"
+    type: vless
+    server: "151.242.20.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2365"
+    type: vmess
+    server: "169.197.141.189"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1621"
+    type: vmess
+    server: "50.3.39.62"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2506"
+    type: vless
+    server: "31.77.129.187"
+    port: 443
+    uuid: "600ad87c-a7ac-4f5f-af54-77c488bdbf37"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.arm.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "byVs3WcIhJEHbHm1TV8NtwmmELscoxSTxRA26Azu03k"
+      short-id: "fafeb7d1fb8c"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_127"
+    type: ss
+    server: "89.40.166.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_3151"
+    type: vless
+    server: "178.83.96.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1471"
+    type: ss
+    server: "23.166.88.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1357"
+    type: ss
+    server: "162.251.61.239"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2446"
+    type: trojan
+    server: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    port: 443
+    password: "dba20dcb635e430fa4d3bfc303a149d2"
+    sni: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3143"
+    type: vless
+    server: "178.93.212.232"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_876"
+    type: ss
+    server: "8.216.18.167"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2549"
+    type: vless
+    server: "45.86.48.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1306"
+    type: ss
+    server: "173.244.56.9"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2038"
+    type: vmess
+    server: "82.153.62.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2392"
+    type: vmess
+    server: "151.247.88.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1310"
+    type: ss
+    server: "8.216.16.98"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2325"
+    type: vmess
+    server: "212.60.154.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2180"
+    type: vmess
+    server: "87.83.1.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2750"
+    type: vless
+    server: "188.191.111.47"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2618"
+    type: vless
+    server: "82.24.154.84"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "a5f590g.nl15.fenwould.pics"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "929bd1552ca3"
+  - name: "@DeltaKroneckerGithub_2566"
+    type: vless
+    server: "47.251.108.158"
+    port: 443
+    uuid: "975fc322-6e38-434b-a53c-d39fed49b9a9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs"
+      short-id: "896f52ba2cfca903"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2183"
+    type: vmess
+    server: "103.14.27.207"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_575"
+    type: ss
+    server: "216.106.176.239"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1007"
+    type: ss
+    server: "38.64.138.196"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1027"
+    type: ss
+    server: "8.211.174.60"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2515"
+    type: vless
+    server: "216.122.186.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1395"
+    type: ss
+    server: "178.93.212.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1596"
+    type: vmess
+    server: "38.109.228.43"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "38.109.228.43"
+  - name: "@DeltaKroneckerGithub_2189"
+    type: vmess
+    server: "167.17.64.39"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_941"
+    type: ss
+    server: "149.40.57.138"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1476"
+    type: ss
+    server: "172.99.189.79"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_707"
+    type: ss
+    server: "162.251.62.20"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_664"
+    type: ss
+    server: "207.210.125.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_509"
+    type: ss
+    server: "185.231.233.146"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1794"
+    type: vmess
+    server: "178.93.212.222"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_880"
+    type: ss
+    server: "23.154.136.233"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2723"
+    type: vless
+    server: "45.43.206.151"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_158"
+    type: ss
+    server: "15.204.106.185"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1960"
+    type: vmess
+    server: "172.252.128.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1402"
+    type: ss
+    server: "176.126.192.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_847"
+    type: ss
+    server: "15.237.183.254"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "@DeltaKroneckerGithub_721"
+    type: ss
+    server: "31.59.70.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1272"
+    type: ss
+    server: "169.197.140.247"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_975"
+    type: ss
+    server: "82.153.62.190"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_624"
+    type: ss
+    server: "38.64.138.241"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1776"
+    type: vmess
+    server: "129.146.143.80"
+    port: 48111
+    uuid: "d4603cc2-e0ee-4651-83f5-1db5b7168177"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "@DeltaKroneckerGithub_2787"
+    type: vless
+    server: "82.153.62.152"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1280"
+    type: ss
+    server: "79.110.54.178"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2513"
+    type: vless
+    server: "158.101.151.157"
+    port: 443
+    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.microsoft.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8"
+      short-id: "684c7531e599dec0"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_335"
+    type: ss
+    server: "217.217.212.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2219"
+    type: vmess
+    server: "38.64.138.241"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2595"
+    type: vless
+    server: "167.71.75.187"
+    port: 8443
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1113"
+    type: ss
+    server: "23.154.136.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_866"
+    type: ss
+    server: "198.244.201.129"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1246"
+    type: ss
+    server: "31.77.117.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2315"
+    type: vmess
+    server: "95.173.217.122"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1144"
+    type: ss
+    server: "93.177.115.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2604"
+    type: vless
+    server: "156.245.236.104"
+    port: 59317
+    uuid: "adac6223-170c-4f1c-8f52-88e5b4020673"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/adac6223"
+  - name: "@DeltaKroneckerGithub_84"
+    type: ss
+    server: "172.111.38.143"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1419"
+    type: ss
+    server: "34.244.242.42"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "OO817QWHMiz5J0f7COziJiOxnn0oLHrmxnSmFwBiY2w="
+    udp: true
+  - name: "@DeltaKroneckerGithub_236"
+    type: ss
+    server: "68.67.199.234"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_431"
+    type: ss
+    server: "172.111.36.151"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_442"
+    type: ss
+    server: "178.94.237.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_985"
+    type: ss
+    server: "141.98.101.178"
+    port: 443
+    cipher: "aes-128-gcm"
+    password: "shadowsocks"
+    udp: true
+  - name: "@DeltaKroneckerGithub_578"
+    type: ss
+    server: "202.50.253.54"
+    port: 2999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_765"
+    type: ss
+    server: "38.99.82.34"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "TyWIy6paiFUX"
+    udp: true
+  - name: "@DeltaKroneckerGithub_633"
+    type: ss
+    server: "151.245.115.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2937"
+    type: vless
+    server: "173.232.182.160"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_3029"
+    type: vless
+    server: "212.118.55.76"
+    port: 443
+    uuid: "bc91db10-1fa1-4af2-8210-19f289214eb1"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "nl7.nfnpx.online"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I"
+      short-id: "76fcb5564b425e62"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_2760"
+    type: vless
+    server: "169.197.142.84"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1068"
+    type: ss
+    server: "89.222.112.211"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_82"
+    type: ss
+    server: "67.220.71.29"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1577"
+    type: vmess
+    server: "87.82.61.125"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_428"
+    type: ss
+    server: "76.9.109.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2136"
+    type: vmess
+    server: "148.72.132.151"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2122"
+    type: vmess
+    server: "188.191.111.46"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1236"
+    type: ss
+    server: "149.88.106.73"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1074"
+    type: ss
+    server: "107.149.35.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1040"
+    type: ss
+    server: "169.197.141.74"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_517"
+    type: ss
+    server: "164.37.216.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_1011"
+    type: ss
+    server: "64.204.147.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2654"
+    type: vless
+    server: "82.47.179.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "@DeltaKroneckerGithub_1369"
+    type: ss
+    server: "169.197.141.8"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2218"
+    type: vmess
+    server: "216.106.183.18"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_1361"
+    type: ss
+    server: "82.153.62.154"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2458"
+    type: trojan
+    server: "156.226.174.41"
+    port: 3232
+    password: "afb659e0-ffab-471e-b682-696f8c5b3c47"
+    sni: "t29.emnode.top"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_606"
+    type: ss
+    server: "23.175.144.181"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_485"
+    type: ss
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "@DeltaKroneckerGithub_2158"
+    type: vmess
+    server: "207.210.125.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "@DeltaKroneckerGithub_2793"
+    type: vless
+    server: "199.181.197.1"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+
+proxy-groups:
+  - name: "PROXY"
+    type: select
+    proxies:
+      - "Auto"
+      - "Load Balance"
+
+      
+  - name: "Auto"
+    type: url-test
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+    tolerance: 30
+    lazy: true
+    proxies:
+      - "@DeltaKroneckerGithub_3249"
+      - "@DeltaKroneckerGithub_663"
+      - "@DeltaKroneckerGithub_3017"
+      - "@DeltaKroneckerGithub_3085"
+      - "@DeltaKroneckerGithub_3191"
+      - "@DeltaKroneckerGithub_1513"
+      - "@DeltaKroneckerGithub_2627"
+      - "@DeltaKroneckerGithub_2012"
+      - "@DeltaKroneckerGithub_2666"
+      - "@DeltaKroneckerGithub_2788"
+      - "@DeltaKroneckerGithub_1786"
+      - "@DeltaKroneckerGithub_2897"
+      - "@DeltaKroneckerGithub_3084"
+      - "@DeltaKroneckerGithub_3260"
+      - "@DeltaKroneckerGithub_2876"
+      - "@DeltaKroneckerGithub_1994"
+      - "@DeltaKroneckerGithub_480"
+      - "@DeltaKroneckerGithub_501"
+      - "@DeltaKroneckerGithub_514"
+      - "@DeltaKroneckerGithub_159"
+      - "@DeltaKroneckerGithub_1267"
+      - "@DeltaKroneckerGithub_1354"
+      - "@DeltaKroneckerGithub_1522"
+      - "@DeltaKroneckerGithub_2664"
+      - "@DeltaKroneckerGithub_2987"
+      - "@DeltaKroneckerGithub_500"
+      - "@DeltaKroneckerGithub_2632"
+      - "@DeltaKroneckerGithub_2930"
+      - "@DeltaKroneckerGithub_860"
+      - "@DeltaKroneckerGithub_776"
+      - "@DeltaKroneckerGithub_1129"
+      - "@DeltaKroneckerGithub_2849"
+      - "@DeltaKroneckerGithub_2823"
+      - "@DeltaKroneckerGithub_1625"
+      - "@DeltaKroneckerGithub_2497"
+      - "@DeltaKroneckerGithub_194"
+      - "@DeltaKroneckerGithub_3155"
+      - "@DeltaKroneckerGithub_1915"
+      - "@DeltaKroneckerGithub_3009"
+      - "@DeltaKroneckerGithub_920"
+      - "@DeltaKroneckerGithub_3018"
+      - "@DeltaKroneckerGithub_2653"
+      - "@DeltaKroneckerGithub_496"
+      - "@DeltaKroneckerGithub_516"
+      - "@DeltaKroneckerGithub_1809"
+      - "@DeltaKroneckerGithub_1067"
+      - "@DeltaKroneckerGithub_3092"
+      - "@DeltaKroneckerGithub_21"
+      - "@DeltaKroneckerGithub_145"
+      - "@DeltaKroneckerGithub_1451"
+      - "@DeltaKroneckerGithub_1837"
+      - "@DeltaKroneckerGithub_1278"
+      - "@DeltaKroneckerGithub_2210"
+      - "@DeltaKroneckerGithub_757"
+      - "@DeltaKroneckerGithub_2318"
+      - "@DeltaKroneckerGithub_1088"
+      - "@DeltaKroneckerGithub_2221"
+      - "@DeltaKroneckerGithub_1412"
+      - "@DeltaKroneckerGithub_1221"
+      - "@DeltaKroneckerGithub_367"
+      - "@DeltaKroneckerGithub_457"
+      - "@DeltaKroneckerGithub_268"
+      - "@DeltaKroneckerGithub_1004"
+      - "@DeltaKroneckerGithub_3160"
+      - "@DeltaKroneckerGithub_3150"
+      - "@DeltaKroneckerGithub_713"
+      - "@DeltaKroneckerGithub_279"
+      - "@DeltaKroneckerGithub_2082"
+      - "@DeltaKroneckerGithub_2508"
+      - "@DeltaKroneckerGithub_247"
+      - "@DeltaKroneckerGithub_179"
+      - "@DeltaKroneckerGithub_3244"
+      - "@DeltaKroneckerGithub_1594"
+      - "@DeltaKroneckerGithub_1991"
+      - "@DeltaKroneckerGithub_2777"
+      - "@DeltaKroneckerGithub_813"
+      - "@DeltaKroneckerGithub_2703"
+      - "@DeltaKroneckerGithub_2000"
+      - "@DeltaKroneckerGithub_206"
+      - "@DeltaKroneckerGithub_2863"
+      - "@DeltaKroneckerGithub_1725"
+      - "@DeltaKroneckerGithub_3180"
+      - "@DeltaKroneckerGithub_313"
+      - "@DeltaKroneckerGithub_463"
+      - "@DeltaKroneckerGithub_2417"
+      - "@DeltaKroneckerGithub_542"
+      - "@DeltaKroneckerGithub_2772"
+      - "@DeltaKroneckerGithub_2841"
+      - "@DeltaKroneckerGithub_1687"
+      - "@DeltaKroneckerGithub_116"
+      - "@DeltaKroneckerGithub_897"
+      - "@DeltaKroneckerGithub_1616"
+      - "@DeltaKroneckerGithub_790"
+      - "@DeltaKroneckerGithub_2888"
+      - "@DeltaKroneckerGithub_1877"
+      - "@DeltaKroneckerGithub_1181"
+      - "@DeltaKroneckerGithub_1511"
+      - "@DeltaKroneckerGithub_1978"
+      - "@DeltaKroneckerGithub_2824"
+      - "@DeltaKroneckerGithub_1840"
+      - "@DeltaKroneckerGithub_1875"
+      - "@DeltaKroneckerGithub_2840"
+      - "@DeltaKroneckerGithub_2416"
+      - "@DeltaKroneckerGithub_2486"
+      - "@DeltaKroneckerGithub_160"
+      - "@DeltaKroneckerGithub_2818"
+      - "@DeltaKroneckerGithub_1806"
+      - "@DeltaKroneckerGithub_2233"
+      - "@DeltaKroneckerGithub_1845"
+      - "@DeltaKroneckerGithub_1318"
+      - "@DeltaKroneckerGithub_499"
+      - "@DeltaKroneckerGithub_375"
+      - "@DeltaKroneckerGithub_2360"
+      - "@DeltaKroneckerGithub_1948"
+      - "@DeltaKroneckerGithub_1490"
+      - "@DeltaKroneckerGithub_1514"
+      - "@DeltaKroneckerGithub_695"
+      - "@DeltaKroneckerGithub_1909"
+      - "@DeltaKroneckerGithub_1807"
+      - "@DeltaKroneckerGithub_1073"
+      - "@DeltaKroneckerGithub_426"
+      - "@DeltaKroneckerGithub_1410"
+      - "@DeltaKroneckerGithub_2551"
+      - "@DeltaKroneckerGithub_2812"
+      - "@DeltaKroneckerGithub_1640"
+      - "@DeltaKroneckerGithub_182"
+      - "@DeltaKroneckerGithub_1086"
+      - "@DeltaKroneckerGithub_3064"
+      - "@DeltaKroneckerGithub_2427"
+      - "@DeltaKroneckerGithub_2439"
+      - "@DeltaKroneckerGithub_3199"
+      - "@DeltaKroneckerGithub_1209"
+      - "@DeltaKroneckerGithub_1984"
+      - "@DeltaKroneckerGithub_356"
+      - "@DeltaKroneckerGithub_3306"
+      - "@DeltaKroneckerGithub_2355"
+      - "@DeltaKroneckerGithub_1932"
+      - "@DeltaKroneckerGithub_93"
+      - "@DeltaKroneckerGithub_1766"
+      - "@DeltaKroneckerGithub_2543"
+      - "@DeltaKroneckerGithub_2053"
+      - "@DeltaKroneckerGithub_2825"
+      - "@DeltaKroneckerGithub_982"
+      - "@DeltaKroneckerGithub_2013"
+      - "@DeltaKroneckerGithub_2982"
+      - "@DeltaKroneckerGithub_2737"
+      - "@DeltaKroneckerGithub_1198"
+      - "@DeltaKroneckerGithub_2072"
+      - "@DeltaKroneckerGithub_2294"
+      - "@DeltaKroneckerGithub_3078"
+      - "@DeltaKroneckerGithub_1146"
+      - "@DeltaKroneckerGithub_616"
+      - "@DeltaKroneckerGithub_220"
+      - "@DeltaKroneckerGithub_2680"
+      - "@DeltaKroneckerGithub_2755"
+      - "@DeltaKroneckerGithub_479"
+      - "@DeltaKroneckerGithub_2796"
+      - "@DeltaKroneckerGithub_386"
+      - "@DeltaKroneckerGithub_3309"
+      - "@DeltaKroneckerGithub_218"
+      - "@DeltaKroneckerGithub_1659"
+      - "@DeltaKroneckerGithub_413"
+      - "@DeltaKroneckerGithub_80"
+      - "@DeltaKroneckerGithub_3170"
+      - "@DeltaKroneckerGithub_1196"
+      - "@DeltaKroneckerGithub_2988"
+      - "@DeltaKroneckerGithub_1503"
+      - "@DeltaKroneckerGithub_2782"
+      - "@DeltaKroneckerGithub_142"
+      - "@DeltaKroneckerGithub_2858"
+      - "@DeltaKroneckerGithub_2833"
+      - "@DeltaKroneckerGithub_1014"
+      - "@DeltaKroneckerGithub_1549"
+      - "@DeltaKroneckerGithub_1559"
+      - "@DeltaKroneckerGithub_694"
+      - "@DeltaKroneckerGithub_1141"
+      - "@DeltaKroneckerGithub_2190"
+      - "@DeltaKroneckerGithub_2542"
+      - "@DeltaKroneckerGithub_2855"
+      - "@DeltaKroneckerGithub_886"
+      - "@DeltaKroneckerGithub_2039"
+      - "@DeltaKroneckerGithub_2679"
+      - "@DeltaKroneckerGithub_1459"
+      - "@DeltaKroneckerGithub_1041"
+      - "@DeltaKroneckerGithub_2303"
+      - "@DeltaKroneckerGithub_1836"
+      - "@DeltaKroneckerGithub_2677"
+      - "@DeltaKroneckerGithub_3235"
+      - "@DeltaKroneckerGithub_885"
+      - "@DeltaKroneckerGithub_2622"
+      - "@DeltaKroneckerGithub_829"
+      - "@DeltaKroneckerGithub_1670"
+      - "@DeltaKroneckerGithub_1411"
+      - "@DeltaKroneckerGithub_906"
+      - "@DeltaKroneckerGithub_92"
+      - "@DeltaKroneckerGithub_1297"
+      - "@DeltaKroneckerGithub_1187"
+      - "@DeltaKroneckerGithub_2704"
+      - "@DeltaKroneckerGithub_527"
+      - "@DeltaKroneckerGithub_95"
+      - "@DeltaKroneckerGithub_233"
+      - "@DeltaKroneckerGithub_1919"
+      - "@DeltaKroneckerGithub_2144"
+      - "@DeltaKroneckerGithub_2682"
+      - "@DeltaKroneckerGithub_3319"
+      - "@DeltaKroneckerGithub_1286"
+      - "@DeltaKroneckerGithub_1727"
+      - "@DeltaKroneckerGithub_1295"
+      - "@DeltaKroneckerGithub_1589"
+      - "@DeltaKroneckerGithub_1112"
+      - "@DeltaKroneckerGithub_1810"
+      - "@DeltaKroneckerGithub_486"
+      - "@DeltaKroneckerGithub_1038"
+      - "@DeltaKroneckerGithub_2056"
+      - "@DeltaKroneckerGithub_2284"
+      - "@DeltaKroneckerGithub_1119"
+      - "@DeltaKroneckerGithub_2277"
+      - "@DeltaKroneckerGithub_1145"
+      - "@DeltaKroneckerGithub_1813"
+      - "@DeltaKroneckerGithub_2765"
+      - "@DeltaKroneckerGithub_2321"
+      - "@DeltaKroneckerGithub_2998"
+      - "@DeltaKroneckerGithub_1979"
+      - "@DeltaKroneckerGithub_3193"
+      - "@DeltaKroneckerGithub_1360"
+      - "@DeltaKroneckerGithub_2347"
+      - "@DeltaKroneckerGithub_2101"
+      - "@DeltaKroneckerGithub_2809"
+      - "@DeltaKroneckerGithub_1364"
+      - "@DeltaKroneckerGithub_1921"
+      - "@DeltaKroneckerGithub_2642"
+      - "@DeltaKroneckerGithub_2673"
+      - "@DeltaKroneckerGithub_1396"
+      - "@DeltaKroneckerGithub_255"
+      - "@DeltaKroneckerGithub_2874"
+      - "@DeltaKroneckerGithub_345"
+      - "@DeltaKroneckerGithub_3224"
+      - "@DeltaKroneckerGithub_635"
+      - "@DeltaKroneckerGithub_2198"
+      - "@DeltaKroneckerGithub_666"
+      - "@DeltaKroneckerGithub_50"
+      - "@DeltaKroneckerGithub_1525"
+      - "@DeltaKroneckerGithub_1167"
+      - "@DeltaKroneckerGithub_2596"
+      - "@DeltaKroneckerGithub_634"
+      - "@DeltaKroneckerGithub_1712"
+      - "@DeltaKroneckerGithub_849"
+      - "@DeltaKroneckerGithub_2192"
+      - "@DeltaKroneckerGithub_1340"
+      - "@DeltaKroneckerGithub_2326"
+      - "@DeltaKroneckerGithub_1352"
+      - "@DeltaKroneckerGithub_909"
+      - "@DeltaKroneckerGithub_3001"
+      - "@DeltaKroneckerGithub_780"
+      - "@DeltaKroneckerGithub_768"
+      - "@DeltaKroneckerGithub_1061"
+      - "@DeltaKroneckerGithub_3145"
+      - "@DeltaKroneckerGithub_1127"
+      - "@DeltaKroneckerGithub_854"
+      - "@DeltaKroneckerGithub_361"
+      - "@DeltaKroneckerGithub_2980"
+      - "@DeltaKroneckerGithub_3286"
+      - "@DeltaKroneckerGithub_1699"
+      - "@DeltaKroneckerGithub_412"
+      - "@DeltaKroneckerGithub_493"
+      - "@DeltaKroneckerGithub_2065"
+      - "@DeltaKroneckerGithub_1085"
+      - "@DeltaKroneckerGithub_2600"
+      - "@DeltaKroneckerGithub_221"
+      - "@DeltaKroneckerGithub_3065"
+      - "@DeltaKroneckerGithub_1981"
+      - "@DeltaKroneckerGithub_712"
+      - "@DeltaKroneckerGithub_2939"
+      - "@DeltaKroneckerGithub_828"
+      - "@DeltaKroneckerGithub_1553"
+      - "@DeltaKroneckerGithub_320"
+      - "@DeltaKroneckerGithub_2305"
+      - "@DeltaKroneckerGithub_2557"
+      - "@DeltaKroneckerGithub_134"
+      - "@DeltaKroneckerGithub_2186"
+      - "@DeltaKroneckerGithub_3072"
+      - "@DeltaKroneckerGithub_1714"
+      - "@DeltaKroneckerGithub_1009"
+      - "@DeltaKroneckerGithub_1773"
+      - "@DeltaKroneckerGithub_3206"
+      - "@DeltaKroneckerGithub_1012"
+      - "@DeltaKroneckerGithub_827"
+      - "@DeltaKroneckerGithub_1693"
+      - "@DeltaKroneckerGithub_2609"
+      - "@DeltaKroneckerGithub_1827"
+      - "@DeltaKroneckerGithub_2152"
+      - "@DeltaKroneckerGithub_1256"
+      - "@DeltaKroneckerGithub_512"
+      - "@DeltaKroneckerGithub_1955"
+      - "@DeltaKroneckerGithub_1556"
+      - "@DeltaKroneckerGithub_868"
+      - "@DeltaKroneckerGithub_3038"
+      - "@DeltaKroneckerGithub_288"
+      - "@DeltaKroneckerGithub_1510"
+      - "@DeltaKroneckerGithub_817"
+      - "@DeltaKroneckerGithub_2848"
+      - "@DeltaKroneckerGithub_956"
+      - "@DeltaKroneckerGithub_1782"
+      - "@DeltaKroneckerGithub_3229"
+      - "@DeltaKroneckerGithub_2002"
+      - "@DeltaKroneckerGithub_1380"
+      - "@DeltaKroneckerGithub_2389"
+      - "@DeltaKroneckerGithub_2265"
+      - "@DeltaKroneckerGithub_3108"
+      - "@DeltaKroneckerGithub_1741"
+      - "@DeltaKroneckerGithub_453"
+      - "@DeltaKroneckerGithub_2636"
+      - "@DeltaKroneckerGithub_2878"
+      - "@DeltaKroneckerGithub_1218"
+      - "@DeltaKroneckerGithub_930"
+      - "@DeltaKroneckerGithub_3186"
+      - "@DeltaKroneckerGithub_466"
+      - "@DeltaKroneckerGithub_1035"
+      - "@DeltaKroneckerGithub_1494"
+      - "@DeltaKroneckerGithub_3275"
+      - "@DeltaKroneckerGithub_2856"
+      - "@DeltaKroneckerGithub_2781"
+      - "@DeltaKroneckerGithub_1822"
+      - "@DeltaKroneckerGithub_2946"
+      - "@DeltaKroneckerGithub_2139"
+      - "@DeltaKroneckerGithub_971"
+      - "@DeltaKroneckerGithub_3168"
+      - "@DeltaKroneckerGithub_1998"
+      - "@DeltaKroneckerGithub_238"
+      - "@DeltaKroneckerGithub_1935"
+      - "@DeltaKroneckerGithub_1468"
+      - "@DeltaKroneckerGithub_2394"
+      - "@DeltaKroneckerGithub_244"
+      - "@DeltaKroneckerGithub_2176"
+      - "@DeltaKroneckerGithub_2442"
+      - "@DeltaKroneckerGithub_1077"
+      - "@DeltaKroneckerGithub_374"
+      - "@DeltaKroneckerGithub_2607"
+      - "@DeltaKroneckerGithub_2045"
+      - "@DeltaKroneckerGithub_1366"
+      - "@DeltaKroneckerGithub_2114"
+      - "@DeltaKroneckerGithub_762"
+      - "@DeltaKroneckerGithub_2421"
+      - "@DeltaKroneckerGithub_1075"
+      - "@DeltaKroneckerGithub_643"
+      - "@DeltaKroneckerGithub_2514"
+      - "@DeltaKroneckerGithub_2257"
+      - "@DeltaKroneckerGithub_796"
+      - "@DeltaKroneckerGithub_3112"
+      - "@DeltaKroneckerGithub_191"
+      - "@DeltaKroneckerGithub_2975"
+      - "@DeltaKroneckerGithub_1658"
+      - "@DeltaKroneckerGithub_2873"
+      - "@DeltaKroneckerGithub_1413"
+      - "@DeltaKroneckerGithub_2533"
+      - "@DeltaKroneckerGithub_2246"
+      - "@DeltaKroneckerGithub_1214"
+      - "@DeltaKroneckerGithub_3091"
+      - "@DeltaKroneckerGithub_1176"
+      - "@DeltaKroneckerGithub_1646"
+      - "@DeltaKroneckerGithub_1147"
+      - "@DeltaKroneckerGithub_623"
+      - "@DeltaKroneckerGithub_200"
+      - "@DeltaKroneckerGithub_144"
+      - "@DeltaKroneckerGithub_3315"
+      - "@DeltaKroneckerGithub_1440"
+      - "@DeltaKroneckerGithub_1772"
+      - "@DeltaKroneckerGithub_56"
+      - "@DeltaKroneckerGithub_953"
+      - "@DeltaKroneckerGithub_889"
+      - "@DeltaKroneckerGithub_2662"
+      - "@DeltaKroneckerGithub_2179"
+      - "@DeltaKroneckerGithub_3012"
+      - "@DeltaKroneckerGithub_311"
+      - "@DeltaKroneckerGithub_2581"
+      - "@DeltaKroneckerGithub_2048"
+      - "@DeltaKroneckerGithub_399"
+      - "@DeltaKroneckerGithub_2996"
+      - "@DeltaKroneckerGithub_104"
+      - "@DeltaKroneckerGithub_3157"
+      - "@DeltaKroneckerGithub_801"
+      - "@DeltaKroneckerGithub_2916"
+      - "@DeltaKroneckerGithub_549"
+      - "@DeltaKroneckerGithub_3053"
+      - "@DeltaKroneckerGithub_1988"
+      - "@DeltaKroneckerGithub_938"
+      - "@DeltaKroneckerGithub_2435"
+      - "@DeltaKroneckerGithub_385"
+      - "@DeltaKroneckerGithub_543"
+      - "@DeltaKroneckerGithub_2030"
+      - "@DeltaKroneckerGithub_2312"
+      - "@DeltaKroneckerGithub_408"
+      - "@DeltaKroneckerGithub_2820"
+      - "@DeltaKroneckerGithub_545"
+      - "@DeltaKroneckerGithub_3144"
+      - "@DeltaKroneckerGithub_2655"
+      - "@DeltaKroneckerGithub_1637"
+      - "@DeltaKroneckerGithub_379"
+      - "@DeltaKroneckerGithub_1976"
+      - "@DeltaKroneckerGithub_1341"
+      - "@DeltaKroneckerGithub_553"
+      - "@DeltaKroneckerGithub_3117"
+      - "@DeltaKroneckerGithub_2354"
+      - "@DeltaKroneckerGithub_2032"
+      - "@DeltaKroneckerGithub_3253"
+      - "@DeltaKroneckerGithub_414"
+      - "@DeltaKroneckerGithub_979"
+      - "@DeltaKroneckerGithub_1816"
+      - "@DeltaKroneckerGithub_2023"
+      - "@DeltaKroneckerGithub_118"
+      - "@DeltaKroneckerGithub_2684"
+      - "@DeltaKroneckerGithub_2365"
+      - "@DeltaKroneckerGithub_1621"
+      - "@DeltaKroneckerGithub_2506"
+      - "@DeltaKroneckerGithub_127"
+      - "@DeltaKroneckerGithub_3151"
+      - "@DeltaKroneckerGithub_1471"
+      - "@DeltaKroneckerGithub_1357"
+      - "@DeltaKroneckerGithub_2446"
+      - "@DeltaKroneckerGithub_3143"
+      - "@DeltaKroneckerGithub_876"
+      - "@DeltaKroneckerGithub_2549"
+      - "@DeltaKroneckerGithub_1306"
+      - "@DeltaKroneckerGithub_2038"
+      - "@DeltaKroneckerGithub_2392"
+      - "@DeltaKroneckerGithub_1310"
+      - "@DeltaKroneckerGithub_2325"
+      - "@DeltaKroneckerGithub_2180"
+      - "@DeltaKroneckerGithub_2750"
+      - "@DeltaKroneckerGithub_2618"
+      - "@DeltaKroneckerGithub_2566"
+      - "@DeltaKroneckerGithub_2183"
+      - "@DeltaKroneckerGithub_575"
+      - "@DeltaKroneckerGithub_1007"
+      - "@DeltaKroneckerGithub_1027"
+      - "@DeltaKroneckerGithub_2515"
+      - "@DeltaKroneckerGithub_1395"
+      - "@DeltaKroneckerGithub_1596"
+      - "@DeltaKroneckerGithub_2189"
+      - "@DeltaKroneckerGithub_941"
+      - "@DeltaKroneckerGithub_1476"
+      - "@DeltaKroneckerGithub_707"
+      - "@DeltaKroneckerGithub_664"
+      - "@DeltaKroneckerGithub_509"
+      - "@DeltaKroneckerGithub_1794"
+      - "@DeltaKroneckerGithub_880"
+      - "@DeltaKroneckerGithub_2723"
+      - "@DeltaKroneckerGithub_158"
+      - "@DeltaKroneckerGithub_1960"
+      - "@DeltaKroneckerGithub_1402"
+      - "@DeltaKroneckerGithub_847"
+      - "@DeltaKroneckerGithub_721"
+      - "@DeltaKroneckerGithub_1272"
+      - "@DeltaKroneckerGithub_975"
+      - "@DeltaKroneckerGithub_624"
+      - "@DeltaKroneckerGithub_1776"
+      - "@DeltaKroneckerGithub_2787"
+      - "@DeltaKroneckerGithub_1280"
+      - "@DeltaKroneckerGithub_2513"
+      - "@DeltaKroneckerGithub_335"
+      - "@DeltaKroneckerGithub_2219"
+      - "@DeltaKroneckerGithub_2595"
+      - "@DeltaKroneckerGithub_1113"
+      - "@DeltaKroneckerGithub_866"
+      - "@DeltaKroneckerGithub_1246"
+      - "@DeltaKroneckerGithub_2315"
+      - "@DeltaKroneckerGithub_1144"
+      - "@DeltaKroneckerGithub_2604"
+      - "@DeltaKroneckerGithub_84"
+      - "@DeltaKroneckerGithub_1419"
+      - "@DeltaKroneckerGithub_236"
+      - "@DeltaKroneckerGithub_431"
+      - "@DeltaKroneckerGithub_442"
+      - "@DeltaKroneckerGithub_985"
+      - "@DeltaKroneckerGithub_578"
+      - "@DeltaKroneckerGithub_765"
+      - "@DeltaKroneckerGithub_633"
+      - "@DeltaKroneckerGithub_2937"
+      - "@DeltaKroneckerGithub_3029"
+      - "@DeltaKroneckerGithub_2760"
+      - "@DeltaKroneckerGithub_1068"
+      - "@DeltaKroneckerGithub_82"
+      - "@DeltaKroneckerGithub_1577"
+      - "@DeltaKroneckerGithub_428"
+      - "@DeltaKroneckerGithub_2136"
+      - "@DeltaKroneckerGithub_2122"
+      - "@DeltaKroneckerGithub_1236"
+      - "@DeltaKroneckerGithub_1074"
+      - "@DeltaKroneckerGithub_1040"
+      - "@DeltaKroneckerGithub_517"
+      - "@DeltaKroneckerGithub_1011"
+      - "@DeltaKroneckerGithub_2654"
+      - "@DeltaKroneckerGithub_1369"
+      - "@DeltaKroneckerGithub_2218"
+      - "@DeltaKroneckerGithub_1361"
+      - "@DeltaKroneckerGithub_2458"
+      - "@DeltaKroneckerGithub_606"
+      - "@DeltaKroneckerGithub_485"
+      - "@DeltaKroneckerGithub_2158"
+      - "@DeltaKroneckerGithub_2793"
+
+
+  - name: "Load Balance"
+    type: load-balance
+    strategy: round-robin
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    proxies:
+      - "@DeltaKroneckerGithub_3249"
+      - "@DeltaKroneckerGithub_663"
+      - "@DeltaKroneckerGithub_3017"
+      - "@DeltaKroneckerGithub_3085"
+      - "@DeltaKroneckerGithub_3191"
+      - "@DeltaKroneckerGithub_1513"
+      - "@DeltaKroneckerGithub_2627"
+      - "@DeltaKroneckerGithub_2012"
+      - "@DeltaKroneckerGithub_2666"
+      - "@DeltaKroneckerGithub_2788"
+      - "@DeltaKroneckerGithub_1786"
+      - "@DeltaKroneckerGithub_2897"
+      - "@DeltaKroneckerGithub_3084"
+      - "@DeltaKroneckerGithub_3260"
+      - "@DeltaKroneckerGithub_2876"
+      - "@DeltaKroneckerGithub_1994"
+      - "@DeltaKroneckerGithub_480"
+      - "@DeltaKroneckerGithub_501"
+      - "@DeltaKroneckerGithub_514"
+      - "@DeltaKroneckerGithub_159"
+      - "@DeltaKroneckerGithub_1267"
+      - "@DeltaKroneckerGithub_1354"
+      - "@DeltaKroneckerGithub_1522"
+      - "@DeltaKroneckerGithub_2664"
+      - "@DeltaKroneckerGithub_2987"
+      - "@DeltaKroneckerGithub_500"
+      - "@DeltaKroneckerGithub_2632"
+      - "@DeltaKroneckerGithub_2930"
+      - "@DeltaKroneckerGithub_860"
+      - "@DeltaKroneckerGithub_776"
+      - "@DeltaKroneckerGithub_1129"
+      - "@DeltaKroneckerGithub_2849"
+      - "@DeltaKroneckerGithub_2823"
+      - "@DeltaKroneckerGithub_1625"
+      - "@DeltaKroneckerGithub_2497"
+      - "@DeltaKroneckerGithub_194"
+      - "@DeltaKroneckerGithub_3155"
+      - "@DeltaKroneckerGithub_1915"
+      - "@DeltaKroneckerGithub_3009"
+      - "@DeltaKroneckerGithub_920"
+      - "@DeltaKroneckerGithub_3018"
+      - "@DeltaKroneckerGithub_2653"
+      - "@DeltaKroneckerGithub_496"
+      - "@DeltaKroneckerGithub_516"
+      - "@DeltaKroneckerGithub_1809"
+      - "@DeltaKroneckerGithub_1067"
+      - "@DeltaKroneckerGithub_3092"
+      - "@DeltaKroneckerGithub_21"
+      - "@DeltaKroneckerGithub_145"
+      - "@DeltaKroneckerGithub_1451"
+      - "@DeltaKroneckerGithub_1837"
+      - "@DeltaKroneckerGithub_1278"
+      - "@DeltaKroneckerGithub_2210"
+      - "@DeltaKroneckerGithub_757"
+      - "@DeltaKroneckerGithub_2318"
+      - "@DeltaKroneckerGithub_1088"
+      - "@DeltaKroneckerGithub_2221"
+      - "@DeltaKroneckerGithub_1412"
+      - "@DeltaKroneckerGithub_1221"
+      - "@DeltaKroneckerGithub_367"
+      - "@DeltaKroneckerGithub_457"
+      - "@DeltaKroneckerGithub_268"
+      - "@DeltaKroneckerGithub_1004"
+      - "@DeltaKroneckerGithub_3160"
+      - "@DeltaKroneckerGithub_3150"
+      - "@DeltaKroneckerGithub_713"
+      - "@DeltaKroneckerGithub_279"
+      - "@DeltaKroneckerGithub_2082"
+      - "@DeltaKroneckerGithub_2508"
+      - "@DeltaKroneckerGithub_247"
+      - "@DeltaKroneckerGithub_179"
+      - "@DeltaKroneckerGithub_3244"
+      - "@DeltaKroneckerGithub_1594"
+      - "@DeltaKroneckerGithub_1991"
+      - "@DeltaKroneckerGithub_2777"
+      - "@DeltaKroneckerGithub_813"
+      - "@DeltaKroneckerGithub_2703"
+      - "@DeltaKroneckerGithub_2000"
+      - "@DeltaKroneckerGithub_206"
+      - "@DeltaKroneckerGithub_2863"
+      - "@DeltaKroneckerGithub_1725"
+      - "@DeltaKroneckerGithub_3180"
+      - "@DeltaKroneckerGithub_313"
+      - "@DeltaKroneckerGithub_463"
+      - "@DeltaKroneckerGithub_2417"
+      - "@DeltaKroneckerGithub_542"
+      - "@DeltaKroneckerGithub_2772"
+      - "@DeltaKroneckerGithub_2841"
+      - "@DeltaKroneckerGithub_1687"
+      - "@DeltaKroneckerGithub_116"
+      - "@DeltaKroneckerGithub_897"
+      - "@DeltaKroneckerGithub_1616"
+      - "@DeltaKroneckerGithub_790"
+      - "@DeltaKroneckerGithub_2888"
+      - "@DeltaKroneckerGithub_1877"
+      - "@DeltaKroneckerGithub_1181"
+      - "@DeltaKroneckerGithub_1511"
+      - "@DeltaKroneckerGithub_1978"
+      - "@DeltaKroneckerGithub_2824"
+      - "@DeltaKroneckerGithub_1840"
+      - "@DeltaKroneckerGithub_1875"
+      - "@DeltaKroneckerGithub_2840"
+      - "@DeltaKroneckerGithub_2416"
+      - "@DeltaKroneckerGithub_2486"
+      - "@DeltaKroneckerGithub_160"
+      - "@DeltaKroneckerGithub_2818"
+      - "@DeltaKroneckerGithub_1806"
+      - "@DeltaKroneckerGithub_2233"
+      - "@DeltaKroneckerGithub_1845"
+      - "@DeltaKroneckerGithub_1318"
+      - "@DeltaKroneckerGithub_499"
+      - "@DeltaKroneckerGithub_375"
+      - "@DeltaKroneckerGithub_2360"
+      - "@DeltaKroneckerGithub_1948"
+      - "@DeltaKroneckerGithub_1490"
+      - "@DeltaKroneckerGithub_1514"
+      - "@DeltaKroneckerGithub_695"
+      - "@DeltaKroneckerGithub_1909"
+      - "@DeltaKroneckerGithub_1807"
+      - "@DeltaKroneckerGithub_1073"
+      - "@DeltaKroneckerGithub_426"
+      - "@DeltaKroneckerGithub_1410"
+      - "@DeltaKroneckerGithub_2551"
+      - "@DeltaKroneckerGithub_2812"
+      - "@DeltaKroneckerGithub_1640"
+      - "@DeltaKroneckerGithub_182"
+      - "@DeltaKroneckerGithub_1086"
+      - "@DeltaKroneckerGithub_3064"
+      - "@DeltaKroneckerGithub_2427"
+      - "@DeltaKroneckerGithub_2439"
+      - "@DeltaKroneckerGithub_3199"
+      - "@DeltaKroneckerGithub_1209"
+      - "@DeltaKroneckerGithub_1984"
+      - "@DeltaKroneckerGithub_356"
+      - "@DeltaKroneckerGithub_3306"
+      - "@DeltaKroneckerGithub_2355"
+      - "@DeltaKroneckerGithub_1932"
+      - "@DeltaKroneckerGithub_93"
+      - "@DeltaKroneckerGithub_1766"
+      - "@DeltaKroneckerGithub_2543"
+      - "@DeltaKroneckerGithub_2053"
+      - "@DeltaKroneckerGithub_2825"
+      - "@DeltaKroneckerGithub_982"
+      - "@DeltaKroneckerGithub_2013"
+      - "@DeltaKroneckerGithub_2982"
+      - "@DeltaKroneckerGithub_2737"
+      - "@DeltaKroneckerGithub_1198"
+      - "@DeltaKroneckerGithub_2072"
+      - "@DeltaKroneckerGithub_2294"
+      - "@DeltaKroneckerGithub_3078"
+      - "@DeltaKroneckerGithub_1146"
+      - "@DeltaKroneckerGithub_616"
+      - "@DeltaKroneckerGithub_220"
+      - "@DeltaKroneckerGithub_2680"
+      - "@DeltaKroneckerGithub_2755"
+      - "@DeltaKroneckerGithub_479"
+      - "@DeltaKroneckerGithub_2796"
+      - "@DeltaKroneckerGithub_386"
+      - "@DeltaKroneckerGithub_3309"
+      - "@DeltaKroneckerGithub_218"
+      - "@DeltaKroneckerGithub_1659"
+      - "@DeltaKroneckerGithub_413"
+      - "@DeltaKroneckerGithub_80"
+      - "@DeltaKroneckerGithub_3170"
+      - "@DeltaKroneckerGithub_1196"
+      - "@DeltaKroneckerGithub_2988"
+      - "@DeltaKroneckerGithub_1503"
+      - "@DeltaKroneckerGithub_2782"
+      - "@DeltaKroneckerGithub_142"
+      - "@DeltaKroneckerGithub_2858"
+      - "@DeltaKroneckerGithub_2833"
+      - "@DeltaKroneckerGithub_1014"
+      - "@DeltaKroneckerGithub_1549"
+      - "@DeltaKroneckerGithub_1559"
+      - "@DeltaKroneckerGithub_694"
+      - "@DeltaKroneckerGithub_1141"
+      - "@DeltaKroneckerGithub_2190"
+      - "@DeltaKroneckerGithub_2542"
+      - "@DeltaKroneckerGithub_2855"
+      - "@DeltaKroneckerGithub_886"
+      - "@DeltaKroneckerGithub_2039"
+      - "@DeltaKroneckerGithub_2679"
+      - "@DeltaKroneckerGithub_1459"
+      - "@DeltaKroneckerGithub_1041"
+      - "@DeltaKroneckerGithub_2303"
+      - "@DeltaKroneckerGithub_1836"
+      - "@DeltaKroneckerGithub_2677"
+      - "@DeltaKroneckerGithub_3235"
+      - "@DeltaKroneckerGithub_885"
+      - "@DeltaKroneckerGithub_2622"
+      - "@DeltaKroneckerGithub_829"
+      - "@DeltaKroneckerGithub_1670"
+      - "@DeltaKroneckerGithub_1411"
+      - "@DeltaKroneckerGithub_906"
+      - "@DeltaKroneckerGithub_92"
+      - "@DeltaKroneckerGithub_1297"
+      - "@DeltaKroneckerGithub_1187"
+      - "@DeltaKroneckerGithub_2704"
+      - "@DeltaKroneckerGithub_527"
+      - "@DeltaKroneckerGithub_95"
+      - "@DeltaKroneckerGithub_233"
+      - "@DeltaKroneckerGithub_1919"
+      - "@DeltaKroneckerGithub_2144"
+      - "@DeltaKroneckerGithub_2682"
+      - "@DeltaKroneckerGithub_3319"
+      - "@DeltaKroneckerGithub_1286"
+      - "@DeltaKroneckerGithub_1727"
+      - "@DeltaKroneckerGithub_1295"
+      - "@DeltaKroneckerGithub_1589"
+      - "@DeltaKroneckerGithub_1112"
+      - "@DeltaKroneckerGithub_1810"
+      - "@DeltaKroneckerGithub_486"
+      - "@DeltaKroneckerGithub_1038"
+      - "@DeltaKroneckerGithub_2056"
+      - "@DeltaKroneckerGithub_2284"
+      - "@DeltaKroneckerGithub_1119"
+      - "@DeltaKroneckerGithub_2277"
+      - "@DeltaKroneckerGithub_1145"
+      - "@DeltaKroneckerGithub_1813"
+      - "@DeltaKroneckerGithub_2765"
+      - "@DeltaKroneckerGithub_2321"
+      - "@DeltaKroneckerGithub_2998"
+      - "@DeltaKroneckerGithub_1979"
+      - "@DeltaKroneckerGithub_3193"
+      - "@DeltaKroneckerGithub_1360"
+      - "@DeltaKroneckerGithub_2347"
+      - "@DeltaKroneckerGithub_2101"
+      - "@DeltaKroneckerGithub_2809"
+      - "@DeltaKroneckerGithub_1364"
+      - "@DeltaKroneckerGithub_1921"
+      - "@DeltaKroneckerGithub_2642"
+      - "@DeltaKroneckerGithub_2673"
+      - "@DeltaKroneckerGithub_1396"
+      - "@DeltaKroneckerGithub_255"
+      - "@DeltaKroneckerGithub_2874"
+      - "@DeltaKroneckerGithub_345"
+      - "@DeltaKroneckerGithub_3224"
+      - "@DeltaKroneckerGithub_635"
+      - "@DeltaKroneckerGithub_2198"
+      - "@DeltaKroneckerGithub_666"
+      - "@DeltaKroneckerGithub_50"
+      - "@DeltaKroneckerGithub_1525"
+      - "@DeltaKroneckerGithub_1167"
+      - "@DeltaKroneckerGithub_2596"
+      - "@DeltaKroneckerGithub_634"
+      - "@DeltaKroneckerGithub_1712"
+      - "@DeltaKroneckerGithub_849"
+      - "@DeltaKroneckerGithub_2192"
+      - "@DeltaKroneckerGithub_1340"
+      - "@DeltaKroneckerGithub_2326"
+      - "@DeltaKroneckerGithub_1352"
+      - "@DeltaKroneckerGithub_909"
+      - "@DeltaKroneckerGithub_3001"
+      - "@DeltaKroneckerGithub_780"
+      - "@DeltaKroneckerGithub_768"
+      - "@DeltaKroneckerGithub_1061"
+      - "@DeltaKroneckerGithub_3145"
+      - "@DeltaKroneckerGithub_1127"
+      - "@DeltaKroneckerGithub_854"
+      - "@DeltaKroneckerGithub_361"
+      - "@DeltaKroneckerGithub_2980"
+      - "@DeltaKroneckerGithub_3286"
+      - "@DeltaKroneckerGithub_1699"
+      - "@DeltaKroneckerGithub_412"
+      - "@DeltaKroneckerGithub_493"
+      - "@DeltaKroneckerGithub_2065"
+      - "@DeltaKroneckerGithub_1085"
+      - "@DeltaKroneckerGithub_2600"
+      - "@DeltaKroneckerGithub_221"
+      - "@DeltaKroneckerGithub_3065"
+      - "@DeltaKroneckerGithub_1981"
+      - "@DeltaKroneckerGithub_712"
+      - "@DeltaKroneckerGithub_2939"
+      - "@DeltaKroneckerGithub_828"
+      - "@DeltaKroneckerGithub_1553"
+      - "@DeltaKroneckerGithub_320"
+      - "@DeltaKroneckerGithub_2305"
+      - "@DeltaKroneckerGithub_2557"
+      - "@DeltaKroneckerGithub_134"
+      - "@DeltaKroneckerGithub_2186"
+      - "@DeltaKroneckerGithub_3072"
+      - "@DeltaKroneckerGithub_1714"
+      - "@DeltaKroneckerGithub_1009"
+      - "@DeltaKroneckerGithub_1773"
+      - "@DeltaKroneckerGithub_3206"
+      - "@DeltaKroneckerGithub_1012"
+      - "@DeltaKroneckerGithub_827"
+      - "@DeltaKroneckerGithub_1693"
+      - "@DeltaKroneckerGithub_2609"
+      - "@DeltaKroneckerGithub_1827"
+      - "@DeltaKroneckerGithub_2152"
+      - "@DeltaKroneckerGithub_1256"
+      - "@DeltaKroneckerGithub_512"
+      - "@DeltaKroneckerGithub_1955"
+      - "@DeltaKroneckerGithub_1556"
+      - "@DeltaKroneckerGithub_868"
+      - "@DeltaKroneckerGithub_3038"
+      - "@DeltaKroneckerGithub_288"
+      - "@DeltaKroneckerGithub_1510"
+      - "@DeltaKroneckerGithub_817"
+      - "@DeltaKroneckerGithub_2848"
+      - "@DeltaKroneckerGithub_956"
+      - "@DeltaKroneckerGithub_1782"
+      - "@DeltaKroneckerGithub_3229"
+      - "@DeltaKroneckerGithub_2002"
+      - "@DeltaKroneckerGithub_1380"
+      - "@DeltaKroneckerGithub_2389"
+      - "@DeltaKroneckerGithub_2265"
+      - "@DeltaKroneckerGithub_3108"
+      - "@DeltaKroneckerGithub_1741"
+      - "@DeltaKroneckerGithub_453"
+      - "@DeltaKroneckerGithub_2636"
+      - "@DeltaKroneckerGithub_2878"
+      - "@DeltaKroneckerGithub_1218"
+      - "@DeltaKroneckerGithub_930"
+      - "@DeltaKroneckerGithub_3186"
+      - "@DeltaKroneckerGithub_466"
+      - "@DeltaKroneckerGithub_1035"
+      - "@DeltaKroneckerGithub_1494"
+      - "@DeltaKroneckerGithub_3275"
+      - "@DeltaKroneckerGithub_2856"
+      - "@DeltaKroneckerGithub_2781"
+      - "@DeltaKroneckerGithub_1822"
+      - "@DeltaKroneckerGithub_2946"
+      - "@DeltaKroneckerGithub_2139"
+      - "@DeltaKroneckerGithub_971"
+      - "@DeltaKroneckerGithub_3168"
+      - "@DeltaKroneckerGithub_1998"
+      - "@DeltaKroneckerGithub_238"
+      - "@DeltaKroneckerGithub_1935"
+      - "@DeltaKroneckerGithub_1468"
+      - "@DeltaKroneckerGithub_2394"
+      - "@DeltaKroneckerGithub_244"
+      - "@DeltaKroneckerGithub_2176"
+      - "@DeltaKroneckerGithub_2442"
+      - "@DeltaKroneckerGithub_1077"
+      - "@DeltaKroneckerGithub_374"
+      - "@DeltaKroneckerGithub_2607"
+      - "@DeltaKroneckerGithub_2045"
+      - "@DeltaKroneckerGithub_1366"
+      - "@DeltaKroneckerGithub_2114"
+      - "@DeltaKroneckerGithub_762"
+      - "@DeltaKroneckerGithub_2421"
+      - "@DeltaKroneckerGithub_1075"
+      - "@DeltaKroneckerGithub_643"
+      - "@DeltaKroneckerGithub_2514"
+      - "@DeltaKroneckerGithub_2257"
+      - "@DeltaKroneckerGithub_796"
+      - "@DeltaKroneckerGithub_3112"
+      - "@DeltaKroneckerGithub_191"
+      - "@DeltaKroneckerGithub_2975"
+      - "@DeltaKroneckerGithub_1658"
+      - "@DeltaKroneckerGithub_2873"
+      - "@DeltaKroneckerGithub_1413"
+      - "@DeltaKroneckerGithub_2533"
+      - "@DeltaKroneckerGithub_2246"
+      - "@DeltaKroneckerGithub_1214"
+      - "@DeltaKroneckerGithub_3091"
+      - "@DeltaKroneckerGithub_1176"
+      - "@DeltaKroneckerGithub_1646"
+      - "@DeltaKroneckerGithub_1147"
+      - "@DeltaKroneckerGithub_623"
+      - "@DeltaKroneckerGithub_200"
+      - "@DeltaKroneckerGithub_144"
+      - "@DeltaKroneckerGithub_3315"
+      - "@DeltaKroneckerGithub_1440"
+      - "@DeltaKroneckerGithub_1772"
+      - "@DeltaKroneckerGithub_56"
+      - "@DeltaKroneckerGithub_953"
+      - "@DeltaKroneckerGithub_889"
+      - "@DeltaKroneckerGithub_2662"
+      - "@DeltaKroneckerGithub_2179"
+      - "@DeltaKroneckerGithub_3012"
+      - "@DeltaKroneckerGithub_311"
+      - "@DeltaKroneckerGithub_2581"
+      - "@DeltaKroneckerGithub_2048"
+      - "@DeltaKroneckerGithub_399"
+      - "@DeltaKroneckerGithub_2996"
+      - "@DeltaKroneckerGithub_104"
+      - "@DeltaKroneckerGithub_3157"
+      - "@DeltaKroneckerGithub_801"
+      - "@DeltaKroneckerGithub_2916"
+      - "@DeltaKroneckerGithub_549"
+      - "@DeltaKroneckerGithub_3053"
+      - "@DeltaKroneckerGithub_1988"
+      - "@DeltaKroneckerGithub_938"
+      - "@DeltaKroneckerGithub_2435"
+      - "@DeltaKroneckerGithub_385"
+      - "@DeltaKroneckerGithub_543"
+      - "@DeltaKroneckerGithub_2030"
+      - "@DeltaKroneckerGithub_2312"
+      - "@DeltaKroneckerGithub_408"
+      - "@DeltaKroneckerGithub_2820"
+      - "@DeltaKroneckerGithub_545"
+      - "@DeltaKroneckerGithub_3144"
+      - "@DeltaKroneckerGithub_2655"
+      - "@DeltaKroneckerGithub_1637"
+      - "@DeltaKroneckerGithub_379"
+      - "@DeltaKroneckerGithub_1976"
+      - "@DeltaKroneckerGithub_1341"
+      - "@DeltaKroneckerGithub_553"
+      - "@DeltaKroneckerGithub_3117"
+      - "@DeltaKroneckerGithub_2354"
+      - "@DeltaKroneckerGithub_2032"
+      - "@DeltaKroneckerGithub_3253"
+      - "@DeltaKroneckerGithub_414"
+      - "@DeltaKroneckerGithub_979"
+      - "@DeltaKroneckerGithub_1816"
+      - "@DeltaKroneckerGithub_2023"
+      - "@DeltaKroneckerGithub_118"
+      - "@DeltaKroneckerGithub_2684"
+      - "@DeltaKroneckerGithub_2365"
+      - "@DeltaKroneckerGithub_1621"
+      - "@DeltaKroneckerGithub_2506"
+      - "@DeltaKroneckerGithub_127"
+      - "@DeltaKroneckerGithub_3151"
+      - "@DeltaKroneckerGithub_1471"
+      - "@DeltaKroneckerGithub_1357"
+      - "@DeltaKroneckerGithub_2446"
+      - "@DeltaKroneckerGithub_3143"
+      - "@DeltaKroneckerGithub_876"
+      - "@DeltaKroneckerGithub_2549"
+      - "@DeltaKroneckerGithub_1306"
+      - "@DeltaKroneckerGithub_2038"
+      - "@DeltaKroneckerGithub_2392"
+      - "@DeltaKroneckerGithub_1310"
+      - "@DeltaKroneckerGithub_2325"
+      - "@DeltaKroneckerGithub_2180"
+      - "@DeltaKroneckerGithub_2750"
+      - "@DeltaKroneckerGithub_2618"
+      - "@DeltaKroneckerGithub_2566"
+      - "@DeltaKroneckerGithub_2183"
+      - "@DeltaKroneckerGithub_575"
+      - "@DeltaKroneckerGithub_1007"
+      - "@DeltaKroneckerGithub_1027"
+      - "@DeltaKroneckerGithub_2515"
+      - "@DeltaKroneckerGithub_1395"
+      - "@DeltaKroneckerGithub_1596"
+      - "@DeltaKroneckerGithub_2189"
+      - "@DeltaKroneckerGithub_941"
+      - "@DeltaKroneckerGithub_1476"
+      - "@DeltaKroneckerGithub_707"
+      - "@DeltaKroneckerGithub_664"
+      - "@DeltaKroneckerGithub_509"
+      - "@DeltaKroneckerGithub_1794"
+      - "@DeltaKroneckerGithub_880"
+      - "@DeltaKroneckerGithub_2723"
+      - "@DeltaKroneckerGithub_158"
+      - "@DeltaKroneckerGithub_1960"
+      - "@DeltaKroneckerGithub_1402"
+      - "@DeltaKroneckerGithub_847"
+      - "@DeltaKroneckerGithub_721"
+      - "@DeltaKroneckerGithub_1272"
+      - "@DeltaKroneckerGithub_975"
+      - "@DeltaKroneckerGithub_624"
+      - "@DeltaKroneckerGithub_1776"
+      - "@DeltaKroneckerGithub_2787"
+      - "@DeltaKroneckerGithub_1280"
+      - "@DeltaKroneckerGithub_2513"
+      - "@DeltaKroneckerGithub_335"
+      - "@DeltaKroneckerGithub_2219"
+      - "@DeltaKroneckerGithub_2595"
+      - "@DeltaKroneckerGithub_1113"
+      - "@DeltaKroneckerGithub_866"
+      - "@DeltaKroneckerGithub_1246"
+      - "@DeltaKroneckerGithub_2315"
+      - "@DeltaKroneckerGithub_1144"
+      - "@DeltaKroneckerGithub_2604"
+      - "@DeltaKroneckerGithub_84"
+      - "@DeltaKroneckerGithub_1419"
+      - "@DeltaKroneckerGithub_236"
+      - "@DeltaKroneckerGithub_431"
+      - "@DeltaKroneckerGithub_442"
+      - "@DeltaKroneckerGithub_985"
+      - "@DeltaKroneckerGithub_578"
+      - "@DeltaKroneckerGithub_765"
+      - "@DeltaKroneckerGithub_633"
+      - "@DeltaKroneckerGithub_2937"
+      - "@DeltaKroneckerGithub_3029"
+      - "@DeltaKroneckerGithub_2760"
+      - "@DeltaKroneckerGithub_1068"
+      - "@DeltaKroneckerGithub_82"
+      - "@DeltaKroneckerGithub_1577"
+      - "@DeltaKroneckerGithub_428"
+      - "@DeltaKroneckerGithub_2136"
+      - "@DeltaKroneckerGithub_2122"
+      - "@DeltaKroneckerGithub_1236"
+      - "@DeltaKroneckerGithub_1074"
+      - "@DeltaKroneckerGithub_1040"
+      - "@DeltaKroneckerGithub_517"
+      - "@DeltaKroneckerGithub_1011"
+      - "@DeltaKroneckerGithub_2654"
+      - "@DeltaKroneckerGithub_1369"
+      - "@DeltaKroneckerGithub_2218"
+      - "@DeltaKroneckerGithub_1361"
+      - "@DeltaKroneckerGithub_2458"
+      - "@DeltaKroneckerGithub_606"
+      - "@DeltaKroneckerGithub_485"
+      - "@DeltaKroneckerGithub_2158"
+      - "@DeltaKroneckerGithub_2793"
+
+rules:
+  - MATCH,PROXY

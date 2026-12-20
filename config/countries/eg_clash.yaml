@@ -61,33 +61,16 @@ dns:
 
 proxies:
   - name: "🇪🇬_1"
-    type: vless
-    server: "87.83.235.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    type: vmess
+    server: "87.83.235.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇬_2"
-    type: vless
-    server: "87.83.235.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
+    servername: "xmfhlpy.com"
 
 proxy-groups:
   - name: "PROXY"
@@ -105,7 +88,6 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇪🇬_1"
-      - "🇪🇬_2"
 
 
   - name: "Load Balance"
@@ -115,7 +97,6 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇪🇬_1"
-      - "🇪🇬_2"
 
 rules:
   - MATCH,PROXY

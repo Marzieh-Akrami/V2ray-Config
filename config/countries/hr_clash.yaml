@@ -61,8 +61,22 @@ dns:
 
 proxies:
   - name: "🇭🇷_1"
+    type: ss
+    server: "82.47.142.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇭🇷_2"
+    type: ss
+    server: "82.47.142.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇭🇷_3"
     type: vless
-    server: "82.47.142.7"
+    server: "82.47.142.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -74,9 +88,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇭🇷_2"
+  - name: "🇭🇷_4"
     type: vless
-    server: "82.47.142.16"
+    server: "82.47.142.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -106,6 +120,8 @@ proxy-groups:
     proxies:
       - "🇭🇷_1"
       - "🇭🇷_2"
+      - "🇭🇷_3"
+      - "🇭🇷_4"
 
 
   - name: "Load Balance"
@@ -116,6 +132,8 @@ proxy-groups:
     proxies:
       - "🇭🇷_1"
       - "🇭🇷_2"
+      - "🇭🇷_3"
+      - "🇭🇷_4"
 
 rules:
   - MATCH,PROXY

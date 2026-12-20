@@ -61,6 +61,46 @@ dns:
 
 proxies:
   - name: "🇹🇯_1"
+    type: ss
+    server: "186.241.190.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇯_2"
+    type: vmess
+    server: "186.241.190.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇹🇯_3"
+    type: vmess
+    server: "186.241.190.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇹🇯_4"
+    type: vmess
+    server: "leviko-tj4084.shopingggg.ir"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇹🇯_5"
     type: vless
     server: "186.241.190.7"
     port: 52014
@@ -74,7 +114,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇹🇯_2"
+  - name: "🇹🇯_6"
     type: vless
     server: "186.241.190.16"
     port: 52014
@@ -106,6 +146,10 @@ proxy-groups:
     proxies:
       - "🇹🇯_1"
       - "🇹🇯_2"
+      - "🇹🇯_3"
+      - "🇹🇯_4"
+      - "🇹🇯_5"
+      - "🇹🇯_6"
 
 
   - name: "Load Balance"
@@ -116,6 +160,10 @@ proxy-groups:
     proxies:
       - "🇹🇯_1"
       - "🇹🇯_2"
+      - "🇹🇯_3"
+      - "🇹🇯_4"
+      - "🇹🇯_5"
+      - "🇹🇯_6"
 
 rules:
   - MATCH,PROXY

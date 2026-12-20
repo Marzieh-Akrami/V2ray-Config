@@ -61,20 +61,69 @@ dns:
 
 proxies:
   - name: "🇪🇪_1"
-    type: vless
-    server: "158.173.197.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    type: ss
+    server: "158.173.197.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇪🇪_2"
+    type: ss
+    server: "leviko-ee6815.shopingggg.ir"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇪🇪_3"
+    type: ss
+    server: "5.253.176.70"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇪🇪_4"
+    type: ss
+    server: "158.173.197.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇪🇪_5"
+    type: vmess
+    server: "158.173.197.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
+    servername: "xmfhlpy.com"
+  - name: "🇪🇪_6"
+    type: vmess
+    server: "158.173.197.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇪🇪_7"
+    type: vless
+    server: "79.182.72.77"
+    port: 443
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "4d4f0et.ee5.tidalnest.shop"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇪_2"
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
+  - name: "🇪🇪_8"
     type: vless
     server: "4d4f0et.ee5.tidalnest.shop"
     port: 443
@@ -87,23 +136,9 @@ proxies:
     reality-opts:
       public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
       short-id: "e8295d03424ff37a"
-  - name: "🇪🇪_3"
+  - name: "🇪🇪_9"
     type: vless
-    server: "leviko-ee9832.shopingggg.ir"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇪🇪_4"
-    type: vless
-    server: "158.173.197.16"
+    server: "158.173.197.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -135,6 +170,11 @@ proxy-groups:
       - "🇪🇪_2"
       - "🇪🇪_3"
       - "🇪🇪_4"
+      - "🇪🇪_5"
+      - "🇪🇪_6"
+      - "🇪🇪_7"
+      - "🇪🇪_8"
+      - "🇪🇪_9"
 
 
   - name: "Load Balance"
@@ -147,6 +187,11 @@ proxy-groups:
       - "🇪🇪_2"
       - "🇪🇪_3"
       - "🇪🇪_4"
+      - "🇪🇪_5"
+      - "🇪🇪_6"
+      - "🇪🇪_7"
+      - "🇪🇪_8"
+      - "🇪🇪_9"
 
 rules:
   - MATCH,PROXY
