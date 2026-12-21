@@ -1,0 +1,1 @@
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@127.0.0.1:40443?security=tls&type=ws&host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560&sni=159.69.25.32&alpn=http%2F1.1&fp=chrome&allowInsecure=1#@DeltaKroneckerGithub%20%7C%20Sni-Spoofing

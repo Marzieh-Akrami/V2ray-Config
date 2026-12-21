@@ -1,0 +1,2 @@
+vless://f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242@88.218.44.7:8443?security=reality&sni=www.epson.com&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=grpc&serviceName=TunService&mode=gun#%F0%9F%87%B7%F0%9F%87%BA
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@186.246.28.49:3746?type=raw&security=reality&flow=xtls-rprx-vision&fp=edge&pbk=uWmWEP-3yby1yF0-MXoeVmFG2z8DOeAOblhr8i9y6nA&sid=a0dd06e4e2e56ee6&sni=r1.vertexcdn.top#%F0%9F%87%B7%F0%9F%87%BA

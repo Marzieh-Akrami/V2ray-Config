@@ -60,17 +60,36 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "🇪🇬_1"
-    type: vmess
-    server: "87.83.235.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇷🇺_1"
+    type: vless
+    server: "88.218.44.7"
+    port: 8443
+    uuid: "f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "xmfhlpy.com"
+    servername: "www.epson.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8"
+      short-id: ""
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "TunService"
+  - name: "🇷🇺_2"
+    type: vless
+    server: "186.246.28.49"
+    port: 3746
+    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "r1.vertexcdn.top"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "uWmWEP-3yby1yF0-MXoeVmFG2z8DOeAOblhr8i9y6nA"
+      short-id: "a0dd06e4e2e56ee6"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -87,7 +106,8 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "🇪🇬_1"
+      - "🇷🇺_1"
+      - "🇷🇺_2"
 
 
   - name: "Load Balance"
@@ -96,7 +116,8 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "🇪🇬_1"
+      - "🇷🇺_1"
+      - "🇷🇺_2"
 
 rules:
   - MATCH,PROXY

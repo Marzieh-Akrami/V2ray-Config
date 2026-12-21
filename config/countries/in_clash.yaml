@@ -83,7 +83,7 @@ proxies:
     udp: true
   - name: "🇮🇳_4"
     type: vmess
-    server: "155.117.141.15"
+    server: "155.117.141.6"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -94,6 +94,28 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇮🇳_5"
     type: vmess
+    server: "155.117.141.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇮🇳_6"
+    type: vmess
+    server: "155.117.141.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇮🇳_7"
+    type: vmess
     server: "155.117.141.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -103,7 +125,43 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇮🇳_6"
+  - name: "🇮🇳_8"
+    type: vless
+    server: "194.61.31.126"
+    port: 2053
+    uuid: "b0935e1d-241b-403f-a571-d56ff3ecfb54"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI"
+      short-id: "83877c9bc8b1934e"
+  - name: "🇮🇳_9"
+    type: vless
+    server: "in.smrtai.top"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇮🇳_10"
+    type: vless
+    server: "185.67.126.88"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "kuruish.org"
+    client-fingerprint: "chrome"
+  - name: "🇮🇳_11"
     type: vless
     server: "155.117.141.7"
     port: 52014
@@ -117,43 +175,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇮🇳_7"
-    type: vless
-    server: "185.67.126.88"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "kuruish.org"
-    client-fingerprint: "chrome"
-  - name: "🇮🇳_8"
-    type: vless
-    server: "in.smrtai.top"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇮🇳_9"
-    type: vless
-    server: "194.61.31.126"
-    port: 2053
-    uuid: "b0935e1d-241b-403f-a571-d56ff3ecfb54"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI"
-      short-id: "83877c9bc8b1934e"
-  - name: "🇮🇳_10"
+  - name: "🇮🇳_12"
     type: vless
     server: "155.117.141.16"
     port: 52014
@@ -162,7 +184,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
@@ -193,6 +215,8 @@ proxy-groups:
       - "🇮🇳_8"
       - "🇮🇳_9"
       - "🇮🇳_10"
+      - "🇮🇳_11"
+      - "🇮🇳_12"
 
 
   - name: "Load Balance"
@@ -211,6 +235,8 @@ proxy-groups:
       - "🇮🇳_8"
       - "🇮🇳_9"
       - "🇮🇳_10"
+      - "🇮🇳_11"
+      - "🇮🇳_12"
 
 rules:
   - MATCH,PROXY

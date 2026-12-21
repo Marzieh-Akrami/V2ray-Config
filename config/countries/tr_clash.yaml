@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇹🇷_1"
     type: ss
-    server: "168.222.66.18"
+    server: "leviko-tr1857.shopingggg.ir"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -83,12 +83,33 @@ proxies:
     udp: true
   - name: "🇹🇷_4"
     type: ss
+    server: "trtn.fusetea.ir"
+    port: 4050
+    cipher: "chacha20-ietf-poly1305"
+    password: "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+    udp: true
+  - name: "🇹🇷_5"
+    type: ss
+    server: "168.222.66.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇷_6"
+    type: ss
     server: "168.222.66.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇹🇷_5"
+  - name: "🇹🇷_7"
+    type: ss
+    server: "168.222.66.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇷_8"
     type: vmess
     server: "168.222.66.17"
     port: 1270
@@ -99,96 +120,18 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇹🇷_6"
-    type: vless
-    server: "188.132.174.106"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_7"
-    type: vless
-    server: "6eceedt.tr2.safetunn.shop"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_8"
-    type: vless
-    server: "79.182.72.146"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-    flow: "xtls-rprx-vision"
   - name: "🇹🇷_9"
-    type: vless
-    server: "pnl.tiop.site"
-    port: 8080
-    uuid: "7d136cb1-7132-422b-9e2b-22891d0159e3"
+    type: vmess
+    server: "168.222.66.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "beta.www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk"
-      short-id: "f4f0cf"
+    servername: "xmfhlpy.com"
   - name: "🇹🇷_10"
-    type: vless
-    server: "tajomk.co.uk"
-    port: 2083
-    uuid: "b56a7590-d6fc-461f-8bbf-bbaa02e33747"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "tajomk.co.uk"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU"
-      short-id: "8f1672adae6b9a11"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_11"
-    type: vless
-    server: "168.222.66.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_12"
-    type: vless
-    server: "87.76.154.28"
-    port: 57231
-    uuid: "c34a41b6-598f-46ac-bea3-8b39a906f922"
-    udp: true
-  - name: "🇹🇷_13"
     type: vless
     server: "38.17.64.196"
     port: 443
@@ -202,9 +145,51 @@ proxies:
       public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
       short-id: "35743ad235e9b7aa"
     flow: "xtls-rprx-vision"
+  - name: "🇹🇷_11"
+    type: vless
+    server: "109.66.98.63"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "33999at.de22.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
+      short-id: "217d9020b82aa769"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_12"
+    type: vless
+    server: "tajomk.co.uk"
+    port: 2083
+    uuid: "b56a7590-d6fc-461f-8bbf-bbaa02e33747"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "tajomk.co.uk"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU"
+      short-id: "8f1672adae6b9a11"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_13"
+    type: vless
+    server: "tr.zweshop.ir"
+    port: 443
+    uuid: "7cf8e1e5-6124-4953-bafb-75832b40abc0"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "play.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "E5hpT3rlTIuWVGcgA6_UDrv3q6G4BGHtI8xe-oXPV0A"
+      short-id: "e254ee3a57dfab7d"
+    flow: "xtls-rprx-vision"
   - name: "🇹🇷_14"
     type: vless
-    server: "leviko-tr5724.shopingggg.ir"
+    server: "168.222.66.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -215,6 +200,76 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_15"
+    type: vless
+    server: "196.196.148.187"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "33999at.de22.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
+      short-id: "217d9020b82aa769"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_16"
+    type: vless
+    server: "UNKNOWN.SUBNEXUS.TOP"
+    port: 443
+    uuid: "fa84ac51-da15-41d3-846f-7a89b92332e9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.yahoo.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs"
+      short-id: "6a8b59d74c19a6bf"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_17"
+    type: vless
+    server: "6eceedt.tr2.safetunn.shop"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_18"
+    type: vless
+    server: "38.17.64.132"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_19"
+    type: vless
+    server: "79.182.72.146"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -246,6 +301,11 @@ proxy-groups:
       - "🇹🇷_12"
       - "🇹🇷_13"
       - "🇹🇷_14"
+      - "🇹🇷_15"
+      - "🇹🇷_16"
+      - "🇹🇷_17"
+      - "🇹🇷_18"
+      - "🇹🇷_19"
 
 
   - name: "Load Balance"
@@ -268,6 +328,11 @@ proxy-groups:
       - "🇹🇷_12"
       - "🇹🇷_13"
       - "🇹🇷_14"
+      - "🇹🇷_15"
+      - "🇹🇷_16"
+      - "🇹🇷_17"
+      - "🇹🇷_18"
+      - "🇹🇷_19"
 
 rules:
   - MATCH,PROXY

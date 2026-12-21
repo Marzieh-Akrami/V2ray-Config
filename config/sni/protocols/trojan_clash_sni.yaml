@@ -60,18 +60,18 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "@DeltaKroneckerGithub_2407"
+  - name: "@DeltaKroneckerGithub_2815"
     type: trojan
     server: "127.0.0.1"
     port: 40443
-    password: "SvCfTrojanbcdd0a945ddc"
-    sni: "proxy.csctvawtfagent.com"
+    password: "xhl549341"
+    sni: "tro.baiyi.cloudns.org"
     skip-cert-verify: true
     udp: true
     network: ws
     ws-opts:
-      path: "/trojan-cf"
-  - name: "@DeltaKroneckerGithub_2436"
+      path: "/"
+  - name: "@DeltaKroneckerGithub_2817"
     type: trojan
     server: "127.0.0.1"
     port: 40443
@@ -84,7 +84,59 @@ proxies:
       path: "/trojan-cf"
       headers:
         Host: "proxy.csctvawtfagent.com"
-  - name: "@DeltaKroneckerGithub_2454"
+  - name: "@DeltaKroneckerGithub_2823"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
+    sni: "jiangjc.pages.dev"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "jiangjc.pages.dev"
+  - name: "@DeltaKroneckerGithub_2830"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "790c6741-ea40-4af2-99e5-8eaf193d8acc"
+    sni: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
+      headers:
+        Host: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+  - name: "@DeltaKroneckerGithub_2854"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
+  - name: "@DeltaKroneckerGithub_2867"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "c08498df-c401-4371-b517-159ccd497137"
+    sni: "vota-hp92.kabe-j644wz.workers.dev"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/stream/DEVCOP/159ccd497137/loc-0?ed=2048"
+      headers:
+        Host: "vota-hp92.kabe-j644wz.workers.dev"
+  - name: "@DeltaKroneckerGithub_2869"
     type: trojan
     server: "127.0.0.1"
     port: 40443
@@ -113,9 +165,13 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "@DeltaKroneckerGithub_2407"
-      - "@DeltaKroneckerGithub_2436"
-      - "@DeltaKroneckerGithub_2454"
+      - "@DeltaKroneckerGithub_2815"
+      - "@DeltaKroneckerGithub_2817"
+      - "@DeltaKroneckerGithub_2823"
+      - "@DeltaKroneckerGithub_2830"
+      - "@DeltaKroneckerGithub_2854"
+      - "@DeltaKroneckerGithub_2867"
+      - "@DeltaKroneckerGithub_2869"
 
 
   - name: "Load Balance"
@@ -124,9 +180,13 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "@DeltaKroneckerGithub_2407"
-      - "@DeltaKroneckerGithub_2436"
-      - "@DeltaKroneckerGithub_2454"
+      - "@DeltaKroneckerGithub_2815"
+      - "@DeltaKroneckerGithub_2817"
+      - "@DeltaKroneckerGithub_2823"
+      - "@DeltaKroneckerGithub_2830"
+      - "@DeltaKroneckerGithub_2854"
+      - "@DeltaKroneckerGithub_2867"
+      - "@DeltaKroneckerGithub_2869"
 
 rules:
   - MATCH,PROXY

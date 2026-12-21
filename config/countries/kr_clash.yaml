@@ -62,36 +62,36 @@ dns:
 proxies:
   - name: "🇰🇷_1"
     type: ss
-    server: "158.247.233.85"
+    server: "141.164.37.134"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇰🇷_2"
     type: ss
-    server: "141.164.37.134"
+    server: "141.164.34.105"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇰🇷_3"
     type: ss
-    server: "141.164.34.105"
+    server: "141.164.37.134"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇰🇷_4"
     type: ss
-    server: "141.164.37.134"
+    server: "158.247.233.85"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇰🇷_5"
     type: vmess
-    server: "141.164.54.56"
-    port: 11371
+    server: "141.164.34.105"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -101,8 +101,8 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇰🇷_6"
     type: vmess
-    server: "141.164.34.105"
-    port: 1270
+    server: "141.164.54.56"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -123,17 +123,6 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇰🇷_8"
     type: vmess
-    server: "158.247.225.206"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇰🇷_9"
-    type: vmess
     server: "158.247.233.85"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -143,7 +132,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇰🇷_10"
+  - name: "🇰🇷_9"
     type: vmess
     server: "129.154.61.196"
     port: 800
@@ -151,12 +140,23 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇰🇷_10"
+    type: vmess
+    server: "158.247.225.206"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇰🇷_11"
     type: trojan
-    server: "official.seoulcityhall.com.ua"
-    port: 2053
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.seoulcityhall.com.ua"
+    server: "158.247.253.243"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "158.247.253.243"
     skip-cert-verify: true
     udp: true
   - name: "🇰🇷_12"
@@ -168,22 +168,6 @@ proxies:
     skip-cert-verify: true
     udp: true
   - name: "🇰🇷_13"
-    type: trojan
-    server: "158.247.253.243"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "158.247.253.243"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇰🇷_14"
-    type: trojan
-    server: "official.seoulcitygovernment.com.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.seoulcitygovernment.com.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇰🇷_15"
     type: vless
     server: "141.164.34.105"
     port: 8443
@@ -226,8 +210,6 @@ proxy-groups:
       - "🇰🇷_11"
       - "🇰🇷_12"
       - "🇰🇷_13"
-      - "🇰🇷_14"
-      - "🇰🇷_15"
 
 
   - name: "Load Balance"
@@ -249,8 +231,6 @@ proxy-groups:
       - "🇰🇷_11"
       - "🇰🇷_12"
       - "🇰🇷_13"
-      - "🇰🇷_14"
-      - "🇰🇷_15"
 
 rules:
   - MATCH,PROXY
