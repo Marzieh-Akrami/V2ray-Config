@@ -69,7 +69,7 @@ proxies:
     udp: true
   - name: "🇨🇿_2"
     type: ss
-    server: "152.233.16.130"
+    server: "91.146.124.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -82,6 +82,20 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇿_4"
+    type: ss
+    server: "152.233.16.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇿_5"
+    type: ss
+    server: "152.233.16.130"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇿_6"
     type: vmess
     server: "91.146.124.8"
     port: 1270
@@ -92,7 +106,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇨🇿_5"
+  - name: "🇨🇿_7"
+    type: vless
+    server: "153.76.190.48"
+    port: 443
+    uuid: "5c6adb19-62ea-4ff5-bf94-d10c6c03802e"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "wiki.wetkiss.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "47hpphduzqRFoqZoPU0WBbpuBnIcSxmuiLkpfU9jmTA"
+      short-id: "7ab6a48d34079ca2"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇿_8"
     type: vless
     server: "91.146.124.16"
     port: 52014
@@ -127,6 +155,9 @@ proxy-groups:
       - "🇨🇿_3"
       - "🇨🇿_4"
       - "🇨🇿_5"
+      - "🇨🇿_6"
+      - "🇨🇿_7"
+      - "🇨🇿_8"
 
 
   - name: "Load Balance"
@@ -140,6 +171,9 @@ proxy-groups:
       - "🇨🇿_3"
       - "🇨🇿_4"
       - "🇨🇿_5"
+      - "🇨🇿_6"
+      - "🇨🇿_7"
+      - "🇨🇿_8"
 
 rules:
   - MATCH,PROXY

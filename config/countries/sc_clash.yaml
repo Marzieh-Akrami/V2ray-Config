@@ -62,20 +62,6 @@ dns:
 proxies:
   - name: "🇸🇨_1"
     type: vless
-    server: "199.19.77.70"
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "da1c91t.es2.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
-      short-id: "495b02e4ce9bacd3"
-    flow: "xtls-rprx-vision"
-  - name: "🇸🇨_2"
-    type: vless
     server: "169.40.37.218"
     port: 25330
     uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
@@ -88,7 +74,7 @@ proxies:
       public-key: "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8"
       short-id: "d5ecb7f638c7d229"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇨_3"
+  - name: "🇸🇨_2"
     type: vless
     server: "196.242.3.52"
     port: 443
@@ -102,6 +88,36 @@ proxies:
       public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
       short-id: "495b02e4ce9bacd3"
     flow: "xtls-rprx-vision"
+  - name: "🇸🇨_3"
+    type: vless
+    server: "199.19.77.70"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "da1c91t.es2.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇨_4"
+    type: vless
+    server: "196.196.149.4"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ec5a2bg.es2.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8"
+      short-id: "5bdc33e6167b1475"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "fbff9296e4c2"
 
 proxy-groups:
   - name: "PROXY"
@@ -121,6 +137,7 @@ proxy-groups:
       - "🇸🇨_1"
       - "🇸🇨_2"
       - "🇸🇨_3"
+      - "🇸🇨_4"
 
 
   - name: "Load Balance"
@@ -132,6 +149,7 @@ proxy-groups:
       - "🇸🇨_1"
       - "🇸🇨_2"
       - "🇸🇨_3"
+      - "🇸🇨_4"
 
 rules:
   - MATCH,PROXY

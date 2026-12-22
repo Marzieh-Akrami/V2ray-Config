@@ -76,12 +76,15 @@ proxies:
     udp: true
   - name: "🇲🇾_3"
     type: vmess
-    server: "47.250.135.244"
-    port: 10000
-    uuid: "aedc66b8-99d7-4a21-8310-61870e7f870d"
+    server: "152.233.3.33"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇲🇾_4"
     type: trojan
     server: "47.250.84.25"
@@ -90,6 +93,20 @@ proxies:
     sni: "47.250.84.25"
     skip-cert-verify: true
     udp: true
+  - name: "🇲🇾_5"
+    type: vless
+    server: "104.233.251.173"
+    port: 443
+    uuid: "ecf94f91-d273-44d6-aa61-b57b67668141"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.17173.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4"
+      short-id: "8bf0455972fa9141"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -110,6 +127,7 @@ proxy-groups:
       - "🇲🇾_2"
       - "🇲🇾_3"
       - "🇲🇾_4"
+      - "🇲🇾_5"
 
 
   - name: "Load Balance"
@@ -122,6 +140,7 @@ proxy-groups:
       - "🇲🇾_2"
       - "🇲🇾_3"
       - "🇲🇾_4"
+      - "🇲🇾_5"
 
 rules:
   - MATCH,PROXY

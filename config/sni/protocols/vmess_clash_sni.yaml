@@ -60,7 +60,7 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "@DeltaKroneckerGithub_1860"
+  - name: "@DeltaKroneckerGithub_1951"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -74,7 +74,22 @@ proxies:
     network: ws
     ws-opts:
       path: "/lMnsZUN4/"
-  - name: "@DeltaKroneckerGithub_1872"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_1958"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws?ed=2048"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_1968"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -90,64 +105,7 @@ proxies:
       path: "/hls/cctv5phd.m3u8"
       headers:
         Host: "guanwang.awsno.com"
-  - name: "@DeltaKroneckerGithub_1883"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-  - name: "@DeltaKroneckerGithub_1892"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_1918"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_1923"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "59cb4547-90df-4a42-80a9-f610d15b0323"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/111"
-  - name: "@DeltaKroneckerGithub_1931"
+  - name: "@DeltaKroneckerGithub_1972"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -164,261 +122,6 @@ proxies:
     type: vmess
     server: "127.0.0.1"
     port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2017"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "d6f852a4-7eee-4d79-bca6-824e52193ba1"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
-  - name: "@DeltaKroneckerGithub_2019"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/cctv13.m3u8"
-      headers:
-        Host: "jp01.a0a.xyz"
-  - name: "@DeltaKroneckerGithub_2055"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2072"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws?ed"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2088"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2092"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "27848739-7e62-4138-9fd3-938a63964b6b"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY"
-  - name: "@DeltaKroneckerGithub_2102"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-  - name: "@DeltaKroneckerGithub_2117"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "ee716238-0808-4db5-a6be-145dab475114"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "avgobeat.org"
-    network: ws
-    ws-opts:
-      path: "/linkvws"
-      headers:
-        Host: "avgobeat.org"
-  - name: "@DeltaKroneckerGithub_2124"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2157"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "guanwang.awsno.com"
-    network: ws
-    ws-opts:
-      path: "/hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
-  - name: "@DeltaKroneckerGithub_2165"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/vmess"
-  - name: "@DeltaKroneckerGithub_2175"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/vmess/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
-      headers:
-        Host: "google.com"
-  - name: "@DeltaKroneckerGithub_2185"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws?ed=2048"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2188"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2207"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2216"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-  - name: "@DeltaKroneckerGithub_2224"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws?ed=2048"
-  - name: "@DeltaKroneckerGithub_2253"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
     uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
     alterId: 0
     cipher: "auto"
@@ -431,229 +134,7 @@ proxies:
       path: "/lMnsZUN4/"
       headers:
         Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2257"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2274"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-  - name: "@DeltaKroneckerGithub_2281"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2289"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2294"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "44e4b174-fc3d-44da-94c5-4ef12ddedd33"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "@DeltaKroneckerGithub_2296"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2335"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-  - name: "@DeltaKroneckerGithub_2339"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/vmess/"
-      headers:
-        Host: "172.111.146.64"
-  - name: "@DeltaKroneckerGithub_2343"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2350"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2355"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2363"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws?ed=2048"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2371"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2384"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2412"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "127.0.0.1"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2416"
+  - name: "@DeltaKroneckerGithub_2005"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -666,331 +147,7 @@ proxies:
       path: "/ws?ed=2048"
       headers:
         Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2445"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "nomino.11hi8itbaf.workers.dev"
-    network: ws
-    ws-opts:
-      path: "/guanwang.awsno.com/hls/cctv5phd.m3u8"
-      headers:
-        Host: "nomino.11hi8itbaf.workers.dev"
-  - name: "@DeltaKroneckerGithub_2453"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2462"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2471"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "nomino.11hi8itbaf.workers.dev"
-    network: ws
-    ws-opts:
-      path: "/guanwang.awsno.com/hls/cctv5phd.m3u8"
-      headers:
-        Host: "nomino.11hi8itbaf.workers.dev"
-  - name: "@DeltaKroneckerGithub_2474"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "profession-clarke-adrian-somebody.trycloudflare.com"
-    network: ws
-    ws-opts:
-      path: "/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm"
-      headers:
-        Host: "profession-clarke-adrian-somebody.trycloudflare.com"
-  - name: "@DeltaKroneckerGithub_2490"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/vless"
-  - name: "@DeltaKroneckerGithub_2492"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "9315d5cd-56fd-40c9-83c8-d5a26aaded8f"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "google.whatsapp.snapp.torob.basalam.fortresshost.ir."
-  - name: "@DeltaKroneckerGithub_2495"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws?ed=2048"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2519"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/cctv13.m3u8"
-      headers:
-        Host: "132.145.80.230"
-  - name: "@DeltaKroneckerGithub_2525"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-  - name: "@DeltaKroneckerGithub_2530"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-  - name: "@DeltaKroneckerGithub_2551"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2556"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "127.0.0.1"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2569"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2597"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "c2739007-0b45-4799-8c8f-63265965d926"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "@DeltaKroneckerGithub_2612"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "127.0.0.1"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2614"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2645"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "@DeltaKroneckerGithub_2654"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "vmess.lbw666.dpdns.org"
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2661"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "vmess.lbw666.dpdns.org"
-  - name: "@DeltaKroneckerGithub_2664"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/vmess/"
-  - name: "@DeltaKroneckerGithub_2672"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "v2ray1.dozapp.xyz"
-    network: ws
-    ws-opts:
-      path: "/lMnsZUN4/"
-      headers:
-        Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2676"
-    type: vmess
-    server: "127.0.0.1"
-    port: 40443
-    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "@DeltaKroneckerGithub_2697"
+  - name: "@DeltaKroneckerGithub_2011"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -1004,7 +161,7 @@ proxies:
     network: ws
     ws-opts:
       path: "/hls/cctv5phd.m3u8"
-  - name: "@DeltaKroneckerGithub_2724"
+  - name: "@DeltaKroneckerGithub_2021"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -1018,7 +175,126 @@ proxies:
     network: ws
     ws-opts:
       path: "/lMnsZUN4/"
-  - name: "@DeltaKroneckerGithub_2738"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2023"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2026"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+  - name: "@DeltaKroneckerGithub_2033"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2042"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "a25cbf11-2908-4a1b-a3a8-9a571777dca3"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vmess/?ed"
+      headers:
+        Host: "google.com"
+  - name: "@DeltaKroneckerGithub_2059"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "430a785b-5eaf-42a8-83c0-7f08aa42639a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "proud-serves-broadband-covering.trycloudflare.com"
+    network: ws
+    ws-opts:
+      path: "/430a785b-5eaf-42a8-83c0-7f08aa42639a-vm"
+      headers:
+        Host: "proud-serves-broadband-covering.trycloudflare.com"
+  - name: "@DeltaKroneckerGithub_2086"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2163"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2171"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "9315d5cd-56fd-40c9-83c8-d5a26aaded8f"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "google.whatsapp.snapp.torob.basalam.fortresshost.ir."
+  - name: "@DeltaKroneckerGithub_2177"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -1031,8 +307,89 @@ proxies:
     servername: "vmess.lbw666.dpdns.org"
     network: ws
     ws-opts:
-      path: "/ws?ed=2048"
-  - name: "@DeltaKroneckerGithub_2768"
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2179"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2194"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vmess"
+  - name: "@DeltaKroneckerGithub_2208"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2214"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_2225"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "c2739007-0b45-4799-8c8f-63265965d926"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_2237"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "guanwang.awsno.com"
+    network: ws
+    ws-opts:
+      path: "/hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM"
+  - name: "@DeltaKroneckerGithub_2242"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -1048,7 +405,93 @@ proxies:
       path: "/lMnsZUN4/"
       headers:
         Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2771"
+  - name: "@DeltaKroneckerGithub_2248"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2299"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "🇮🇳IN-152.67.8.205-0193 | 1.166MB"
+  - name: "@DeltaKroneckerGithub_2312"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "c3bde296-8e44-4b8c-a325-577d5b3cc7c8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/vless"
+  - name: "@DeltaKroneckerGithub_2316"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_2329"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2331"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "2aef2302-fc3f-4e92-81c4-0edea047d6ff"
+    alterId: 0
+    cipher: "aes-128-gcm"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev"
+    network: ws
+    ws-opts:
+      path: "/api/v1/stream/main/m/2aef2302-fc3f-4e92-81c4-0edea047d6ff"
+      headers:
+        Host: "mf-panel-7d4y9.mohammad-ahmadzadegan98.workers.dev"
+  - name: "@DeltaKroneckerGithub_2341"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -1064,7 +507,7 @@ proxies:
       path: "/lMnsZUN4/"
       headers:
         Host: "v2ray1.dozapp.xyz"
-  - name: "@DeltaKroneckerGithub_2773"
+  - name: "@DeltaKroneckerGithub_2354"
     type: vmess
     server: "127.0.0.1"
     port: 40443
@@ -1077,6 +520,493 @@ proxies:
       path: "/cctv13.m3u8"
       headers:
         Host: "129.146.77.248"
+  - name: "@DeltaKroneckerGithub_2374"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_2418"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "ee716238-0808-4db5-a6be-145dab475114"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "avgobeat.org"
+    network: ws
+    ws-opts:
+      path: "/linkvws"
+  - name: "@DeltaKroneckerGithub_2420"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws?ed"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2447"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2457"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2461"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2468"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2470"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2480"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws?ed=2048"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2492"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_2534"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "8a3d03bc-9b35-43b4-d901-c8531f2bbc6d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/pages"
+      headers:
+        Host: "8.222.172.146"
+  - name: "@DeltaKroneckerGithub_2545"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2553"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2574"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "d6f852a4-7eee-4d79-bca6-824e52193ba1"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
+  - name: "@DeltaKroneckerGithub_2576"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "6ff08aee-7083-4ba1-a454-4555cde8dc18"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_2592"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2604"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_2615"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2619"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2647"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_2666"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2675"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+  - name: "@DeltaKroneckerGithub_2711"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2729"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/cctv13.m3u8"
+      headers:
+        Host: "132.145.80.230"
+  - name: "@DeltaKroneckerGithub_2743"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2759"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/ws?ed=2048"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2762"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2766"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2788"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2813"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "127.0.0.1"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2840"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
+  - name: "@DeltaKroneckerGithub_2877"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "0cf6d970-3f1d-4aae-a989-92a8f76ae3db"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "vmess.lbw666.dpdns.org"
+    network: ws
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "vmess.lbw666.dpdns.org"
+  - name: "@DeltaKroneckerGithub_2882"
+    type: vmess
+    server: "127.0.0.1"
+    port: 40443
+    uuid: "60441548-b68e-43b2-8191-e3b884be4b3c"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "v2ray1.dozapp.xyz"
+    network: ws
+    ws-opts:
+      path: "/lMnsZUN4/"
+      headers:
+        Host: "v2ray1.dozapp.xyz"
 
 proxy-groups:
   - name: "PROXY"
@@ -1093,77 +1023,71 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "@DeltaKroneckerGithub_1860"
-      - "@DeltaKroneckerGithub_1872"
-      - "@DeltaKroneckerGithub_1883"
-      - "@DeltaKroneckerGithub_1892"
-      - "@DeltaKroneckerGithub_1918"
-      - "@DeltaKroneckerGithub_1923"
-      - "@DeltaKroneckerGithub_1931"
+      - "@DeltaKroneckerGithub_1951"
+      - "@DeltaKroneckerGithub_1958"
+      - "@DeltaKroneckerGithub_1968"
+      - "@DeltaKroneckerGithub_1972"
       - "@DeltaKroneckerGithub_1974"
-      - "@DeltaKroneckerGithub_2017"
-      - "@DeltaKroneckerGithub_2019"
-      - "@DeltaKroneckerGithub_2055"
-      - "@DeltaKroneckerGithub_2072"
-      - "@DeltaKroneckerGithub_2088"
-      - "@DeltaKroneckerGithub_2092"
-      - "@DeltaKroneckerGithub_2102"
-      - "@DeltaKroneckerGithub_2117"
-      - "@DeltaKroneckerGithub_2124"
-      - "@DeltaKroneckerGithub_2157"
-      - "@DeltaKroneckerGithub_2165"
-      - "@DeltaKroneckerGithub_2175"
-      - "@DeltaKroneckerGithub_2185"
-      - "@DeltaKroneckerGithub_2188"
-      - "@DeltaKroneckerGithub_2207"
-      - "@DeltaKroneckerGithub_2216"
-      - "@DeltaKroneckerGithub_2224"
-      - "@DeltaKroneckerGithub_2253"
-      - "@DeltaKroneckerGithub_2257"
-      - "@DeltaKroneckerGithub_2274"
-      - "@DeltaKroneckerGithub_2281"
-      - "@DeltaKroneckerGithub_2289"
-      - "@DeltaKroneckerGithub_2294"
-      - "@DeltaKroneckerGithub_2296"
-      - "@DeltaKroneckerGithub_2335"
-      - "@DeltaKroneckerGithub_2339"
-      - "@DeltaKroneckerGithub_2343"
-      - "@DeltaKroneckerGithub_2350"
-      - "@DeltaKroneckerGithub_2355"
-      - "@DeltaKroneckerGithub_2363"
-      - "@DeltaKroneckerGithub_2371"
-      - "@DeltaKroneckerGithub_2384"
-      - "@DeltaKroneckerGithub_2412"
-      - "@DeltaKroneckerGithub_2416"
-      - "@DeltaKroneckerGithub_2445"
-      - "@DeltaKroneckerGithub_2453"
-      - "@DeltaKroneckerGithub_2462"
-      - "@DeltaKroneckerGithub_2471"
-      - "@DeltaKroneckerGithub_2474"
-      - "@DeltaKroneckerGithub_2490"
+      - "@DeltaKroneckerGithub_2005"
+      - "@DeltaKroneckerGithub_2011"
+      - "@DeltaKroneckerGithub_2021"
+      - "@DeltaKroneckerGithub_2023"
+      - "@DeltaKroneckerGithub_2026"
+      - "@DeltaKroneckerGithub_2033"
+      - "@DeltaKroneckerGithub_2042"
+      - "@DeltaKroneckerGithub_2059"
+      - "@DeltaKroneckerGithub_2086"
+      - "@DeltaKroneckerGithub_2163"
+      - "@DeltaKroneckerGithub_2171"
+      - "@DeltaKroneckerGithub_2177"
+      - "@DeltaKroneckerGithub_2179"
+      - "@DeltaKroneckerGithub_2194"
+      - "@DeltaKroneckerGithub_2208"
+      - "@DeltaKroneckerGithub_2214"
+      - "@DeltaKroneckerGithub_2225"
+      - "@DeltaKroneckerGithub_2237"
+      - "@DeltaKroneckerGithub_2242"
+      - "@DeltaKroneckerGithub_2248"
+      - "@DeltaKroneckerGithub_2299"
+      - "@DeltaKroneckerGithub_2312"
+      - "@DeltaKroneckerGithub_2316"
+      - "@DeltaKroneckerGithub_2329"
+      - "@DeltaKroneckerGithub_2331"
+      - "@DeltaKroneckerGithub_2341"
+      - "@DeltaKroneckerGithub_2354"
+      - "@DeltaKroneckerGithub_2374"
+      - "@DeltaKroneckerGithub_2418"
+      - "@DeltaKroneckerGithub_2420"
+      - "@DeltaKroneckerGithub_2447"
+      - "@DeltaKroneckerGithub_2457"
+      - "@DeltaKroneckerGithub_2461"
+      - "@DeltaKroneckerGithub_2468"
+      - "@DeltaKroneckerGithub_2470"
+      - "@DeltaKroneckerGithub_2480"
       - "@DeltaKroneckerGithub_2492"
-      - "@DeltaKroneckerGithub_2495"
-      - "@DeltaKroneckerGithub_2519"
-      - "@DeltaKroneckerGithub_2525"
-      - "@DeltaKroneckerGithub_2530"
-      - "@DeltaKroneckerGithub_2551"
-      - "@DeltaKroneckerGithub_2556"
-      - "@DeltaKroneckerGithub_2569"
-      - "@DeltaKroneckerGithub_2597"
-      - "@DeltaKroneckerGithub_2612"
-      - "@DeltaKroneckerGithub_2614"
-      - "@DeltaKroneckerGithub_2645"
-      - "@DeltaKroneckerGithub_2654"
-      - "@DeltaKroneckerGithub_2661"
-      - "@DeltaKroneckerGithub_2664"
-      - "@DeltaKroneckerGithub_2672"
-      - "@DeltaKroneckerGithub_2676"
-      - "@DeltaKroneckerGithub_2697"
-      - "@DeltaKroneckerGithub_2724"
-      - "@DeltaKroneckerGithub_2738"
-      - "@DeltaKroneckerGithub_2768"
-      - "@DeltaKroneckerGithub_2771"
-      - "@DeltaKroneckerGithub_2773"
+      - "@DeltaKroneckerGithub_2534"
+      - "@DeltaKroneckerGithub_2545"
+      - "@DeltaKroneckerGithub_2553"
+      - "@DeltaKroneckerGithub_2574"
+      - "@DeltaKroneckerGithub_2576"
+      - "@DeltaKroneckerGithub_2592"
+      - "@DeltaKroneckerGithub_2604"
+      - "@DeltaKroneckerGithub_2615"
+      - "@DeltaKroneckerGithub_2619"
+      - "@DeltaKroneckerGithub_2647"
+      - "@DeltaKroneckerGithub_2666"
+      - "@DeltaKroneckerGithub_2675"
+      - "@DeltaKroneckerGithub_2711"
+      - "@DeltaKroneckerGithub_2729"
+      - "@DeltaKroneckerGithub_2743"
+      - "@DeltaKroneckerGithub_2759"
+      - "@DeltaKroneckerGithub_2762"
+      - "@DeltaKroneckerGithub_2766"
+      - "@DeltaKroneckerGithub_2788"
+      - "@DeltaKroneckerGithub_2813"
+      - "@DeltaKroneckerGithub_2840"
+      - "@DeltaKroneckerGithub_2877"
+      - "@DeltaKroneckerGithub_2882"
 
 
   - name: "Load Balance"
@@ -1172,77 +1096,71 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "@DeltaKroneckerGithub_1860"
-      - "@DeltaKroneckerGithub_1872"
-      - "@DeltaKroneckerGithub_1883"
-      - "@DeltaKroneckerGithub_1892"
-      - "@DeltaKroneckerGithub_1918"
-      - "@DeltaKroneckerGithub_1923"
-      - "@DeltaKroneckerGithub_1931"
+      - "@DeltaKroneckerGithub_1951"
+      - "@DeltaKroneckerGithub_1958"
+      - "@DeltaKroneckerGithub_1968"
+      - "@DeltaKroneckerGithub_1972"
       - "@DeltaKroneckerGithub_1974"
-      - "@DeltaKroneckerGithub_2017"
-      - "@DeltaKroneckerGithub_2019"
-      - "@DeltaKroneckerGithub_2055"
-      - "@DeltaKroneckerGithub_2072"
-      - "@DeltaKroneckerGithub_2088"
-      - "@DeltaKroneckerGithub_2092"
-      - "@DeltaKroneckerGithub_2102"
-      - "@DeltaKroneckerGithub_2117"
-      - "@DeltaKroneckerGithub_2124"
-      - "@DeltaKroneckerGithub_2157"
-      - "@DeltaKroneckerGithub_2165"
-      - "@DeltaKroneckerGithub_2175"
-      - "@DeltaKroneckerGithub_2185"
-      - "@DeltaKroneckerGithub_2188"
-      - "@DeltaKroneckerGithub_2207"
-      - "@DeltaKroneckerGithub_2216"
-      - "@DeltaKroneckerGithub_2224"
-      - "@DeltaKroneckerGithub_2253"
-      - "@DeltaKroneckerGithub_2257"
-      - "@DeltaKroneckerGithub_2274"
-      - "@DeltaKroneckerGithub_2281"
-      - "@DeltaKroneckerGithub_2289"
-      - "@DeltaKroneckerGithub_2294"
-      - "@DeltaKroneckerGithub_2296"
-      - "@DeltaKroneckerGithub_2335"
-      - "@DeltaKroneckerGithub_2339"
-      - "@DeltaKroneckerGithub_2343"
-      - "@DeltaKroneckerGithub_2350"
-      - "@DeltaKroneckerGithub_2355"
-      - "@DeltaKroneckerGithub_2363"
-      - "@DeltaKroneckerGithub_2371"
-      - "@DeltaKroneckerGithub_2384"
-      - "@DeltaKroneckerGithub_2412"
-      - "@DeltaKroneckerGithub_2416"
-      - "@DeltaKroneckerGithub_2445"
-      - "@DeltaKroneckerGithub_2453"
-      - "@DeltaKroneckerGithub_2462"
-      - "@DeltaKroneckerGithub_2471"
-      - "@DeltaKroneckerGithub_2474"
-      - "@DeltaKroneckerGithub_2490"
+      - "@DeltaKroneckerGithub_2005"
+      - "@DeltaKroneckerGithub_2011"
+      - "@DeltaKroneckerGithub_2021"
+      - "@DeltaKroneckerGithub_2023"
+      - "@DeltaKroneckerGithub_2026"
+      - "@DeltaKroneckerGithub_2033"
+      - "@DeltaKroneckerGithub_2042"
+      - "@DeltaKroneckerGithub_2059"
+      - "@DeltaKroneckerGithub_2086"
+      - "@DeltaKroneckerGithub_2163"
+      - "@DeltaKroneckerGithub_2171"
+      - "@DeltaKroneckerGithub_2177"
+      - "@DeltaKroneckerGithub_2179"
+      - "@DeltaKroneckerGithub_2194"
+      - "@DeltaKroneckerGithub_2208"
+      - "@DeltaKroneckerGithub_2214"
+      - "@DeltaKroneckerGithub_2225"
+      - "@DeltaKroneckerGithub_2237"
+      - "@DeltaKroneckerGithub_2242"
+      - "@DeltaKroneckerGithub_2248"
+      - "@DeltaKroneckerGithub_2299"
+      - "@DeltaKroneckerGithub_2312"
+      - "@DeltaKroneckerGithub_2316"
+      - "@DeltaKroneckerGithub_2329"
+      - "@DeltaKroneckerGithub_2331"
+      - "@DeltaKroneckerGithub_2341"
+      - "@DeltaKroneckerGithub_2354"
+      - "@DeltaKroneckerGithub_2374"
+      - "@DeltaKroneckerGithub_2418"
+      - "@DeltaKroneckerGithub_2420"
+      - "@DeltaKroneckerGithub_2447"
+      - "@DeltaKroneckerGithub_2457"
+      - "@DeltaKroneckerGithub_2461"
+      - "@DeltaKroneckerGithub_2468"
+      - "@DeltaKroneckerGithub_2470"
+      - "@DeltaKroneckerGithub_2480"
       - "@DeltaKroneckerGithub_2492"
-      - "@DeltaKroneckerGithub_2495"
-      - "@DeltaKroneckerGithub_2519"
-      - "@DeltaKroneckerGithub_2525"
-      - "@DeltaKroneckerGithub_2530"
-      - "@DeltaKroneckerGithub_2551"
-      - "@DeltaKroneckerGithub_2556"
-      - "@DeltaKroneckerGithub_2569"
-      - "@DeltaKroneckerGithub_2597"
-      - "@DeltaKroneckerGithub_2612"
-      - "@DeltaKroneckerGithub_2614"
-      - "@DeltaKroneckerGithub_2645"
-      - "@DeltaKroneckerGithub_2654"
-      - "@DeltaKroneckerGithub_2661"
-      - "@DeltaKroneckerGithub_2664"
-      - "@DeltaKroneckerGithub_2672"
-      - "@DeltaKroneckerGithub_2676"
-      - "@DeltaKroneckerGithub_2697"
-      - "@DeltaKroneckerGithub_2724"
-      - "@DeltaKroneckerGithub_2738"
-      - "@DeltaKroneckerGithub_2768"
-      - "@DeltaKroneckerGithub_2771"
-      - "@DeltaKroneckerGithub_2773"
+      - "@DeltaKroneckerGithub_2534"
+      - "@DeltaKroneckerGithub_2545"
+      - "@DeltaKroneckerGithub_2553"
+      - "@DeltaKroneckerGithub_2574"
+      - "@DeltaKroneckerGithub_2576"
+      - "@DeltaKroneckerGithub_2592"
+      - "@DeltaKroneckerGithub_2604"
+      - "@DeltaKroneckerGithub_2615"
+      - "@DeltaKroneckerGithub_2619"
+      - "@DeltaKroneckerGithub_2647"
+      - "@DeltaKroneckerGithub_2666"
+      - "@DeltaKroneckerGithub_2675"
+      - "@DeltaKroneckerGithub_2711"
+      - "@DeltaKroneckerGithub_2729"
+      - "@DeltaKroneckerGithub_2743"
+      - "@DeltaKroneckerGithub_2759"
+      - "@DeltaKroneckerGithub_2762"
+      - "@DeltaKroneckerGithub_2766"
+      - "@DeltaKroneckerGithub_2788"
+      - "@DeltaKroneckerGithub_2813"
+      - "@DeltaKroneckerGithub_2840"
+      - "@DeltaKroneckerGithub_2877"
+      - "@DeltaKroneckerGithub_2882"
 
 rules:
   - MATCH,PROXY

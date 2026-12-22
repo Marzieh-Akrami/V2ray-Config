@@ -62,33 +62,73 @@ dns:
 proxies:
   - name: "🇷🇺_1"
     type: vless
-    server: "88.218.44.7"
-    port: 8443
-    uuid: "f3e40c6c-3c0f-ef22-2e85-cafe6ecc8242"
+    server: "45.131.41.209"
+    port: 443
+    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.epson.com"
+    servername: "park-notes.online"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8"
-      short-id: ""
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "TunService"
+      public-key: "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE"
+      short-id: "468c24cd9125cb78"
+    flow: "xtls-rprx-vision"
   - name: "🇷🇺_2"
     type: vless
-    server: "186.246.28.49"
-    port: 3746
-    uuid: "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+    server: "157.22.192.233"
+    port: 443
+    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "r1.vertexcdn.top"
-    client-fingerprint: "edge"
+    servername: "www.wildberries.ru"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "uWmWEP-3yby1yF0-MXoeVmFG2z8DOeAOblhr8i9y6nA"
-      short-id: "a0dd06e4e2e56ee6"
+      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
+      short-id: "843f1527bf032568"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_3"
+    type: vless
+    server: "nodeflex.gazzz.site"
+    port: 443
+    uuid: "6e523a44-1303-4f8e-96e5-47c40d690747"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "nodeflex.gazzz.site"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "PiJp9g-QbYxeFf36WxbmOHy-SsuAqDrnkFRd6-8JSHY"
+      short-id: "b0aa33c846dea5f6"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_4"
+    type: vless
+    server: "72.56.38.83"
+    port: 443
+    uuid: "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "absolute-disaster.org"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_5"
+    type: vless
+    server: "9a7c6ct.msk5.hopnode.icu"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "9a7c6ct.msk5.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
+      short-id: "2c88f347d4db6b6c"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -108,6 +148,9 @@ proxy-groups:
     proxies:
       - "🇷🇺_1"
       - "🇷🇺_2"
+      - "🇷🇺_3"
+      - "🇷🇺_4"
+      - "🇷🇺_5"
 
 
   - name: "Load Balance"
@@ -118,6 +161,9 @@ proxy-groups:
     proxies:
       - "🇷🇺_1"
       - "🇷🇺_2"
+      - "🇷🇺_3"
+      - "🇷🇺_4"
+      - "🇷🇺_5"
 
 rules:
   - MATCH,PROXY

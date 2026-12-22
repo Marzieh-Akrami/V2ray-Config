@@ -62,350 +62,350 @@ dns:
 proxies:
   - name: "🇨🇭_1"
     type: ss
-    server: "79.127.184.101"
+    server: "23.166.88.7"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_2"
     type: ss
-    server: "186.190.215.171"
+    server: "79.127.184.112"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_3"
     type: ss
-    server: "23.166.88.3"
+    server: "82.153.233.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_4"
     type: ss
-    server: "178.94.213.9"
+    server: "186.190.215.177"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_5"
     type: ss
-    server: "23.166.88.113"
+    server: "23.166.88.174"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_6"
     type: ss
-    server: "82.153.233.36"
+    server: "79.127.184.112"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_7"
     type: ss
-    server: "79.127.184.117"
+    server: "178.83.209.135"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_8"
     type: ss
-    server: "79.127.184.75"
+    server: "178.83.209.135"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_9"
     type: ss
-    server: "149.50.214.4"
+    server: "178.83.209.126"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_10"
     type: ss
-    server: "23.166.88.134"
+    server: "23.166.88.127"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_11"
     type: ss
-    server: "149.50.214.5"
+    server: "23.166.88.89"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_12"
     type: ss
-    server: "82.153.233.54"
+    server: "186.190.215.177"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_13"
     type: ss
-    server: "178.94.213.18"
+    server: "82.153.233.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_14"
     type: ss
-    server: "82.153.233.45"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "208.69.78.133"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ncIkubmoDGslAA"
     udp: true
   - name: "🇨🇭_15"
     type: ss
-    server: "79.127.184.118"
+    server: "23.166.88.74"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_16"
     type: ss
-    server: "186.190.215.60"
+    server: "82.153.233.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_17"
     type: ss
-    server: "79.127.184.116"
+    server: "79.127.184.110"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_18"
     type: ss
-    server: "82.153.233.72"
+    server: "186.190.215.25"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_19"
     type: ss
-    server: "79.127.184.117"
+    server: "79.127.184.82"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_20"
     type: ss
-    server: "82.153.233.27"
+    server: "23.166.88.174"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_21"
     type: ss
-    server: "23.166.88.174"
+    server: "82.153.233.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_22"
     type: ss
-    server: "23.166.88.63"
+    server: "79.127.184.104"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_23"
     type: ss
-    server: "79.127.184.78"
+    server: "79.127.184.118"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_24"
     type: ss
-    server: "79.127.184.112"
+    server: "149.50.214.2"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_25"
     type: ss
-    server: "79.127.184.104"
+    server: "82.153.233.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_26"
     type: ss
-    server: "186.190.215.25"
+    server: "178.94.213.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_27"
     type: ss
-    server: "23.166.88.174"
+    server: "79.127.184.78"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_28"
     type: ss
-    server: "82.153.233.45"
+    server: "134.195.199.25"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_29"
     type: ss
-    server: "23.166.88.65"
+    server: "178.83.209.171"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_30"
     type: ss
-    server: "23.166.88.3"
+    server: "79.127.184.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_31"
     type: ss
-    server: "178.83.209.135"
+    server: "82.153.233.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_32"
     type: ss
-    server: "82.153.233.63"
+    server: "79.127.184.75"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_33"
     type: ss
-    server: "23.166.88.189"
+    server: "82.153.233.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_34"
     type: ss
-    server: "208.69.78.133"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "ncIkubmoDGslAA"
+    server: "82.153.233.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_35"
     type: ss
-    server: "79.127.184.116"
+    server: "178.83.209.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_36"
     type: ss
-    server: "149.50.214.2"
+    server: "178.83.209.117"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_37"
     type: ss
-    server: "79.127.184.90"
+    server: "23.166.88.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_38"
     type: ss
-    server: "leviko-ch4971.shopingggg.ir"
+    server: "23.166.88.7"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_39"
     type: ss
-    server: "82.153.233.9"
+    server: "23.166.88.35"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_40"
     type: ss
-    server: "23.166.88.7"
+    server: "23.166.88.147"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_41"
     type: ss
-    server: "82.153.233.36"
+    server: "79.127.184.89"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_42"
     type: ss
-    server: "79.127.184.90"
+    server: "178.94.213.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_43"
     type: ss
-    server: "79.127.184.104"
+    server: "178.94.213.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_44"
     type: ss
-    server: "178.94.213.18"
+    server: "23.166.88.189"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_45"
     type: ss
-    server: "79.127.184.75"
+    server: "178.83.209.171"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_46"
     type: ss
-    server: "186.190.215.207"
+    server: "79.127.184.110"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_47"
     type: ss
-    server: "178.94.213.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "208.69.78.133"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ncIkubmoDGslAA"
     udp: true
   - name: "🇨🇭_48"
     type: ss
-    server: "leviko-ch4971.shopingggg.ir"
+    server: "79.127.184.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_49"
     type: ss
-    server: "79.127.184.76"
+    server: "82.153.233.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_50"
     type: ss
-    server: "23.166.88.89"
+    server: "79.127.184.116"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -419,286 +419,294 @@ proxies:
     udp: true
   - name: "🇨🇭_52"
     type: ss
-    server: "23.166.88.65"
+    server: "149.50.214.5"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_53"
     type: ss
-    server: "186.190.215.82"
+    server: "79.127.184.118"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_54"
     type: ss
-    server: "82.153.233.9"
+    server: "23.166.88.134"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_55"
     type: ss
-    server: "23.166.88.206"
+    server: "178.83.209.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_56"
     type: ss
-    server: "178.83.209.135"
+    server: "186.190.215.124"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_57"
     type: ss
-    server: "79.127.184.112"
+    server: "149.50.214.4"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_58"
     type: ss
-    server: "79.127.184.110"
+    server: "82.153.233.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_59"
     type: ss
-    server: "82.153.233.81"
+    server: "23.166.88.65"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_60"
     type: ss
-    server: "149.50.214.4"
+    server: "82.153.233.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_61"
     type: ss
-    server: "79.127.184.89"
+    server: "178.83.209.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_62"
     type: ss
-    server: "23.166.88.89"
+    server: "186.190.215.82"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_63"
     type: ss
-    server: "186.190.215.207"
+    server: "186.190.215.60"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_64"
     type: ss
-    server: "23.166.88.147"
+    server: "23.166.88.189"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_65"
     type: ss
-    server: "186.190.215.177"
+    server: "79.127.184.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_66"
     type: ss
-    server: "79.127.184.76"
+    server: "79.127.184.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_67"
     type: ss
-    server: "82.153.233.63"
+    server: "79.127.184.76"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_68"
     type: ss
-    server: "149.50.214.5"
+    server: "leviko-ch4971.shopingggg.ir"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_69"
     type: ss
-    server: "79.127.184.75"
+    server: "23.166.88.206"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_70"
     type: ss
-    server: "23.166.88.7"
+    server: "178.83.209.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_71"
     type: ss
-    server: "186.190.215.171"
+    server: "82.153.233.45"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_72"
     type: ss
-    server: "23.166.88.189"
+    server: "186.190.215.171"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_73"
     type: ss
-    server: "23.166.88.35"
+    server: "186.190.215.207"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_74"
     type: ss
-    server: "186.190.215.25"
+    server: "79.127.184.101"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_75"
     type: ss
-    server: "79.127.184.82"
+    server: "178.83.209.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_76"
     type: ss
-    server: "79.127.184.118"
+    server: "186.190.215.207"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_77"
     type: ss
-    server: "23.166.88.74"
+    server: "79.127.184.75"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_78"
     type: ss
-    server: "186.190.215.240"
+    server: "23.166.88.113"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_79"
     type: ss
-    server: "82.153.233.72"
+    server: "23.166.88.92"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_80"
     type: ss
-    server: "79.127.184.82"
+    server: "79.127.184.101"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_81"
     type: ss
-    server: "186.190.215.124"
+    server: "149.50.214.5"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_82"
     type: ss
-    server: "23.166.88.127"
+    server: "149.50.214.4"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_83"
     type: ss
-    server: "23.166.88.63"
+    server: "79.127.184.116"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇭_84"
-    type: vmess
-    server: "82.153.233.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: ss
+    server: "149.50.214.2"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇨🇭_85"
-    type: vmess
-    server: "82.153.233.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: ss
+    server: "23.166.88.3"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇨🇭_86"
-    type: vmess
-    server: "186.190.215.237"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: ss
+    server: "178.94.213.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇨🇭_87"
-    type: vmess
-    server: "178.83.209.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: ss
+    server: "82.153.233.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇨🇭_88"
-    type: vmess
-    server: "178.83.209.105"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    type: ss
+    server: "23.166.88.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇨🇭_89"
+    type: ss
+    server: "79.127.184.82"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇭_90"
+    type: ss
+    server: "79.127.184.76"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇭_91"
+    type: ss
+    server: "79.127.184.104"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇭_92"
+    type: ss
+    server: "186.190.215.240"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇨🇭_93"
     type: vmess
-    server: "178.83.209.96"
+    server: "178.83.209.141"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -707,10 +715,10 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇨🇭_90"
+  - name: "🇨🇭_94"
     type: vmess
-    server: "82.153.233.35"
-    port: 1270
+    server: "178.83.209.51"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -718,18 +726,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇨🇭_91"
-    type: vmess
-    server: "186.190.215.240"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "186.190.215.240"
-  - name: "🇨🇭_92"
+  - name: "🇨🇭_95"
     type: vmess
     server: "82.153.233.26"
     port: 1270
@@ -740,42 +737,9 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇨🇭_93"
-    type: vmess
-    server: "leviko-ch6366.shopingggg.ir"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_94"
-    type: vmess
-    server: "82.153.233.80"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_95"
-    type: vmess
-    server: "178.83.209.150"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇨🇭_96"
     type: vmess
-    server: "82.153.233.6"
+    server: "178.83.209.24"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -786,18 +750,18 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇨🇭_97"
     type: vmess
-    server: "178.83.209.69"
-    port: 11371
+    server: "82.153.233.80"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "xmfhlpy.com"
+    servername: "82.153.233.80"
   - name: "🇨🇭_98"
     type: vmess
-    server: "82.153.233.15"
+    server: "178.83.209.123"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -819,28 +783,6 @@ proxies:
     servername: "186.190.215.194"
   - name: "🇨🇭_100"
     type: vmess
-    server: "178.83.209.60"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_101"
-    type: vmess
-    server: "186.190.215.188"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "186.190.215.188"
-  - name: "🇨🇭_102"
-    type: vmess
     server: "23.166.88.92"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -849,74 +791,8 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_103"
-    type: vmess
-    server: "178.83.209.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "178.83.209.6"
-  - name: "🇨🇭_104"
-    type: vmess
-    server: "178.83.209.114"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_105"
-    type: vmess
-    server: "178.83.209.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_106"
-    type: vmess
-    server: "178.83.209.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_107"
-    type: vmess
-    server: "82.153.233.51"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_108"
-    type: vmess
-    server: "178.83.209.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "178.83.209.24"
-  - name: "🇨🇭_109"
+    servername: "23.166.88.92"
+  - name: "🇨🇭_101"
     type: vmess
     server: "82.153.233.60"
     port: 11371
@@ -927,9 +803,9 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇨🇭_110"
+  - name: "🇨🇭_102"
     type: vmess
-    server: "186.190.215.53"
+    server: "23.166.88.7"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -937,10 +813,10 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇨🇭_111"
+    servername: "23.166.88.7"
+  - name: "🇨🇭_103"
     type: vmess
-    server: "178.83.209.123"
+    server: "178.83.209.132"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -949,7 +825,29 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇨🇭_112"
+  - name: "🇨🇭_104"
+    type: vmess
+    server: "82.153.233.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_105"
+    type: vmess
+    server: "82.153.233.42"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_106"
     type: vmess
     server: "186.190.215.125"
     port: 1270
@@ -960,9 +858,75 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "186.190.215.125"
+  - name: "🇨🇭_107"
+    type: vmess
+    server: "178.83.209.114"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_108"
+    type: vmess
+    server: "82.153.233.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_109"
+    type: vmess
+    server: "178.83.209.69"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_110"
+    type: vmess
+    server: "178.83.209.78"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_111"
+    type: vmess
+    server: "178.83.209.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_112"
+    type: vmess
+    server: "178.94.213.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇨🇭_113"
     type: vmess
-    server: "23.166.88.7"
+    server: "186.190.215.240"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -973,6 +937,61 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇨🇭_114"
     type: vmess
+    server: "178.83.209.150"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_115"
+    type: vmess
+    server: "186.190.215.188"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "186.190.215.188"
+  - name: "🇨🇭_116"
+    type: vmess
+    server: "178.83.209.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_117"
+    type: vmess
+    server: "82.153.233.51"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_118"
+    type: vmess
+    server: "178.83.209.96"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇨🇭_119"
+    type: vmess
     server: "186.190.215.48"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -982,94 +1001,20 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "186.190.215.48"
-  - name: "🇨🇭_115"
-    type: vless
-    server: "178.83.209.124"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇭_116"
-    type: vless
-    server: "82.153.233.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇭_117"
-    type: vless
-    server: "185.103.164.69"
-    port: 8443
-    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "ch3.skskks.top"
-    reality-opts:
-      public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
-      short-id: "81628ceb"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
-  - name: "🇨🇭_118"
-    type: vless
-    server: "178.83.209.97"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇭_119"
-    type: vless
-    server: "82.153.233.79"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
   - name: "🇨🇭_120"
-    type: vless
-    server: "178.94.213.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    type: vmess
+    server: "82.153.233.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
+    servername: "xmfhlpy.com"
   - name: "🇨🇭_121"
     type: vless
-    server: "178.83.209.133"
+    server: "178.83.209.124"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1083,7 +1028,7 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_122"
     type: vless
-    server: "178.83.209.142"
+    server: "178.94.213.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1097,21 +1042,7 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_123"
     type: vless
-    server: "45.90.59.15"
-    port: 443
-    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
-      short-id: "19253fae84102271"
-    flow: "xtls-rprx-vision"
-  - name: "🇨🇭_124"
-    type: vless
-    server: "178.83.209.79"
+    server: "82.153.233.61"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1123,9 +1054,23 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
+  - name: "🇨🇭_124"
+    type: vless
+    server: "178.83.209.142"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
   - name: "🇨🇭_125"
     type: vless
-    server: "82.153.233.61"
+    server: "178.83.209.133"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1139,23 +1084,21 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_126"
     type: vless
-    server: "ch3.skskks.top"
-    port: 8443
-    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    server: "82.153.233.70"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "ch3.skskks.top"
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
-      short-id: "81628ceb"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ""
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
   - name: "🇨🇭_127"
     type: vless
-    server: "82.153.233.43"
+    server: "82.153.233.34"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1169,35 +1112,35 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_128"
     type: vless
-    server: "178.83.209.43"
+    server: "82.153.233.79"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_129"
     type: vless
-    server: "82.153.233.25"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "45.90.59.15"
+    port: 443
+    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+      public-key: "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY"
+      short-id: "19253fae84102271"
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_130"
     type: vless
-    server: "178.83.209.34"
+    server: "178.83.209.106"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1218,14 +1161,14 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_132"
     type: vless
-    server: "178.83.209.106"
+    server: "82.153.233.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1239,34 +1182,34 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_133"
     type: vless
-    server: "153.56.229.45"
+    server: "eee44dt.ch5.tidalnest.shop"
     port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    uuid: "9c4a26fc-cacb-4beb-a13a-9d4df0916277"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "db66aft.ch1.h1clayd.click"
+    servername: "eee44dt.ch5.tidalnest.shop"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY"
-      short-id: "8e80a263986b5eac"
+      public-key: "GVFx-RTlrtH1ZzPZ8nOu1qgl2QJVgVKS_3SNCaV1xRg"
+      short-id: "cc9de845792f4695"
   - name: "🇨🇭_134"
     type: vless
-    server: "178.94.213.7"
+    server: "178.83.209.79"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_135"
     type: vless
-    server: "82.153.233.70"
+    server: "178.83.209.34"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1280,20 +1223,78 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇨🇭_136"
     type: vless
-    server: "149.50.214.5"
+    server: "185.103.164.69"
+    port: 8443
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "ch3.skskks.top"
+    reality-opts:
+      public-key: "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY"
+      short-id: "81628ceb"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: ""
+  - name: "🇨🇭_137"
+    type: vless
+    server: "82.153.233.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇨🇭_137"
+  - name: "🇨🇭_138"
     type: vless
-    server: "82.153.233.34"
+    server: "178.83.209.43"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇭_139"
+    type: vless
+    server: "82.153.233.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇭_140"
+    type: vless
+    server: "178.83.209.97"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇨🇭_141"
+    type: vless
+    server: "82.153.233.43"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -1458,6 +1459,10 @@ proxy-groups:
       - "🇨🇭_135"
       - "🇨🇭_136"
       - "🇨🇭_137"
+      - "🇨🇭_138"
+      - "🇨🇭_139"
+      - "🇨🇭_140"
+      - "🇨🇭_141"
 
 
   - name: "Load Balance"
@@ -1603,6 +1608,10 @@ proxy-groups:
       - "🇨🇭_135"
       - "🇨🇭_136"
       - "🇨🇭_137"
+      - "🇨🇭_138"
+      - "🇨🇭_139"
+      - "🇨🇭_140"
+      - "🇨🇭_141"
 
 rules:
   - MATCH,PROXY

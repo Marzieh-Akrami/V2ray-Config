@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇳🇴_1"
     type: ss
-    server: "82.40.51.18"
+    server: "217.79.117.20"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -75,12 +75,16 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇳🇴_3"
-    type: ss
-    server: "217.79.117.20"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "84.75.165.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇳🇴_4"
     type: vmess
     server: "82.40.51.17"
@@ -94,7 +98,7 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇳🇴_5"
     type: vmess
-    server: "217.79.117.20"
+    server: "84.75.165.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -102,19 +106,8 @@ proxies:
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "217.79.117.20"
-  - name: "🇳🇴_6"
-    type: vmess
-    server: "82.40.51.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇳🇴_7"
+  - name: "🇳🇴_6"
     type: vmess
     server: "84.75.165.6"
     port: 11371
@@ -125,9 +118,9 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇳🇴_8"
+  - name: "🇳🇴_7"
     type: vmess
-    server: "84.75.165.24"
+    server: "82.40.51.6"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -136,9 +129,20 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇳🇴_8"
+    type: vmess
+    server: "217.79.117.20"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "217.79.117.20"
   - name: "🇳🇴_9"
     type: vless
-    server: "82.40.51.16"
+    server: "84.75.165.25"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -153,20 +157,6 @@ proxies:
   - name: "🇳🇴_10"
     type: vless
     server: "82.40.51.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇳🇴_11"
-    type: vless
-    server: "84.75.165.25"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -204,7 +194,6 @@ proxy-groups:
       - "🇳🇴_8"
       - "🇳🇴_9"
       - "🇳🇴_10"
-      - "🇳🇴_11"
 
 
   - name: "Load Balance"
@@ -223,7 +212,6 @@ proxy-groups:
       - "🇳🇴_8"
       - "🇳🇴_9"
       - "🇳🇴_10"
-      - "🇳🇴_11"
 
 rules:
   - MATCH,PROXY
