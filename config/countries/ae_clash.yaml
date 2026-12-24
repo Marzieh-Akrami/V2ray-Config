@@ -61,19 +61,13 @@ dns:
 
 proxies:
   - name: "🇦🇪_1"
-    type: vless
-    server: "185.253.116.84"
-    port: 443
-    uuid: "19e85cce-23f3-4a4b-b28d-56104bf245a3"
-    udp: true
-    tls: true
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b"
+    sni: "www.biliimg.com"
     skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4"
-      short-id: "22c4396bd4bc"
-    flow: "xtls-rprx-vision"
+    udp: true
 
 proxy-groups:
   - name: "PROXY"

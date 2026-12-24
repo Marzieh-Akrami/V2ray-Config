@@ -62,73 +62,31 @@ dns:
 proxies:
   - name: "🇷🇺_1"
     type: vless
-    server: "45.131.41.209"
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "park-notes.online"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE"
-      short-id: "468c24cd9125cb78"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_2"
-    type: vless
-    server: "157.22.192.233"
-    port: 443
-    uuid: "235235d8-698d-4d1e-8174-f81d8ec0991d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.wildberries.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI"
-      short-id: "843f1527bf032568"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_3"
-    type: vless
-    server: "nodeflex.gazzz.site"
-    port: 443
-    uuid: "6e523a44-1303-4f8e-96e5-47c40d690747"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "nodeflex.gazzz.site"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "PiJp9g-QbYxeFf36WxbmOHy-SsuAqDrnkFRd6-8JSHY"
-      short-id: "b0aa33c846dea5f6"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺_4"
-    type: vless
     server: "72.56.38.83"
     port: 443
-    uuid: "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200"
+    uuid: "Fluffy_VPN-zKZUa4Ie"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "absolute-disaster.org"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     reality-opts:
       public-key: "ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8"
       short-id: ""
     flow: "xtls-rprx-vision"
-  - name: "🇷🇺_5"
+  - name: "🇷🇺_2"
     type: vless
-    server: "9a7c6ct.msk5.hopnode.icu"
+    server: "leviko-ru8202.shopingggg.ir"
     port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    uuid: "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "9a7c6ct.msk5.hopnode.icu"
+    servername: "www.logitech.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4"
-      short-id: "2c88f347d4db6b6c"
+      public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
+      short-id: "f78bf48629ccc913"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -148,9 +106,6 @@ proxy-groups:
     proxies:
       - "🇷🇺_1"
       - "🇷🇺_2"
-      - "🇷🇺_3"
-      - "🇷🇺_4"
-      - "🇷🇺_5"
 
 
   - name: "Load Balance"
@@ -161,9 +116,6 @@ proxy-groups:
     proxies:
       - "🇷🇺_1"
       - "🇷🇺_2"
-      - "🇷🇺_3"
-      - "🇷🇺_4"
-      - "🇷🇺_5"
 
 rules:
   - MATCH,PROXY

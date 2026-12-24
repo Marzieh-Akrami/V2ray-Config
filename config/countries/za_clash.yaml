@@ -62,10 +62,10 @@ dns:
 proxies:
   - name: "🇿🇦_1"
     type: ss
-    server: "102.133.165.160"
-    port: 16233
+    server: "40.123.249.37"
+    port: 443
     cipher: "chacha20-ietf-poly1305"
-    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+    password: "PahfrX9tew2RhZ9I"
     udp: true
   - name: "🇿🇦_2"
     type: ss
@@ -76,17 +76,17 @@ proxies:
     udp: true
   - name: "🇿🇦_3"
     type: ss
-    server: "102.37.156.224"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "aduB9HGxQHjA2SBMRjkHX6"
-    udp: true
-  - name: "🇿🇦_4"
-    type: ss
     server: "217.217.207.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇿🇦_4"
+    type: ss
+    server: "102.37.156.224"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "aduB9HGxQHjA2SBMRjkHX6"
     udp: true
   - name: "🇿🇦_5"
     type: vmess
@@ -101,7 +101,7 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇿🇦_6"
     type: vmess
-    server: "217.217.207.6"
+    server: "217.217.207.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -110,6 +110,25 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇿🇦_7"
+    type: vmess
+    server: "217.217.207.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇿🇦_8"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "02bc16fa-86f3-4f12-8d83-132264bfd20d"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "PROXY"
@@ -132,6 +151,8 @@ proxy-groups:
       - "🇿🇦_4"
       - "🇿🇦_5"
       - "🇿🇦_6"
+      - "🇿🇦_7"
+      - "🇿🇦_8"
 
 
   - name: "Load Balance"
@@ -146,6 +167,8 @@ proxy-groups:
       - "🇿🇦_4"
       - "🇿🇦_5"
       - "🇿🇦_6"
+      - "🇿🇦_7"
+      - "🇿🇦_8"
 
 rules:
   - MATCH,PROXY

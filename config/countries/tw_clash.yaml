@@ -69,7 +69,7 @@ proxies:
     udp: true
   - name: "🇹🇼_2"
     type: ss
-    server: "136.176.200.18"
+    server: "136.176.200.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -82,6 +82,24 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇹🇼_4"
+    type: ss
+    server: "136.176.200.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇹🇼_5"
+    type: vmess
+    server: "136.176.200.15"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇹🇼_6"
     type: vmess
     server: "136.176.200.17"
     port: 1270
@@ -92,7 +110,18 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇹🇼_5"
+  - name: "🇹🇼_7"
+    type: vmess
+    server: "136.176.200.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇹🇼_8"
     type: vmess
     server: "136.176.200.8"
     port: 1270
@@ -103,31 +132,15 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇹🇼_6"
-    type: trojan
-    server: "official.taipeicitygovernment.cn.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.taipeicitygovernment.cn.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇹🇼_7"
-    type: trojan
-    server: "official.taipeicitygovernment.co.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.taipeicitygovernment.co.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇹🇼_8"
-    type: trojan
-    server: "official.taipeicitygovernment.dp.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.taipeicitygovernment.dp.ua"
-    skip-cert-verify: true
-    udp: true
   - name: "🇹🇼_9"
+    type: trojan
+    server: "official.taipeicitygovernment.kyiv.ua"
+    port: 8443
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.taipeicitygovernment.kyiv.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇹🇼_10"
     type: trojan
     server: "zhilegelian444.bpca2026.top"
     port: 443
@@ -135,14 +148,28 @@ proxies:
     sni: "zhilegelian444.bpca2026.top"
     skip-cert-verify: true
     udp: true
-  - name: "🇹🇼_10"
+  - name: "🇹🇼_11"
     type: trojan
-    server: "official.taipeicitygovernment.ivano-frankivsk.ua"
+    server: "official.taipeicitygovernment.dp.ua"
     port: 8443
     password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.taipeicitygovernment.ivano-frankivsk.ua"
+    sni: "official.taipeicitygovernment.dp.ua"
     skip-cert-verify: true
     udp: true
+  - name: "🇹🇼_12"
+    type: vless
+    server: "136.176.200.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -169,6 +196,8 @@ proxy-groups:
       - "🇹🇼_8"
       - "🇹🇼_9"
       - "🇹🇼_10"
+      - "🇹🇼_11"
+      - "🇹🇼_12"
 
 
   - name: "Load Balance"
@@ -187,6 +216,8 @@ proxy-groups:
       - "🇹🇼_8"
       - "🇹🇼_9"
       - "🇹🇼_10"
+      - "🇹🇼_11"
+      - "🇹🇼_12"
 
 rules:
   - MATCH,PROXY

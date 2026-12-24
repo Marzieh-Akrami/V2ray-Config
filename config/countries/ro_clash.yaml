@@ -62,21 +62,21 @@ dns:
 proxies:
   - name: "🇷🇴_1"
     type: ss
-    server: "172.111.130.18"
+    server: "172.111.130.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇷🇴_2"
     type: ss
-    server: "149.102.239.195"
+    server: "172.111.130.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇷🇴_3"
     type: ss
-    server: "172.111.130.9"
+    server: "149.102.239.195"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -89,8 +89,15 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇷🇴_5"
+    type: ss
+    server: "leviko-ro5240.shopingggg.ir"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇷🇴_6"
     type: vmess
-    server: "172.111.130.6"
+    server: "172.111.130.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -99,7 +106,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇷🇴_6"
+  - name: "🇷🇴_7"
     type: vmess
     server: "172.111.130.8"
     port: 1270
@@ -110,19 +117,44 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇷🇴_7"
-    type: vless
-    server: "46.28.67.55"
-    port: 443
-    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
+  - name: "🇷🇴_8"
+    type: vmess
+    server: "172.111.130.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    servername: "xmfhlpy.com"
+  - name: "🇷🇴_9"
+    type: vless
+    server: "172.111.130.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
-      short-id: "d06d78e974491b6e"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇴_10"
+    type: vless
+    server: "web.mskmarketing.bond"
+    port: 443
+    uuid: "cb89fb81-3038-407d-b0f1-8ec3840dc489"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "web.mskmarketing.bond"
+    client-fingerprint: "safari"
+    reality-opts:
+      public-key: "13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ"
+      short-id: "7271129440ade8fa"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -147,6 +179,9 @@ proxy-groups:
       - "🇷🇴_5"
       - "🇷🇴_6"
       - "🇷🇴_7"
+      - "🇷🇴_8"
+      - "🇷🇴_9"
+      - "🇷🇴_10"
 
 
   - name: "Load Balance"
@@ -162,6 +197,9 @@ proxy-groups:
       - "🇷🇴_5"
       - "🇷🇴_6"
       - "🇷🇴_7"
+      - "🇷🇴_8"
+      - "🇷🇴_9"
+      - "🇷🇴_10"
 
 rules:
   - MATCH,PROXY

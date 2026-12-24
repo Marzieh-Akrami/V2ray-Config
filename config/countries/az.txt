@@ -1,3 +1,1 @@
-vless://d2ef6158-cbfc-4821-aac7-c162b536077a@187.55.160.9:443?security=tls&type=grpc&mode=gun&serviceName=lqf494l6wg00q71y&packetEncoding=xudp&sni=alder-fen.cdn.cachefleet.com&fp=qq&encryption=none#%F0%9F%87%A6%F0%9F%87%BF
-vless://25b55b5a-e100-4b46-a77d-7ce4af6fb721@187.55.160.9:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=chrome&security=tls#%F0%9F%87%A6%F0%9F%87%BF
-vless://77eb76eb-3926-461d-93ae-1f876461a5c7@187.55.160.9:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#%F0%9F%87%A6%F0%9F%87%BF
+vless://03d92e9d-fded-4cde-85a8-619bec6cfe1c@187.55.160.118:443?security=tls&type=grpc&mode=gun&serviceName=c8x3crmft37rre36&packetEncoding=xudp&sni=quartz-nook.cdn.cachefleet.com&fp=qq&encryption=none#%F0%9F%87%A6%F0%9F%87%BF

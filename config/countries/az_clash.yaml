@@ -62,43 +62,17 @@ dns:
 proxies:
   - name: "🇦🇿_1"
     type: vless
-    server: "187.55.160.9"
+    server: "187.55.160.118"
     port: 443
-    uuid: "d2ef6158-cbfc-4821-aac7-c162b536077a"
+    uuid: "03d92e9d-fded-4cde-85a8-619bec6cfe1c"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "alder-fen.cdn.cachefleet.com"
+    servername: "quartz-nook.cdn.cachefleet.com"
     client-fingerprint: "qq"
     network: grpc
     grpc-opts:
-      grpc-service-name: "lqf494l6wg00q71y"
-  - name: "🇦🇿_2"
-    type: vless
-    server: "187.55.160.9"
-    port: 443
-    uuid: "25b55b5a-e100-4b46-a77d-7ce4af6fb721"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "alder-fen.cdn.cachefleet.com"
-    client-fingerprint: "chrome"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "lqf494l6wg00q71y"
-  - name: "🇦🇿_3"
-    type: vless
-    server: "187.55.160.9"
-    port: 443
-    uuid: "77eb76eb-3926-461d-93ae-1f876461a5c7"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "alder-fen.cdn.cachefleet.com"
-    client-fingerprint: "qq"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "lqf494l6wg00q71y"
+      grpc-service-name: "c8x3crmft37rre36"
 
 proxy-groups:
   - name: "PROXY"
@@ -116,8 +90,6 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇦🇿_1"
-      - "🇦🇿_2"
-      - "🇦🇿_3"
 
 
   - name: "Load Balance"
@@ -127,8 +99,6 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇦🇿_1"
-      - "🇦🇿_2"
-      - "🇦🇿_3"
 
 rules:
   - MATCH,PROXY

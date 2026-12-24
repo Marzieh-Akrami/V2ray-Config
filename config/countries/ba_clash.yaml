@@ -60,19 +60,19 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "🇰🇿_1"
+  - name: "🇧🇦_1"
     type: vless
-    server: "721a6718.nosok-top.com"
+    server: "45.8.147.155"
     port: 443
-    uuid: "cabc3987-b902-436c-813e-e41c540030c3"
+    uuid: "ea773469-7fe9-42fb-9373-a4587bcd29ed"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "721a6718.nosok-top.com"
-    client-fingerprint: "firefox"
+    servername: "www.asus.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "kh2TWmA1TNgVJcfLD8Ychy_M2xnrk8TNZl46h5Mvs0Y"
-      short-id: "9c2378562188c3cb"
+      public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
+      short-id: "66b0cc1f14a27ff9"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -90,7 +90,7 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "🇰🇿_1"
+      - "🇧🇦_1"
 
 
   - name: "Load Balance"
@@ -99,7 +99,7 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "🇰🇿_1"
+      - "🇧🇦_1"
 
 rules:
   - MATCH,PROXY

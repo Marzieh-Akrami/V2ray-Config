@@ -83,7 +83,7 @@ proxies:
     udp: true
   - name: "🇰🇷_4"
     type: ss
-    server: "158.247.233.85"
+    server: "141.164.34.105"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -97,16 +97,8 @@ proxies:
     udp: true
   - name: "🇰🇷_6"
     type: vmess
-    server: "129.154.61.196"
-    port: 800
-    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷_7"
-    type: vmess
-    server: "158.247.225.206"
-    port: 1270
+    server: "141.164.54.56"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -114,6 +106,14 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇰🇷_7"
+    type: vmess
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇰🇷_8"
     type: vmess
     server: "141.164.34.105"
@@ -126,44 +126,14 @@ proxies:
     skip-cert-verify: true
     servername: "xmfhlpy.com"
   - name: "🇰🇷_9"
-    type: vmess
-    server: "158.247.233.85"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇰🇷_10"
-    type: vmess
-    server: "dog-kr.kunlun01dns.com"
-    port: 21004
-    uuid: "9464ca40-dd75-3742-a628-d931a9f413b2"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷_11"
-    type: vmess
-    server: "141.164.54.56"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇰🇷_12"
     type: trojan
-    server: "f01.fzvip1.com"
-    port: 27190
-    password: "bd596c57-76fe-4da7-8832-4fa46c67d02d"
-    sni: "www.biliimg.com"
+    server: "official.seoulcityhall.com.ua"
+    port: 2053
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.seoulcityhall.com.ua"
     skip-cert-verify: true
     udp: true
-  - name: "🇰🇷_13"
+  - name: "🇰🇷_10"
     type: trojan
     server: "official.seoulcityhall.com.ua"
     port: 8443
@@ -171,9 +141,51 @@ proxies:
     sni: "official.seoulcityhall.com.ua"
     skip-cert-verify: true
     udp: true
-  - name: "🇰🇷_14"
+  - name: "🇰🇷_11"
     type: vless
     server: "141.164.34.105"
+    port: 8443
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇷_12"
+    type: vless
+    server: "141.164.37.134"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇷_13"
+    type: vless
+    server: "158.247.239.153"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇷_14"
+    type: vless
+    server: "141.164.54.56"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -202,60 +214,18 @@ proxies:
   - name: "🇰🇷_16"
     type: vless
     server: "141.164.34.105"
-    port: 8443
+    port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "adfstat.yandex.ru"
-    client-fingerprint: "chrome"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
   - name: "🇰🇷_17"
-    type: vless
-    server: "141.164.54.56"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇷_18"
-    type: vless
-    server: "203.227.191.97"
-    port: 443
-    uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w"
-      short-id: "48a23b8e56c6a285"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇷_19"
-    type: vless
-    server: "158.247.239.153"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇷_20"
     type: vless
     server: "158.247.233.85"
     port: 52014
@@ -269,9 +239,9 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇰🇷_21"
+  - name: "🇰🇷_18"
     type: vless
-    server: "158.247.218.240"
+    server: "64.176.226.66"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -282,6 +252,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇷_19"
+    type: vless
+    server: "203.227.191.97"
+    port: 443
+    uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w"
+      short-id: "48a23b8e56c6a285"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -318,8 +302,6 @@ proxy-groups:
       - "🇰🇷_17"
       - "🇰🇷_18"
       - "🇰🇷_19"
-      - "🇰🇷_20"
-      - "🇰🇷_21"
 
 
   - name: "Load Balance"
@@ -347,8 +329,6 @@ proxy-groups:
       - "🇰🇷_17"
       - "🇰🇷_18"
       - "🇰🇷_19"
-      - "🇰🇷_20"
-      - "🇰🇷_21"
 
 rules:
   - MATCH,PROXY
