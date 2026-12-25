@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇭🇺_1"
     type: vmess
-    server: "212.11.29.35"
+    server: "87.229.35.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -83,6 +83,17 @@ proxies:
     skip-cert-verify: true
     servername: "xmfhlpy.com"
   - name: "🇭🇺_3"
+    type: vmess
+    server: "212.11.29.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇭🇺_4"
     type: vless
     server: "87.229.35.16"
     port: 52014
@@ -96,7 +107,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇭🇺_4"
+  - name: "🇭🇺_5"
     type: vless
     server: "87.229.35.7"
     port: 52014
@@ -129,6 +140,7 @@ proxy-groups:
       - "🇭🇺_2"
       - "🇭🇺_3"
       - "🇭🇺_4"
+      - "🇭🇺_5"
 
 
   - name: "Load Balance"
@@ -141,6 +153,7 @@ proxy-groups:
       - "🇭🇺_2"
       - "🇭🇺_3"
       - "🇭🇺_4"
+      - "🇭🇺_5"
 
 rules:
   - MATCH,PROXY

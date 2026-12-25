@@ -1,2 +1,1 @@
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.63:443?type=raw&flow=xtls-rprx-vision&sni=rs01.importmsk.org&fp=firefox&security=reality&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&sid=#%F0%9F%87%B7%F0%9F%87%B8
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.64:443?type=raw&flow=xtls-rprx-vision&sni=rs01.importmsk.org&fp=firefox&security=reality&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&sid=#%F0%9F%87%B7%F0%9F%87%B8
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@87.86.210.18:19999#%F0%9F%87%B7%F0%9F%87%B8

@@ -62,14 +62,14 @@ dns:
 proxies:
   - name: "🇲🇽_1"
     type: ss
-    server: "151.242.20.27"
+    server: "151.242.20.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇲🇽_2"
     type: ss
-    server: "151.242.20.18"
+    server: "151.242.20.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -83,14 +83,14 @@ proxies:
     udp: true
   - name: "🇲🇽_4"
     type: ss
-    server: "151.242.20.18"
+    server: "151.242.20.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇲🇽_5"
     type: ss
-    server: "151.242.20.27"
+    server: "151.242.20.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -104,34 +104,12 @@ proxies:
     udp: true
   - name: "🇲🇽_7"
     type: ss
-    server: "151.242.20.36"
+    server: "151.242.20.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇲🇽_8"
-    type: vmess
-    server: "151.242.20.35"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇲🇽_9"
-    type: vmess
-    server: "151.242.20.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇲🇽_10"
     type: vmess
     server: "151.242.20.6"
     port: 11371
@@ -142,7 +120,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇲🇽_11"
+  - name: "🇲🇽_9"
     type: vmess
     server: "151.242.20.24"
     port: 11371
@@ -153,29 +131,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇲🇽_12"
-    type: vmess
-    server: "151.242.20.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇲🇽_13"
-    type: vmess
-    server: "151.242.20.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇲🇽_14"
+  - name: "🇲🇽_10"
     type: vmess
     server: "151.242.20.15"
     port: 11371
@@ -186,9 +142,81 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇲🇽_11"
+    type: vmess
+    server: "151.242.20.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇲🇽_12"
+    type: vmess
+    server: "151.242.20.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇲🇽_13"
+    type: vmess
+    server: "151.242.20.35"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇲🇽_14"
+    type: vmess
+    server: "151.242.20.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇲🇽_15"
     type: vless
     server: "151.242.20.34"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇲🇽_16"
+    type: vless
+    server: "151.242.20.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇲🇽_17"
+    type: vless
+    server: "151.242.20.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -231,6 +259,8 @@ proxy-groups:
       - "🇲🇽_13"
       - "🇲🇽_14"
       - "🇲🇽_15"
+      - "🇲🇽_16"
+      - "🇲🇽_17"
 
 
   - name: "Load Balance"
@@ -254,6 +284,8 @@ proxy-groups:
       - "🇲🇽_13"
       - "🇲🇽_14"
       - "🇲🇽_15"
+      - "🇲🇽_16"
+      - "🇲🇽_17"
 
 rules:
   - MATCH,PROXY

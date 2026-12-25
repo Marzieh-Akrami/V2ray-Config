@@ -62,33 +62,26 @@ dns:
 proxies:
   - name: "🇹🇷_1"
     type: ss
-    server: "168.222.66.9"
+    server: "168.222.66.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇹🇷_2"
     type: ss
-    server: "leviko-tr1857.shopingggg.ir"
+    server: "168.222.66.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇹🇷_3"
     type: ss
-    server: "leviko-tr1857.shopingggg.ir"
+    server: "168.222.66.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇹🇷_4"
-    type: ss
-    server: "leviko-tr1857.shopingggg.ir"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇹🇷_5"
     type: vmess
     server: "168.222.66.17"
     port: 1270
@@ -99,7 +92,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇹🇷_6"
+  - name: "🇹🇷_5"
     type: vmess
     server: "168.222.66.15"
     port: 11371
@@ -110,6 +103,19 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇹🇷_6"
+    type: vmess
+    server: "tr.swagvip.sbs"
+    port: 11652
+    uuid: "a98a1e56-1e67-41a8-854d-1fab53760019"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    network: ws
+    ws-opts:
+      path: "SwagMeli"
+      headers:
+        Host: "SwagMeli"
   - name: "🇹🇷_7"
     type: trojan
     server: "152.175.12.244"
@@ -120,101 +126,35 @@ proxies:
     udp: true
   - name: "🇹🇷_8"
     type: vless
-    server: "188.132.174.106"
+    server: "45.86.158.205"
     port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "6eceedt.tr2.safetunn.shop"
+    servername: "c624e4g.de22.hopnode.icu"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-    flow: "xtls-rprx-vision"
+      public-key: "qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg"
+      short-id: "c65dcdc7948e0259"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "475640fa45ba"
   - name: "🇹🇷_9"
     type: vless
-    server: "84.75.64.213"
+    server: "196.196.148.187"
     port: 443
     uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
     udp: true
     tls: true
     skip-cert-verify: true
     servername: "33999at.de22.hopnode.icu"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
       short-id: "217d9020b82aa769"
     flow: "xtls-rprx-vision"
   - name: "🇹🇷_10"
-    type: vless
-    server: "b555a3t.de17.dunmore.icu"
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "b555a3t.de17.dunmore.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA"
-      short-id: "d27691e9594ce748"
-  - name: "🇹🇷_11"
-    type: vless
-    server: "6eceedt.tr2.safetunn.shop"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_12"
-    type: vless
-    server: "206.1.101.79"
-    port: 443
-    uuid: "507138da-7e9c-45e5-b72c-2afacab290a5"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "tr01.importmsk.org"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI"
-      short-id: ""
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_13"
-    type: vless
-    server: "79.182.72.146"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
-      short-id: "35743ad235e9b7aa"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_14"
-    type: vless
-    server: "api.mskvibe.fyi"
-    port: 443
-    uuid: "cb89fb81-3038-407d-b0f1-8ec3840dc489"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "api.mskvibe.fyi"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ"
-      short-id: "7271129440ade8fa"
-    flow: "xtls-rprx-vision"
-  - name: "🇹🇷_15"
     type: vless
     server: "33999at.de22.hopnode.icu"
     port: 443
@@ -228,9 +168,78 @@ proxies:
       public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
       short-id: "217d9020b82aa769"
     flow: "xtls-rprx-vision"
+  - name: "🇹🇷_11"
+    type: vless
+    server: "164.5.225.111"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_12"
+    type: vless
+    server: "38.17.64.132"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_13"
+    type: vless
+    server: "6eceedt.tr2.safetunn.shop"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_14"
+    type: vless
+    server: "179.236.128.215"
+    port: 443
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cli3056.tr2-bk6.wcloud.su"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "FSPIZBCrolYxoc8aV0w0BN2YqXqV7mWh6pbMCA9r-Fo"
+      short-id: "e9f63edf15a29aba"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_15"
+    type: vless
+    server: "84.75.64.213"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "33999at.de22.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
+      short-id: "217d9020b82aa769"
+    flow: "xtls-rprx-vision"
   - name: "🇹🇷_16"
     type: vless
-    server: "168.222.66.16"
+    server: "168.222.66.7"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -244,17 +253,95 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇹🇷_17"
     type: vless
-    server: "194.116.236.113"
-    port: 443
-    uuid: "cb89fb81-3038-407d-b0f1-8ec3840dc489"
+    server: "168.222.66.16"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "api.mskvibe.fyi"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_18"
+    type: vless
+    server: "13.143.197.5"
+    port: 443
+    uuid: "111023e9-68bf-40e9-bcf5-e2bcdaa87688"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "prsv.space.done.s-keno.ru"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_19"
+    type: vless
+    server: "188.132.174.106"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_20"
+    type: vless
+    server: "prsv.space.done.s-keno.ru"
+    port: 443
+    uuid: "111023e9-68bf-40e9-bcf5-e2bcdaa87688"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "prsv.space.done.s-keno.ru"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_21"
+    type: vless
+    server: "79.182.72.146"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY"
+      short-id: "35743ad235e9b7aa"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_22"
+    type: vless
+    server: "196.245.153.103"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "33999at.de22.hopnode.icu"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ"
-      short-id: "7271129440ade8fa"
+      public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
+      short-id: "217d9020b82aa769"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇷_23"
+    type: vless
+    server: "109.66.98.63"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "33999at.de22.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q"
+      short-id: "217d9020b82aa769"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -289,6 +376,12 @@ proxy-groups:
       - "🇹🇷_15"
       - "🇹🇷_16"
       - "🇹🇷_17"
+      - "🇹🇷_18"
+      - "🇹🇷_19"
+      - "🇹🇷_20"
+      - "🇹🇷_21"
+      - "🇹🇷_22"
+      - "🇹🇷_23"
 
 
   - name: "Load Balance"
@@ -314,6 +407,12 @@ proxy-groups:
       - "🇹🇷_15"
       - "🇹🇷_16"
       - "🇹🇷_17"
+      - "🇹🇷_18"
+      - "🇹🇷_19"
+      - "🇹🇷_20"
+      - "🇹🇷_21"
+      - "🇹🇷_22"
+      - "🇹🇷_23"
 
 rules:
   - MATCH,PROXY

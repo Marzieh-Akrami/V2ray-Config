@@ -1,8 +1,12 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#%F0%9F%87%A6%F0%9F%87%BA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.9:19999?udp=1#%F0%9F%87%A6%F0%9F%87%BA
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.9:19999#%F0%9F%87%A6%F0%9F%87%BA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.9:19999#%F0%9F%87%A6%F0%9F%87%BA
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.18.209:19999#%F0%9F%87%A6%F0%9F%87%BA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999?udp=1#%F0%9F%87%A6%F0%9F%87%BA
-vmess://eyJhZGQiOiIxNTguMTczLjE4LjgiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7oiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
 vmess://eyJhZGQiOiIxNTguMTczLjE4LjIwOCIsImFpZCI6IjAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4em8J+HuiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiJ9
+vmess://eyJhZGQiOiIxNTguMTczLjE4LjgiLCJhaWQiOiIwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7oiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==
+trojan://UX82473651@87.121.33.113:443?allowInsecure=0&security=tls&sni=glad-mallard.otter826.click#%F0%9F%87%A6%F0%9F%87%BA
+trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#%F0%9F%87%A6%F0%9F%87%BA
+trojan://UX82473651@87.121.33.34:443?allowInsecure=1&security=tls&sni=liked-doe.otter826.click#%F0%9F%87%A6%F0%9F%87%BA
+trojan://UX82473651@liked-doe.otter826.click:443?allowInsecure=1&fp=chrome&security=tls&sni=liked-doe.otter826.click&type=tcp#%F0%9F%87%A6%F0%9F%87%BA
 trojan://e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%A6%F0%9F%87%BA
 vless://c9b3f02b-3d7f-4b69-b00f-7872c9608d5b@182.255.94.9:443?security=reality&type=tcp&packetEncoding=xudp&sni=gateway.icloud.com&fp=chrome&flow=xtls-rprx-vision&sid=19d8c94b5d362b3c&pbk=3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU#%F0%9F%87%A6%F0%9F%87%BA

@@ -1,1 +1,2 @@
-trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%A6%F0%9F%87%AA
+trojan://0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b@152.175.12.244:55619?security=tls&sni=www.biliimg.com#%F0%9F%87%A6%F0%9F%87%AA
+vless://19e85cce-23f3-4a4b-b28d-56104bf245a3@185.253.116.84:443?security=reality&encryption=none&pbk=QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=22c4396bd4bc#%F0%9F%87%A6%F0%9F%87%AA

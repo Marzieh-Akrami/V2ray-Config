@@ -76,8 +76,8 @@ proxies:
     udp: true
   - name: "🇱🇰_3"
     type: vmess
-    server: "158.173.246.98"
-    port: 11371
+    server: "95.134.118.8"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -86,17 +86,6 @@ proxies:
     skip-cert-verify: true
     servername: "xmfhlpy.com"
   - name: "🇱🇰_4"
-    type: vmess
-    server: "95.134.118.15"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇱🇰_5"
     type: vmess
     server: "95.134.118.6"
     port: 11371
@@ -107,10 +96,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇱🇰_5"
+    type: vmess
+    server: "158.173.246.98"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇱🇰_6"
     type: vmess
-    server: "95.134.118.8"
-    port: 1270
+    server: "95.134.118.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -119,6 +119,20 @@ proxies:
     skip-cert-verify: true
     servername: "xmfhlpy.com"
   - name: "🇱🇰_7"
+    type: vless
+    server: "95.134.118.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇱🇰_8"
     type: vless
     server: "95.134.118.16"
     port: 52014
@@ -155,6 +169,7 @@ proxy-groups:
       - "🇱🇰_5"
       - "🇱🇰_6"
       - "🇱🇰_7"
+      - "🇱🇰_8"
 
 
   - name: "Load Balance"
@@ -170,6 +185,7 @@ proxy-groups:
       - "🇱🇰_5"
       - "🇱🇰_6"
       - "🇱🇰_7"
+      - "🇱🇰_8"
 
 rules:
   - MATCH,PROXY

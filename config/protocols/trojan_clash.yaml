@@ -60,63 +60,15 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "@DeltaKroneckerGithub_3668"
+  - name: "@DeltaKroneckerGithub_3876"
     type: trojan
-    server: "official.tokyometropolis.odesa.ua"
-    port: 2053
+    server: "official.taipeicitygovernment.net.ua"
+    port: 8443
     password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.tokyometropolis.odesa.ua"
+    sni: "official.taipeicitygovernment.net.ua"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3669"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "02e79dc6-40ed-41f6-b810-1c59980da3fe"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3670"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "3eb7c0bc-7e98-4eb2-bcda-a083b977c843"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3671"
-    type: trojan
-    server: "87.121.33.113"
-    port: 443
-    password: "UX82473651"
-    sni: "glad-mallard.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3672"
-    type: trojan
-    server: "official.tokyometropolis.odessa.ua"
-    port: 2053
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.tokyometropolis.odessa.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3673"
-    type: trojan
-    server: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
-    port: 443
-    password: "dba20dcb635e430fa4d3bfc303a149d2"
-    sni: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3674"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "51e239a4-cd00-4a0a-b4db-d9ba72786f2a"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3675"
+  - name: "@DeltaKroneckerGithub_3877"
     type: trojan
     server: "43.156.36.253"
     port: 443
@@ -124,308 +76,7 @@ proxies:
     sni: "tx-hy2"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3676"
-    type: trojan
-    server: "peaceful-lamprey.otter826.click"
-    port: 443
-    password: "UX82473651"
-    sni: "peaceful-lamprey.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3677"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "9a08e96f-d240-4464-aa11-9303fe9af3bf"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3678"
-    type: trojan
-    server: "logical-kodiak.otter826.click"
-    port: 443
-    password: "UX82473651"
-    sni: "logical-kodiak.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3679"
-    type: trojan
-    server: "186.241.106.5"
-    port: 443
-    password: "qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3"
-    sni: "186.241.106.5"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3680"
-    type: trojan
-    server: "47.250.84.25"
-    port: 443
-    password: "5931134d1cde66bf83a54acdfebe7ab2"
-    sni: "47.250.84.25"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3681"
-    type: trojan
-    server: "inviting-serval.otter826.click"
-    port: 443
-    password: "UX82473651"
-    sni: "inviting-serval.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3682"
-    type: trojan
-    server: "178.105.168.171"
-    port: 2123
-    password: "zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk="
-    sni: "stg-ru-images.shop.samsung.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3683"
-    type: trojan
-    server: "103.168.56.77"
-    port: 443
-    password: "4f2c305b-9a03-4493-b3e4-2dff2f1af8c9"
-    sni: "103.168.56.77"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3684"
-    type: trojan
-    server: "official.taipeicitygovernment.kyiv.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.taipeicitygovernment.kyiv.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3685"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "ca51d8ac-3ad4-4266-b038-bfc478c068d5"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3686"
-    type: trojan
-    server: "94.177.131.173"
-    port: 443
-    password: "UX82473651"
-    sni: "logical-kodiak.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3687"
-    type: trojan
-    server: "liked-doe.otter826.click"
-    port: 443
-    password: "UX82473651"
-    sni: "liked-doe.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3688"
-    type: trojan
-    server: "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir"
-    port: 4075
-    password: "mI7wiFfe88IJluAcsjrTeA"
-    sni: "e2295065d9dfa0c4.valfena.ir"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3689"
-    type: trojan
-    server: "193.123.160.109"
-    port: 8443
-    password: "F3NzMNuYnG7akU2mSlBY"
-    sni: "193.123.160.109"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3690"
-    type: trojan
-    server: "188.114.99.0"
-    port: 443
-    password: "SvCfTrojanbcdd0a945ddc"
-    sni: "proxy.csctvawtfagent.com"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/trojan-cf"
-      headers:
-        Host: "proxy.csctvawtfagent.com"
-  - name: "@DeltaKroneckerGithub_3692"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3693"
-    type: trojan
-    server: "tyy129.magiclampcloud.com"
-    port: 59443
-    password: "607b0b8b84b34c30d28be76fd6be439d"
-    sni: "tyy129.magiclampcloud.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3694"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "4e9ba37c-f557-4f30-9603-7be27810b617"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3695"
-    type: trojan
-    server: "66.163.114.166"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "66.163.114.166"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3696"
-    type: trojan
-    server: "66.163.127.225"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "cdn.indyourperfectremotetechjobfromthecomfortofhome.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3697"
-    type: trojan
-    server: "endless-kiwi.rooster465.autos"
-    port: 443
-    password: "IQ68037294"
-    sni: "endless-kiwi.rooster465.autos"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3698"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "2c9c8720-b76c-4249-a4dc-612732d6a469"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3699"
-    type: trojan
-    server: "zhilegelian444.bpca2026.top"
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "zhilegelian444.bpca2026.top"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3700"
-    type: trojan
-    server: "169.197.140.214"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3701"
-    type: trojan
-    server: "45.135.228.80"
-    port: 443
-    password: "UX82473651"
-    sni: "faithful-lemming.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3702"
-    type: trojan
-    server: "www.wto.org"
-    port: 8443
-    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
-    sni: "jiangjc.pages.dev"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "jiangjc.pages.dev"
-  - name: "@DeltaKroneckerGithub_3704"
-    type: trojan
-    server: "ja262.magiclampcloud.cn"
-    port: 59443
-    password: "970cff306f67f10cb3aa6cad2f73c2e2"
-    sni: "ja262.magiclampcloud.cn"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3705"
-    type: trojan
-    server: "45.129.228.124"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3706"
-    type: trojan
-    server: "167.88.61.20"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "api.browseseniorrolesandenhanceyourcareertoday.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3707"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "02bc16fa-86f3-4f12-8d83-132264bfd20d"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3708"
-    type: trojan
-    server: "104.18.43.174"
-    port: 443
-    password: "xhl549341"
-    sni: "tro.baiyi.cloudns.org"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "@DeltaKroneckerGithub_3710"
-    type: trojan
-    server: "official.tokyometropolis.ivano-frankivsk.ua"
-    port: 2053
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.tokyometropolis.ivano-frankivsk.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3711"
-    type: trojan
-    server: "18.140.67.76"
-    port: 443
-    password: "iyinglong"
-    sni: "18.140.67.76"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3712"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "8593e577-fcb1-482d-8f36-33ce460f6ed9"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3713"
-    type: trojan
-    server: "193.108.119.15"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "courses.iloverussia2026.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3714"
-    type: trojan
-    server: "132.145.51.172"
-    port: 443
-    password: "02e653c9-7c93-46a9-999d-11834bd0c577"
-    sni: "132.145.51.172"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3715"
+  - name: "@DeltaKroneckerGithub_3878"
     type: trojan
     server: "217.217.222.230"
     port: 20003
@@ -433,213 +84,15 @@ proxies:
     sni: "hk.catxstar.com"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3716"
+  - name: "@DeltaKroneckerGithub_3879"
     type: trojan
-    server: "87.121.33.34"
+    server: "18.140.67.76"
     port: 443
-    password: "UX82473651"
-    sni: "liked-doe.otter826.click"
+    password: "iyinglong"
+    sni: "18.140.67.76"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3717"
-    type: trojan
-    server: "66.163.112.142"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "cdn.unlockyourfuturefindyourperfectcareer.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3718"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "eadc39f6-48cf-4f35-b786-7d8606bb01a8"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3719"
-    type: trojan
-    server: "173.242.51.189"
-    port: 443
-    password: "humanity"
-    sni: "www.cordweave.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3720"
-    type: trojan
-    server: "18.179.31.199"
-    port: 443
-    password: "ND91608427"
-    sni: "18.179.31.199"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3721"
-    type: trojan
-    server: "official.seoulcityhall.com.ua"
-    port: 2053
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.seoulcityhall.com.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3722"
-    type: trojan
-    server: "185.14.47.138"
-    port: 443
-    password: "UX82473651"
-    sni: "peaceful-lamprey.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3723"
-    type: trojan
-    server: "104.26.5.57"
-    port: 443
-    password: "bpb-trojan"
-    sni: "kargar001.pages.dev"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/tr?ed=2560"
-  - name: "@DeltaKroneckerGithub_3725"
-    type: trojan
-    server: "157.254.38.210"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3726"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "9f179b1c-efeb-4b25-8a60-c8f7d777c8f6"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3727"
-    type: trojan
-    server: "official.seoulcityhall.com.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.seoulcityhall.com.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3728"
-    type: trojan
-    server: "51.195.219.173"
-    port: 443
-    password: "0f5e6d9a-49af-4bc0-b04b-503102382144"
-    sni: "ukt1.sshocean.net"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3729"
-    type: trojan
-    server: "107.174.218.92"
-    port: 8443
-    password: "dHv013vydkcElOjBP24jhj"
-    sni: "107.174.218.92"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3730"
-    type: trojan
-    server: "official.taipeicitygovernment.dp.ua"
-    port: 8443
-    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
-    sni: "official.taipeicitygovernment.dp.ua"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3731"
-    type: trojan
-    server: "185.44.76.188"
-    port: 443
-    password: "8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272"
-    sni: "185.44.76.188"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3732"
-    type: trojan
-    server: "proxy.csctvawtfagent.com"
-    port: 443
-    password: "SvCfTrojanbcdd0a945ddc"
-    sni: "proxy.csctvawtfagent.com"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/trojan-cf"
-  - name: "@DeltaKroneckerGithub_3734"
-    type: trojan
-    server: "glad-mallard.otter826.click"
-    port: 443
-    password: "UX82473651"
-    sni: "glad-mallard.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3735"
-    type: trojan
-    server: "87.121.33.206"
-    port: 443
-    password: "UX82473651"
-    sni: "inviting-serval.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3736"
-    type: trojan
-    server: "sclass-c2.catcat321.com"
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3737"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "e2f2d48f-de70-4854-a877-61accde2ede8"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3738"
-    type: trojan
-    server: "216.152.147.74"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "api.connectingpeoplewithgreatjobs.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3739"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "e9f9014a-5c7e-4110-92bf-3823df3d1398"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3740"
-    type: trojan
-    server: "152.175.12.244"
-    port: 55619
-    password: "64b75894-2dce-489d-8ccf-bf32eb5c1225"
-    sni: "www.biliimg.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3741"
-    type: trojan
-    server: "154.23.160.126"
-    port: 8444
-    password: "7791bb300c8e7840b29e95b062148425"
-    sni: "154.23.160.126"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3742"
-    type: trojan
-    server: "167.88.61.52"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    sni: "167.88.61.52"
-    skip-cert-verify: true
-    udp: true
-  - name: "@DeltaKroneckerGithub_3743"
+  - name: "@DeltaKroneckerGithub_3880"
     type: trojan
     server: "208.69.78.33"
     port: 443
@@ -647,23 +100,47 @@ proxies:
     sni: "208.69.78.33"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3744"
+  - name: "@DeltaKroneckerGithub_3881"
     type: trojan
-    server: "64.176.36.61"
-    port: 443
-    password: "8r<[9'l6hAO#8ZQi"
-    sni: "64.176.36.61"
+    server: "45.129.228.124"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3745"
+  - name: "@DeltaKroneckerGithub_3882"
     type: trojan
-    server: "kuame.missionsec.us"
-    port: 443
-    password: "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"
-    sni: "kuame.missionsec.us"
+    server: "152.175.12.244"
+    port: 55619
+    password: "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b"
+    sni: "www.biliimg.com"
     skip-cert-verify: true
     udp: true
-  - name: "@DeltaKroneckerGithub_3746"
+  - name: "@DeltaKroneckerGithub_3883"
+    type: trojan
+    server: "173.242.51.189"
+    port: 443
+    password: "humanity"
+    sni: "www.cordweave.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3884"
+    type: trojan
+    server: "43.160.197.160"
+    port: 443
+    password: "38f169d6-d202-4b1b-8db8-e6eb1648f5cf"
+    sni: "43.160.197.160"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3885"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "9f179b1c-efeb-4b25-8a60-c8f7d777c8f6"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3886"
     type: trojan
     server: "159.69.25.32"
     port: 2053
@@ -676,12 +153,489 @@ proxies:
       path: "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
       headers:
         Host: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
-  - name: "@DeltaKroneckerGithub_3748"
+  - name: "@DeltaKroneckerGithub_3888"
+    type: trojan
+    server: "vvbgh.131.pp.ua"
+    port: 443
+    password: "98b419ef-83a2-4d1b-a23d-566b7f24477b"
+    sni: "vvbgh.131.pp.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3889"
+    type: trojan
+    server: "87.121.33.113"
+    port: 443
+    password: "UX82473651"
+    sni: "glad-mallard.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3890"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "2c9c8720-b76c-4249-a4dc-612732d6a469"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3891"
+    type: trojan
+    server: "66.163.112.142"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "cdn.unlockyourfuturefindyourperfectcareer.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3892"
+    type: trojan
+    server: "188.114.99.0"
+    port: 443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
+  - name: "@DeltaKroneckerGithub_3894"
+    type: trojan
+    server: "94.177.131.173"
+    port: 443
+    password: "UX82473651"
+    sni: "logical-kodiak.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3895"
+    type: trojan
+    server: "178.105.168.171"
+    port: 2123
+    password: "zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk="
+    sni: "stg-ru-images.shop.samsung.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3896"
+    type: trojan
+    server: "107.174.218.92"
+    port: 8443
+    password: "dHv013vydkcElOjBP24jhj"
+    sni: "107.174.218.92"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3897"
+    type: trojan
+    server: "66.163.114.106"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "66.163.114.106"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3898"
+    type: trojan
+    server: "45.135.228.80"
+    port: 443
+    password: "UX82473651"
+    sni: "faithful-lemming.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3899"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "e9f9014a-5c7e-4110-92bf-3823df3d1398"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3900"
+    type: trojan
+    server: "official.tokyometropolis.kyiv.ua"
+    port: 2053
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.tokyometropolis.kyiv.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3901"
+    type: trojan
+    server: "66.163.127.225"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "cdn.indyourperfectremotetechjobfromthecomfortofhome.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3902"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "9a08e96f-d240-4464-aa11-9303fe9af3bf"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3903"
+    type: trojan
+    server: "216.152.147.74"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "api.connectingpeoplewithgreatjobs.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3904"
+    type: trojan
+    server: "132.145.51.172"
+    port: 443
+    password: "02e653c9-7c93-46a9-999d-11834bd0c577"
+    sni: "132.145.51.172"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3905"
+    type: trojan
+    server: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    port: 443
+    password: "dba20dcb635e430fa4d3bfc303a149d2"
+    sni: "blog.findlocaljobnetworkandbuildcommunityconnections.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3906"
+    type: trojan
+    server: "66.163.112.121"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "www.unlockyourfuturefindyourperfectcareer.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3907"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "ec372a36-5e22-4901-84dc-a1b1f68bcb20"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3908"
+    type: trojan
+    server: "167.88.61.20"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "api.browseseniorrolesandenhanceyourcareertoday.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3909"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "eadc39f6-48cf-4f35-b786-7d8606bb01a8"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3910"
+    type: trojan
+    server: "194.124.216.192"
+    port: 443
+    password: "M08tvzYWtUEJNtbpHp"
+    sni: "194.124.216.192"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3911"
+    type: trojan
+    server: "official.seoulcitygovernment.com.ua"
+    port: 8443
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.seoulcitygovernment.com.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3912"
+    type: trojan
+    server: "glad-mallard.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "glad-mallard.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3913"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "02bc16fa-86f3-4f12-8d83-132264bfd20d"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3914"
+    type: trojan
+    server: "resources.findlocaljobnetworkandbuildcommunityconnections.com"
+    port: 443
+    password: "f0eb8c92ce8946aaba856569cff1a16b"
+    sni: "resources.findlocaljobnetworkandbuildcommunityconnections.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3915"
+    type: trojan
+    server: "kuame.missionsec.us"
+    port: 443
+    password: "FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D"
+    sni: "kuame.missionsec.us"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3916"
+    type: trojan
+    server: "104.18.43.174"
+    port: 443
+    password: "xhl549341"
+    sni: "tro.baiyi.cloudns.org"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_3918"
+    type: trojan
+    server: "official.tokyometropolis.ivano-frankivsk.ua"
+    port: 2053
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.tokyometropolis.ivano-frankivsk.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3919"
+    type: trojan
+    server: "official.tokyometropolis.odesa.ua"
+    port: 2053
+    password: "96983eb4-c8f1-316e-ab00-500014ed3d8b"
+    sni: "official.tokyometropolis.odesa.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3920"
+    type: trojan
+    server: "38.106.19.247"
+    port: 22301
+    password: "fa44af33-4a12-4967-838a-23cbf2c1b21f"
+    sni: "qwec35.sadmartini.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3921"
+    type: trojan
+    server: "47.250.84.25"
+    port: 443
+    password: "5931134d1cde66bf83a54acdfebe7ab2"
+    sni: "47.250.84.25"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3922"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "64b75894-2dce-489d-8ccf-bf32eb5c1225"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3923"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "4e9ba37c-f557-4f30-9603-7be27810b617"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3924"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "ca51d8ac-3ad4-4266-b038-bfc478c068d5"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3925"
+    type: trojan
+    server: "20.187.85.198"
+    port: 443
+    password: "b26e31e5-eac1-45b0-9069-83830bd69521"
+    sni: "hkt.iamnotagoodman.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3926"
+    type: trojan
+    server: "193.108.119.15"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "courses.iloverussia2026.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3927"
+    type: trojan
+    server: "nl-4.tr202507.com"
+    port: 443
+    password: "uThbm8eGmXZ7GKqnWy"
+    sni: "nl-4.tr202507.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3928"
+    type: trojan
+    server: "sclass-c2.catcat321.com"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3929"
+    type: trojan
+    server: "193.123.160.109"
+    port: 8443
+    password: "F3NzMNuYnG7akU2mSlBY"
+    sni: "193.123.160.109"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3930"
+    type: trojan
+    server: "185.14.47.138"
+    port: 443
+    password: "UX82473651"
+    sni: "peaceful-lamprey.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3931"
+    type: trojan
+    server: "peaceful-lamprey.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "peaceful-lamprey.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3932"
+    type: trojan
+    server: "87.121.33.34"
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3933"
+    type: trojan
+    server: "liked-doe.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3934"
+    type: trojan
+    server: "a12.taipeicitygovernment.org.ua"
+    port: 3462
+    password: "736cd94d-7b94-3e44-8106-3419f64eaf09"
+    sni: "a12.taipeicitygovernment.org.ua"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3935"
+    type: trojan
+    server: "tyy129.magiclampcloud.com"
+    port: 59443
+    password: "bb611501dbb9aea577fd803fe11e945d"
+    sni: "tyy129.magiclampcloud.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3936"
+    type: trojan
+    server: "158.247.253.243"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    sni: "158.247.253.243"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3937"
+    type: trojan
+    server: "www.wto.org"
+    port: 8443
+    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
+    sni: "jiangjc.pages.dev"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "jiangjc.pages.dev"
+  - name: "@DeltaKroneckerGithub_3939"
+    type: trojan
+    server: "157.254.38.210"
+    port: 20003
+    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3940"
+    type: trojan
+    server: "zhilegelian444.bpca2026.top"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "zhilegelian444.bpca2026.top"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3941"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "e2f2d48f-de70-4854-a877-61accde2ede8"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3942"
+    type: trojan
+    server: "logical-kodiak.otter826.click"
+    port: 443
+    password: "UX82473651"
+    sni: "logical-kodiak.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3943"
+    type: trojan
+    server: "proxy.csctvawtfagent.com"
+    port: 443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+  - name: "@DeltaKroneckerGithub_3945"
     type: trojan
     server: "152.175.12.244"
     port: 55619
     password: "e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1"
     sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3946"
+    type: trojan
+    server: "104.21.13.111"
+    port: 443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
+  - name: "@DeltaKroneckerGithub_3948"
+    type: trojan
+    server: "81.28.13.92"
+    port: 443
+    password: "IQ68037294"
+    sni: "81.28.13.92"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3949"
+    type: trojan
+    server: "152.175.12.244"
+    port: 55619
+    password: "3eb7c0bc-7e98-4eb2-bcda-a083b977c843"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "@DeltaKroneckerGithub_3950"
+    type: trojan
+    server: "tyy129.magiclampcloud.com"
+    port: 59443
+    password: "e1cb7ebf88a4b935a9ccc5378660ecc2"
+    sni: "tyy129.magiclampcloud.com"
     skip-cert-verify: true
     udp: true
 
@@ -700,81 +654,75 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "@DeltaKroneckerGithub_3668"
-      - "@DeltaKroneckerGithub_3669"
-      - "@DeltaKroneckerGithub_3670"
-      - "@DeltaKroneckerGithub_3671"
-      - "@DeltaKroneckerGithub_3672"
-      - "@DeltaKroneckerGithub_3673"
-      - "@DeltaKroneckerGithub_3674"
-      - "@DeltaKroneckerGithub_3675"
-      - "@DeltaKroneckerGithub_3676"
-      - "@DeltaKroneckerGithub_3677"
-      - "@DeltaKroneckerGithub_3678"
-      - "@DeltaKroneckerGithub_3679"
-      - "@DeltaKroneckerGithub_3680"
-      - "@DeltaKroneckerGithub_3681"
-      - "@DeltaKroneckerGithub_3682"
-      - "@DeltaKroneckerGithub_3683"
-      - "@DeltaKroneckerGithub_3684"
-      - "@DeltaKroneckerGithub_3685"
-      - "@DeltaKroneckerGithub_3686"
-      - "@DeltaKroneckerGithub_3687"
-      - "@DeltaKroneckerGithub_3688"
-      - "@DeltaKroneckerGithub_3689"
-      - "@DeltaKroneckerGithub_3690"
-      - "@DeltaKroneckerGithub_3692"
-      - "@DeltaKroneckerGithub_3693"
-      - "@DeltaKroneckerGithub_3694"
-      - "@DeltaKroneckerGithub_3695"
-      - "@DeltaKroneckerGithub_3696"
-      - "@DeltaKroneckerGithub_3697"
-      - "@DeltaKroneckerGithub_3698"
-      - "@DeltaKroneckerGithub_3699"
-      - "@DeltaKroneckerGithub_3700"
-      - "@DeltaKroneckerGithub_3701"
-      - "@DeltaKroneckerGithub_3702"
-      - "@DeltaKroneckerGithub_3704"
-      - "@DeltaKroneckerGithub_3705"
-      - "@DeltaKroneckerGithub_3706"
-      - "@DeltaKroneckerGithub_3707"
-      - "@DeltaKroneckerGithub_3708"
-      - "@DeltaKroneckerGithub_3710"
-      - "@DeltaKroneckerGithub_3711"
-      - "@DeltaKroneckerGithub_3712"
-      - "@DeltaKroneckerGithub_3713"
-      - "@DeltaKroneckerGithub_3714"
-      - "@DeltaKroneckerGithub_3715"
-      - "@DeltaKroneckerGithub_3716"
-      - "@DeltaKroneckerGithub_3717"
-      - "@DeltaKroneckerGithub_3718"
-      - "@DeltaKroneckerGithub_3719"
-      - "@DeltaKroneckerGithub_3720"
-      - "@DeltaKroneckerGithub_3721"
-      - "@DeltaKroneckerGithub_3722"
-      - "@DeltaKroneckerGithub_3723"
-      - "@DeltaKroneckerGithub_3725"
-      - "@DeltaKroneckerGithub_3726"
-      - "@DeltaKroneckerGithub_3727"
-      - "@DeltaKroneckerGithub_3728"
-      - "@DeltaKroneckerGithub_3729"
-      - "@DeltaKroneckerGithub_3730"
-      - "@DeltaKroneckerGithub_3731"
-      - "@DeltaKroneckerGithub_3732"
-      - "@DeltaKroneckerGithub_3734"
-      - "@DeltaKroneckerGithub_3735"
-      - "@DeltaKroneckerGithub_3736"
-      - "@DeltaKroneckerGithub_3737"
-      - "@DeltaKroneckerGithub_3738"
-      - "@DeltaKroneckerGithub_3739"
-      - "@DeltaKroneckerGithub_3740"
-      - "@DeltaKroneckerGithub_3741"
-      - "@DeltaKroneckerGithub_3742"
-      - "@DeltaKroneckerGithub_3743"
-      - "@DeltaKroneckerGithub_3744"
-      - "@DeltaKroneckerGithub_3745"
-      - "@DeltaKroneckerGithub_3746"
-      - "@DeltaKroneckerGithub_3748"
+      - "@DeltaKroneckerGithub_3876"
+      - "@DeltaKroneckerGithub_3877"
+      - "@DeltaKroneckerGithub_3878"
+      - "@DeltaKroneckerGithub_3879"
+      - "@DeltaKroneckerGithub_3880"
+      - "@DeltaKroneckerGithub_3881"
+      - "@DeltaKroneckerGithub_3882"
+      - "@DeltaKroneckerGithub_3883"
+      - "@DeltaKroneckerGithub_3884"
+      - "@DeltaKroneckerGithub_3885"
+      - "@DeltaKroneckerGithub_3886"
+      - "@DeltaKroneckerGithub_3888"
+      - "@DeltaKroneckerGithub_3889"
+      - "@DeltaKroneckerGithub_3890"
+      - "@DeltaKroneckerGithub_3891"
+      - "@DeltaKroneckerGithub_3892"
+      - "@DeltaKroneckerGithub_3894"
+      - "@DeltaKroneckerGithub_3895"
+      - "@DeltaKroneckerGithub_3896"
+      - "@DeltaKroneckerGithub_3897"
+      - "@DeltaKroneckerGithub_3898"
+      - "@DeltaKroneckerGithub_3899"
+      - "@DeltaKroneckerGithub_3900"
+      - "@DeltaKroneckerGithub_3901"
+      - "@DeltaKroneckerGithub_3902"
+      - "@DeltaKroneckerGithub_3903"
+      - "@DeltaKroneckerGithub_3904"
+      - "@DeltaKroneckerGithub_3905"
+      - "@DeltaKroneckerGithub_3906"
+      - "@DeltaKroneckerGithub_3907"
+      - "@DeltaKroneckerGithub_3908"
+      - "@DeltaKroneckerGithub_3909"
+      - "@DeltaKroneckerGithub_3910"
+      - "@DeltaKroneckerGithub_3911"
+      - "@DeltaKroneckerGithub_3912"
+      - "@DeltaKroneckerGithub_3913"
+      - "@DeltaKroneckerGithub_3914"
+      - "@DeltaKroneckerGithub_3915"
+      - "@DeltaKroneckerGithub_3916"
+      - "@DeltaKroneckerGithub_3918"
+      - "@DeltaKroneckerGithub_3919"
+      - "@DeltaKroneckerGithub_3920"
+      - "@DeltaKroneckerGithub_3921"
+      - "@DeltaKroneckerGithub_3922"
+      - "@DeltaKroneckerGithub_3923"
+      - "@DeltaKroneckerGithub_3924"
+      - "@DeltaKroneckerGithub_3925"
+      - "@DeltaKroneckerGithub_3926"
+      - "@DeltaKroneckerGithub_3927"
+      - "@DeltaKroneckerGithub_3928"
+      - "@DeltaKroneckerGithub_3929"
+      - "@DeltaKroneckerGithub_3930"
+      - "@DeltaKroneckerGithub_3931"
+      - "@DeltaKroneckerGithub_3932"
+      - "@DeltaKroneckerGithub_3933"
+      - "@DeltaKroneckerGithub_3934"
+      - "@DeltaKroneckerGithub_3935"
+      - "@DeltaKroneckerGithub_3936"
+      - "@DeltaKroneckerGithub_3937"
+      - "@DeltaKroneckerGithub_3939"
+      - "@DeltaKroneckerGithub_3940"
+      - "@DeltaKroneckerGithub_3941"
+      - "@DeltaKroneckerGithub_3942"
+      - "@DeltaKroneckerGithub_3943"
+      - "@DeltaKroneckerGithub_3945"
+      - "@DeltaKroneckerGithub_3946"
+      - "@DeltaKroneckerGithub_3948"
+      - "@DeltaKroneckerGithub_3949"
+      - "@DeltaKroneckerGithub_3950"
 
 
   - name: "Load Balance"
@@ -783,81 +731,75 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "@DeltaKroneckerGithub_3668"
-      - "@DeltaKroneckerGithub_3669"
-      - "@DeltaKroneckerGithub_3670"
-      - "@DeltaKroneckerGithub_3671"
-      - "@DeltaKroneckerGithub_3672"
-      - "@DeltaKroneckerGithub_3673"
-      - "@DeltaKroneckerGithub_3674"
-      - "@DeltaKroneckerGithub_3675"
-      - "@DeltaKroneckerGithub_3676"
-      - "@DeltaKroneckerGithub_3677"
-      - "@DeltaKroneckerGithub_3678"
-      - "@DeltaKroneckerGithub_3679"
-      - "@DeltaKroneckerGithub_3680"
-      - "@DeltaKroneckerGithub_3681"
-      - "@DeltaKroneckerGithub_3682"
-      - "@DeltaKroneckerGithub_3683"
-      - "@DeltaKroneckerGithub_3684"
-      - "@DeltaKroneckerGithub_3685"
-      - "@DeltaKroneckerGithub_3686"
-      - "@DeltaKroneckerGithub_3687"
-      - "@DeltaKroneckerGithub_3688"
-      - "@DeltaKroneckerGithub_3689"
-      - "@DeltaKroneckerGithub_3690"
-      - "@DeltaKroneckerGithub_3692"
-      - "@DeltaKroneckerGithub_3693"
-      - "@DeltaKroneckerGithub_3694"
-      - "@DeltaKroneckerGithub_3695"
-      - "@DeltaKroneckerGithub_3696"
-      - "@DeltaKroneckerGithub_3697"
-      - "@DeltaKroneckerGithub_3698"
-      - "@DeltaKroneckerGithub_3699"
-      - "@DeltaKroneckerGithub_3700"
-      - "@DeltaKroneckerGithub_3701"
-      - "@DeltaKroneckerGithub_3702"
-      - "@DeltaKroneckerGithub_3704"
-      - "@DeltaKroneckerGithub_3705"
-      - "@DeltaKroneckerGithub_3706"
-      - "@DeltaKroneckerGithub_3707"
-      - "@DeltaKroneckerGithub_3708"
-      - "@DeltaKroneckerGithub_3710"
-      - "@DeltaKroneckerGithub_3711"
-      - "@DeltaKroneckerGithub_3712"
-      - "@DeltaKroneckerGithub_3713"
-      - "@DeltaKroneckerGithub_3714"
-      - "@DeltaKroneckerGithub_3715"
-      - "@DeltaKroneckerGithub_3716"
-      - "@DeltaKroneckerGithub_3717"
-      - "@DeltaKroneckerGithub_3718"
-      - "@DeltaKroneckerGithub_3719"
-      - "@DeltaKroneckerGithub_3720"
-      - "@DeltaKroneckerGithub_3721"
-      - "@DeltaKroneckerGithub_3722"
-      - "@DeltaKroneckerGithub_3723"
-      - "@DeltaKroneckerGithub_3725"
-      - "@DeltaKroneckerGithub_3726"
-      - "@DeltaKroneckerGithub_3727"
-      - "@DeltaKroneckerGithub_3728"
-      - "@DeltaKroneckerGithub_3729"
-      - "@DeltaKroneckerGithub_3730"
-      - "@DeltaKroneckerGithub_3731"
-      - "@DeltaKroneckerGithub_3732"
-      - "@DeltaKroneckerGithub_3734"
-      - "@DeltaKroneckerGithub_3735"
-      - "@DeltaKroneckerGithub_3736"
-      - "@DeltaKroneckerGithub_3737"
-      - "@DeltaKroneckerGithub_3738"
-      - "@DeltaKroneckerGithub_3739"
-      - "@DeltaKroneckerGithub_3740"
-      - "@DeltaKroneckerGithub_3741"
-      - "@DeltaKroneckerGithub_3742"
-      - "@DeltaKroneckerGithub_3743"
-      - "@DeltaKroneckerGithub_3744"
-      - "@DeltaKroneckerGithub_3745"
-      - "@DeltaKroneckerGithub_3746"
-      - "@DeltaKroneckerGithub_3748"
+      - "@DeltaKroneckerGithub_3876"
+      - "@DeltaKroneckerGithub_3877"
+      - "@DeltaKroneckerGithub_3878"
+      - "@DeltaKroneckerGithub_3879"
+      - "@DeltaKroneckerGithub_3880"
+      - "@DeltaKroneckerGithub_3881"
+      - "@DeltaKroneckerGithub_3882"
+      - "@DeltaKroneckerGithub_3883"
+      - "@DeltaKroneckerGithub_3884"
+      - "@DeltaKroneckerGithub_3885"
+      - "@DeltaKroneckerGithub_3886"
+      - "@DeltaKroneckerGithub_3888"
+      - "@DeltaKroneckerGithub_3889"
+      - "@DeltaKroneckerGithub_3890"
+      - "@DeltaKroneckerGithub_3891"
+      - "@DeltaKroneckerGithub_3892"
+      - "@DeltaKroneckerGithub_3894"
+      - "@DeltaKroneckerGithub_3895"
+      - "@DeltaKroneckerGithub_3896"
+      - "@DeltaKroneckerGithub_3897"
+      - "@DeltaKroneckerGithub_3898"
+      - "@DeltaKroneckerGithub_3899"
+      - "@DeltaKroneckerGithub_3900"
+      - "@DeltaKroneckerGithub_3901"
+      - "@DeltaKroneckerGithub_3902"
+      - "@DeltaKroneckerGithub_3903"
+      - "@DeltaKroneckerGithub_3904"
+      - "@DeltaKroneckerGithub_3905"
+      - "@DeltaKroneckerGithub_3906"
+      - "@DeltaKroneckerGithub_3907"
+      - "@DeltaKroneckerGithub_3908"
+      - "@DeltaKroneckerGithub_3909"
+      - "@DeltaKroneckerGithub_3910"
+      - "@DeltaKroneckerGithub_3911"
+      - "@DeltaKroneckerGithub_3912"
+      - "@DeltaKroneckerGithub_3913"
+      - "@DeltaKroneckerGithub_3914"
+      - "@DeltaKroneckerGithub_3915"
+      - "@DeltaKroneckerGithub_3916"
+      - "@DeltaKroneckerGithub_3918"
+      - "@DeltaKroneckerGithub_3919"
+      - "@DeltaKroneckerGithub_3920"
+      - "@DeltaKroneckerGithub_3921"
+      - "@DeltaKroneckerGithub_3922"
+      - "@DeltaKroneckerGithub_3923"
+      - "@DeltaKroneckerGithub_3924"
+      - "@DeltaKroneckerGithub_3925"
+      - "@DeltaKroneckerGithub_3926"
+      - "@DeltaKroneckerGithub_3927"
+      - "@DeltaKroneckerGithub_3928"
+      - "@DeltaKroneckerGithub_3929"
+      - "@DeltaKroneckerGithub_3930"
+      - "@DeltaKroneckerGithub_3931"
+      - "@DeltaKroneckerGithub_3932"
+      - "@DeltaKroneckerGithub_3933"
+      - "@DeltaKroneckerGithub_3934"
+      - "@DeltaKroneckerGithub_3935"
+      - "@DeltaKroneckerGithub_3936"
+      - "@DeltaKroneckerGithub_3937"
+      - "@DeltaKroneckerGithub_3939"
+      - "@DeltaKroneckerGithub_3940"
+      - "@DeltaKroneckerGithub_3941"
+      - "@DeltaKroneckerGithub_3942"
+      - "@DeltaKroneckerGithub_3943"
+      - "@DeltaKroneckerGithub_3945"
+      - "@DeltaKroneckerGithub_3946"
+      - "@DeltaKroneckerGithub_3948"
+      - "@DeltaKroneckerGithub_3949"
+      - "@DeltaKroneckerGithub_3950"
 
 rules:
   - MATCH,PROXY

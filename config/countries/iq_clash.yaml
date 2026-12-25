@@ -60,19 +60,19 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "🇧🇾_1"
+  - name: "🇮🇶_1"
     type: vless
-    server: "by-01.hidy.dev"
+    server: "51.161.204.242"
     port: 443
-    uuid: "5a79e057-fede-45e5-b96f-edd9ef2f9875"
+    uuid: "3c778768-d511-4221-8be3-3eba45640e9e"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "by-01.hidy.dev"
-    client-fingerprint: "chrome"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
     reality-opts:
-      public-key: "sW3CsvZmSaLMjCxmzxD9SzFBfr8LUdRkWTq6L8xyfTo"
-      short-id: "691e1a776ced4c0b"
+      public-key: "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24"
+      short-id: "d432fe14bbdc17f6"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -90,7 +90,7 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "🇧🇾_1"
+      - "🇮🇶_1"
 
 
   - name: "Load Balance"
@@ -99,7 +99,7 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "🇧🇾_1"
+      - "🇮🇶_1"
 
 rules:
   - MATCH,PROXY

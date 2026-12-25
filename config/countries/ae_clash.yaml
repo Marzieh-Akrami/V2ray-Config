@@ -68,6 +68,20 @@ proxies:
     sni: "www.biliimg.com"
     skip-cert-verify: true
     udp: true
+  - name: "🇦🇪_2"
+    type: vless
+    server: "185.253.116.84"
+    port: 443
+    uuid: "19e85cce-23f3-4a4b-b28d-56104bf245a3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "QpLsU91Oy3VtG-S7wJwUueTD_M0198Ez8tnZl7lnAH4"
+      short-id: "22c4396bd4bc"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -85,6 +99,7 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇦🇪_1"
+      - "🇦🇪_2"
 
 
   - name: "Load Balance"
@@ -94,6 +109,7 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇦🇪_1"
+      - "🇦🇪_2"
 
 rules:
   - MATCH,PROXY

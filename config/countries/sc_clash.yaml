@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇸🇨_1"
     type: vless
-    server: "199.19.77.70"
+    server: "196.196.149.4"
     port: 443
     uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
     udp: true
@@ -76,33 +76,17 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇸🇨_2"
     type: vless
-    server: "23a77bg.es2.marrowby.pics"
+    server: "199.19.77.70"
     port: 443
-    uuid: "d6b80449-6d23-40cf-9308-77613f9c765a"
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "23a77bg.es2.marrowby.pics"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8"
-      short-id: "5bdc33e6167b1475"
-    network: grpc
-    grpc-opts:
-      grpc-service-name: "fbff9296e4c2"
-  - name: "🇸🇨_3"
-    type: vless
-    server: "help.vkimages.io"
-    port: 443
-    uuid: "c9a0a299-74fe-4c48-ac70-5e8395ada0b2"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "help.vkimages.io"
+    servername: "da1c91t.es2.hopnode.icu"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho"
-      short-id: "b76dcf9e1183fe1b"
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -122,7 +106,6 @@ proxy-groups:
     proxies:
       - "🇸🇨_1"
       - "🇸🇨_2"
-      - "🇸🇨_3"
 
 
   - name: "Load Balance"
@@ -133,7 +116,6 @@ proxy-groups:
     proxies:
       - "🇸🇨_1"
       - "🇸🇨_2"
-      - "🇸🇨_3"
 
 rules:
   - MATCH,PROXY

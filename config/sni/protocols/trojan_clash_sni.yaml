@@ -60,66 +60,7 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "@DeltaKroneckerGithub_3691"
-    type: trojan
-    server: "127.0.0.1"
-    port: 40443
-    password: "SvCfTrojanbcdd0a945ddc"
-    sni: "proxy.csctvawtfagent.com"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/trojan-cf"
-      headers:
-        Host: "proxy.csctvawtfagent.com"
-  - name: "@DeltaKroneckerGithub_3703"
-    type: trojan
-    server: "127.0.0.1"
-    port: 40443
-    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
-    sni: "jiangjc.pages.dev"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "jiangjc.pages.dev"
-  - name: "@DeltaKroneckerGithub_3709"
-    type: trojan
-    server: "127.0.0.1"
-    port: 40443
-    password: "xhl549341"
-    sni: "tro.baiyi.cloudns.org"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/"
-  - name: "@DeltaKroneckerGithub_3724"
-    type: trojan
-    server: "127.0.0.1"
-    port: 40443
-    password: "bpb-trojan"
-    sni: "kargar001.pages.dev"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/tr?ed=2560"
-  - name: "@DeltaKroneckerGithub_3733"
-    type: trojan
-    server: "127.0.0.1"
-    port: 40443
-    password: "SvCfTrojanbcdd0a945ddc"
-    sni: "127.0.0.1"
-    skip-cert-verify: true
-    udp: true
-    network: ws
-    ws-opts:
-      path: "/trojan-cf"
-  - name: "@DeltaKroneckerGithub_3747"
+  - name: "@DeltaKroneckerGithub_3887"
     type: trojan
     server: "127.0.0.1"
     port: 40443
@@ -132,6 +73,67 @@ proxies:
       path: "/tr/xgIpW572ghv1vWk0aW9?ed=2560"
       headers:
         Host: "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id"
+  - name: "@DeltaKroneckerGithub_3893"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
+  - name: "@DeltaKroneckerGithub_3917"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "xhl549341"
+    sni: "tro.baiyi.cloudns.org"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+  - name: "@DeltaKroneckerGithub_3938"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f"
+    sni: "jiangjc.pages.dev"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "jiangjc.pages.dev"
+  - name: "@DeltaKroneckerGithub_3944"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+  - name: "@DeltaKroneckerGithub_3947"
+    type: trojan
+    server: "127.0.0.1"
+    port: 40443
+    password: "SvCfTrojanbcdd0a945ddc"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    udp: true
+    network: ws
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
 
 proxy-groups:
   - name: "PROXY"
@@ -148,12 +150,12 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "@DeltaKroneckerGithub_3691"
-      - "@DeltaKroneckerGithub_3703"
-      - "@DeltaKroneckerGithub_3709"
-      - "@DeltaKroneckerGithub_3724"
-      - "@DeltaKroneckerGithub_3733"
-      - "@DeltaKroneckerGithub_3747"
+      - "@DeltaKroneckerGithub_3887"
+      - "@DeltaKroneckerGithub_3893"
+      - "@DeltaKroneckerGithub_3917"
+      - "@DeltaKroneckerGithub_3938"
+      - "@DeltaKroneckerGithub_3944"
+      - "@DeltaKroneckerGithub_3947"
 
 
   - name: "Load Balance"
@@ -162,12 +164,12 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "@DeltaKroneckerGithub_3691"
-      - "@DeltaKroneckerGithub_3703"
-      - "@DeltaKroneckerGithub_3709"
-      - "@DeltaKroneckerGithub_3724"
-      - "@DeltaKroneckerGithub_3733"
-      - "@DeltaKroneckerGithub_3747"
+      - "@DeltaKroneckerGithub_3887"
+      - "@DeltaKroneckerGithub_3893"
+      - "@DeltaKroneckerGithub_3917"
+      - "@DeltaKroneckerGithub_3938"
+      - "@DeltaKroneckerGithub_3944"
+      - "@DeltaKroneckerGithub_3947"
 
 rules:
   - MATCH,PROXY
