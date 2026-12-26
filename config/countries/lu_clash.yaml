@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇱🇺_1"
     type: ss
-    server: "92.223.88.176"
+    server: "158.173.198.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -76,7 +76,7 @@ proxies:
     udp: true
   - name: "🇱🇺_3"
     type: ss
-    server: "158.173.198.9"
+    server: "92.223.88.176"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -90,7 +90,7 @@ proxies:
     udp: true
   - name: "🇱🇺_5"
     type: vmess
-    server: "158.173.198.17"
+    server: "158.173.198.8"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -112,7 +112,7 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇱🇺_7"
     type: vmess
-    server: "158.173.198.8"
+    server: "158.173.198.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -134,20 +134,6 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇱🇺_9"
     type: vless
-    server: "94.183.234.245"
-    port: 443
-    uuid: "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.bing.com"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc"
-      short-id: "7f1e29593aa94ad1"
-    flow: "xtls-rprx-vision"
-  - name: "🇱🇺_10"
-    type: vless
     server: "158.173.198.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
@@ -160,7 +146,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇱🇺_11"
+  - name: "🇱🇺_10"
     type: vless
     server: "158.173.198.7"
     port: 52014
@@ -169,6 +155,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
@@ -199,7 +186,6 @@ proxy-groups:
       - "🇱🇺_8"
       - "🇱🇺_9"
       - "🇱🇺_10"
-      - "🇱🇺_11"
 
 
   - name: "Load Balance"
@@ -218,7 +204,6 @@ proxy-groups:
       - "🇱🇺_8"
       - "🇱🇺_9"
       - "🇱🇺_10"
-      - "🇱🇺_11"
 
 rules:
   - MATCH,PROXY

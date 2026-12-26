@@ -60,17 +60,20 @@ dns:
     - 208.67.220.220
 
 proxies:
-  - name: "🇪🇬_1"
-    type: vmess
-    server: "87.83.235.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇧🇦_1"
+    type: vless
+    server: "45.8.147.155"
+    port: 443
+    uuid: "ea773469-7fe9-42fb-9373-a4587bcd29ed"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "xmfhlpy.com"
+    servername: "www.asus.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
+      short-id: "66b0cc1f14a27ff9"
+    flow: "xtls-rprx-vision"
 
 proxy-groups:
   - name: "PROXY"
@@ -87,7 +90,7 @@ proxy-groups:
     tolerance: 30
     lazy: true
     proxies:
-      - "🇪🇬_1"
+      - "🇧🇦_1"
 
 
   - name: "Load Balance"
@@ -96,7 +99,7 @@ proxy-groups:
     url: https://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - "🇪🇬_1"
+      - "🇧🇦_1"
 
 rules:
   - MATCH,PROXY

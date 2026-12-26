@@ -62,56 +62,17 @@ dns:
 proxies:
   - name: "🇰🇿_1"
     type: vless
-    server: "5.180.52.135"
+    server: "2.27.130.64"
     port: 443
-    uuid: "b7ee2aa5-f439-4de9-8cda-17bf5c01155d"
+    uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
     udp: true
     tls: true
     skip-cert-verify: true
-    servername: "kz1.yndx-game.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇿_2"
-    type: vless
-    server: "176.12.79.55"
-    port: 443
-    uuid: "991a2857-4944-42d7-b5da-cd62e102efee"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "kz2.s812331.shop"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As"
-      short-id: "a42edba9fd083572"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇿_3"
-    type: vless
-    server: "94.247.134.140"
-    port: 443
-    uuid: "7914b0c4-dbef-437c-8034-13f45ea204ea"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "kz.aether-runet.top"
+    servername: "kz.pink-service.ru"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno"
-      short-id: "529c7c2cb6159266"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇿_4"
-    type: vless
-    server: "94.183.203.83"
-    port: 28444
-    uuid: "4c018719-1e11-4611-85e2-be014c49c0e1"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU"
-      short-id: "373928dc545b3236"
+      public-key: "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0"
+      short-id: "86b80f1e713a33ad"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -130,9 +91,6 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇰🇿_1"
-      - "🇰🇿_2"
-      - "🇰🇿_3"
-      - "🇰🇿_4"
 
 
   - name: "Load Balance"
@@ -142,9 +100,6 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇰🇿_1"
-      - "🇰🇿_2"
-      - "🇰🇿_3"
-      - "🇰🇿_4"
 
 rules:
   - MATCH,PROXY

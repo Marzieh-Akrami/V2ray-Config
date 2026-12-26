@@ -62,7 +62,7 @@ dns:
 proxies:
   - name: "🇩🇰_1"
     type: vmess
-    server: "149.88.109.2"
+    server: "31.77.118.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -83,17 +83,6 @@ proxies:
     skip-cert-verify: true
     servername: "xmfhlpy.com"
   - name: "🇩🇰_3"
-    type: vmess
-    server: "31.77.118.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇩🇰_4"
     type: vless
     server: "31.77.118.7"
     port: 52014
@@ -103,20 +92,6 @@ proxies:
     skip-cert-verify: true
     servername: "cloudflare.com"
     client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-    flow: "xtls-rprx-vision"
-  - name: "🇩🇰_5"
-    type: vless
-    server: "31.77.118.16"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
@@ -140,8 +115,6 @@ proxy-groups:
       - "🇩🇰_1"
       - "🇩🇰_2"
       - "🇩🇰_3"
-      - "🇩🇰_4"
-      - "🇩🇰_5"
 
 
   - name: "Load Balance"
@@ -153,8 +126,6 @@ proxy-groups:
       - "🇩🇰_1"
       - "🇩🇰_2"
       - "🇩🇰_3"
-      - "🇩🇰_4"
-      - "🇩🇰_5"
 
 rules:
   - MATCH,PROXY

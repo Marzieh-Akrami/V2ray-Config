@@ -75,27 +75,6 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇵🇹_3"
-    type: ss
-    server: "185.222.203.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇵🇹_4"
-    type: ss
-    server: "185.222.203.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇵🇹_5"
-    type: ss
-    server: "185.231.233.146"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇵🇹_6"
     type: vmess
     server: "185.222.203.17"
     port: 1270
@@ -106,7 +85,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇵🇹_7"
+  - name: "🇵🇹_4"
     type: vmess
     server: "185.222.203.6"
     port: 11371
@@ -117,7 +96,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇵🇹_8"
+  - name: "🇵🇹_5"
     type: vless
     server: "185.222.203.16"
     port: 52014
@@ -126,12 +105,12 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇵🇹_9"
+  - name: "🇵🇹_6"
     type: vless
     server: "185.222.203.7"
     port: 52014
@@ -167,9 +146,6 @@ proxy-groups:
       - "🇵🇹_4"
       - "🇵🇹_5"
       - "🇵🇹_6"
-      - "🇵🇹_7"
-      - "🇵🇹_8"
-      - "🇵🇹_9"
 
 
   - name: "Load Balance"
@@ -184,9 +160,6 @@ proxy-groups:
       - "🇵🇹_4"
       - "🇵🇹_5"
       - "🇵🇹_6"
-      - "🇵🇹_7"
-      - "🇵🇹_8"
-      - "🇵🇹_9"
 
 rules:
   - MATCH,PROXY

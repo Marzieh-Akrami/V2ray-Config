@@ -69,12 +69,19 @@ proxies:
     udp: true
   - name: "🇮🇪_2"
     type: ss
+    server: "20.166.62.71"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "UKrAduaWojfwd8rT"
+    udp: true
+  - name: "🇮🇪_3"
+    type: ss
     server: "151.245.149.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇪_3"
+  - name: "🇮🇪_4"
     type: vmess
     server: "151.245.149.15"
     port: 11371
@@ -85,29 +92,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇮🇪_4"
-    type: vmess
-    server: "151.245.149.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
   - name: "🇮🇪_5"
-    type: vmess
-    server: "151.245.149.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇮🇪_6"
     type: vmess
     server: "149.34.243.244"
     port: 1270
@@ -118,9 +103,58 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇮🇪_6"
+    type: vmess
+    server: "151.245.149.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇮🇪_7"
+    type: vmess
+    server: "151.245.149.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+  - name: "🇮🇪_8"
+    type: vless
+    server: "aws23-5f99.ir-learn.com"
+    port: 443
+    uuid: "8ebb90ec-bc3e-4a67-b230-040cb9fd2229"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "aws23-5f99.ir-learn.com"
+    client-fingerprint: "chrome"
+    network: ws
+    ws-opts:
+      path: "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
+  - name: "🇮🇪_9"
     type: vless
     server: "151.245.149.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇮🇪_10"
+    type: vless
+    server: "151.245.149.16"
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
@@ -155,6 +189,9 @@ proxy-groups:
       - "🇮🇪_5"
       - "🇮🇪_6"
       - "🇮🇪_7"
+      - "🇮🇪_8"
+      - "🇮🇪_9"
+      - "🇮🇪_10"
 
 
   - name: "Load Balance"
@@ -170,6 +207,9 @@ proxy-groups:
       - "🇮🇪_5"
       - "🇮🇪_6"
       - "🇮🇪_7"
+      - "🇮🇪_8"
+      - "🇮🇪_9"
+      - "🇮🇪_10"
 
 rules:
   - MATCH,PROXY

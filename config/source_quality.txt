@@ -12,29 +12,29 @@
 
 # ── Top 26 ──
 # healthy  rate    live  exclusive  source
-  26/27     96.30%    27         0  https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt
-1223/1347   90.79%  1347        53  https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt
- 136/150    90.67%   150         0  https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
-1327/1496   88.70%  1490        16  https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt
-1579/1829   86.33%  1811       177  https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt
-3297/3841   85.84%  3772       559  https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate
-3277/3884   84.37%  3880       386  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
-  39/55     70.91%    54         1  https://raw.githubusercontent.com/HnCgs/HomayounConfigs/refs/heads/main/configs.txt
-   4/6      66.67%     6         1  https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
- 193/294    65.65%   278         0  https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
- 212/338    62.72%   322        21  https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
-  47/84     55.95%    84         7  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt
-   5/9      55.56%     9         1  https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt
-   1/2      50.00%     2         0  https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/cloudflare-base64.txt
-  60/147    40.82%   147        24  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
-   8/20     40.00%    19         7  https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
-1301/4377   29.72%  2948       131  https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt
-  15/61     24.59%    61        38  https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/speed_tested.txt
-   4/18     22.22%     9        14  https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
-2271/10295  22.06%  8171      3791  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
- 764/3691   20.70%  2931      1330  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt
-  39/280    13.93%   275       168  https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix
-  22/258     8.53%   137         0  https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html
-1188/21434   5.54% 21415     19774  https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless
+   8/9      88.89%     9         0  https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+ 962/1098   87.61%  1098        20  https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs_tested.txt
+ 129/150    86.00%   150         0  https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt
+1163/1363   85.33%  1362         9  https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/base64.txt
+3276/3841   85.29%  3756      1393  https://raw.githubusercontent.com/v2FreeHub/v2hub-configs/refs/heads/main/Sub-AutoUpdate
+  22/26     84.62%    26         0  https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt
+3175/3930   80.79%  3920       479  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs.txt
+  41/54     75.93%    54         9  https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt
+ 178/253    70.36%   243         0  https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+ 200/294    68.03%   284         9  https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
+  29/57     50.88%    55         0  https://raw.githubusercontent.com/HnCgs/HomayounConfigs/refs/heads/main/configs.txt
+  42/98     42.86%    98         4  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt
+   4/10     40.00%    10         1  https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt
+  37/100    37.00%    98        35  https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/speed_tested.txt
+   1/3      33.33%     3         0  https://raw.githubusercontent.com/iampedii/whitedns-sub/refs/heads/main/cloudflare-base64.txt
+  50/159    31.45%   159        38  https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
+   6/20     30.00%    12         1  https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
+ 938/3475   26.99%  3419        13  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt
+  69/308    22.40%   183         0  https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_Sub.txt
+   3/14     21.43%     7         9  https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt
+2225/10452  21.29%  8301      4918  https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
+  32/282    11.35%   278       163  https://raw.githubusercontent.com/itsyebekhe/PSG/main/subscriptions/xray/mix
+  26/258    10.08%   135         0  https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/refs/heads/main/mix/sub.html
+1171/21494   5.45% 21465     19732  https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless
    1/84      1.19%    46        54  https://raw.githubusercontent.com/ShadowException/VPN/refs/heads/main/configs/VPN-cat
    0/6       0.00%     2         6  https://raw.githubusercontent.com/prominbro/sub/refs/heads/main/212.txt

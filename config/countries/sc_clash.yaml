@@ -76,6 +76,20 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇸🇨_2"
     type: vless
+    server: "196.242.3.52"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "da1c91t.es2.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇨_3"
+    type: vless
     server: "199.19.77.70"
     port: 443
     uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
@@ -83,7 +97,20 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "da1c91t.es2.hopnode.icu"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇨_4"
+    type: vless
+    server: "109.66.98.32"
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "da1c91t.es2.hopnode.icu"
     reality-opts:
       public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
       short-id: "495b02e4ce9bacd3"
@@ -106,6 +133,8 @@ proxy-groups:
     proxies:
       - "🇸🇨_1"
       - "🇸🇨_2"
+      - "🇸🇨_3"
+      - "🇸🇨_4"
 
 
   - name: "Load Balance"
@@ -116,6 +145,8 @@ proxy-groups:
     proxies:
       - "🇸🇨_1"
       - "🇸🇨_2"
+      - "🇸🇨_3"
+      - "🇸🇨_4"
 
 rules:
   - MATCH,PROXY

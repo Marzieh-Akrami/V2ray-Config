@@ -62,25 +62,29 @@ dns:
 proxies:
   - name: "🇹🇼_1"
     type: ss
-    server: "136.176.200.18"
+    server: "136.176.200.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇹🇼_2"
     type: ss
-    server: "136.176.200.9"
+    server: "136.176.200.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇹🇼_3"
-    type: ss
-    server: "136.176.200.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    type: vmess
+    server: "136.176.200.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇹🇼_4"
     type: vmess
     server: "136.176.200.8"
@@ -94,17 +98,6 @@ proxies:
     servername: "xmfhlpy.com"
   - name: "🇹🇼_5"
     type: vmess
-    server: "136.176.200.17"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: "xmfhlpy.com"
-  - name: "🇹🇼_6"
-    type: vmess
     server: "136.176.200.15"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -114,7 +107,40 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
+  - name: "🇹🇼_6"
+    type: vmess
+    server: "136.176.200.17"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "xmfhlpy.com"
   - name: "🇹🇼_7"
+    type: trojan
+    server: "zhilegelian444.bpca2026.top"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "zhilegelian444.bpca2026.top"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇹🇼_8"
+    type: vless
+    server: "tw4.mtf.llc"
+    port: 443
+    uuid: "8d351be1-e2af-4d0d-84d2-0238b5c3382b"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cht.com.tw"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "bpJtQPN7e5Umx2n5syvDiZNsS6ZFP51fI-jYV60OnWU"
+      short-id: "77a925f36d18c642"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇼_9"
     type: vless
     server: "136.176.200.7"
     port: 52014
@@ -127,6 +153,20 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+    flow: "xtls-rprx-vision"
+  - name: "🇹🇼_10"
+    type: vless
+    server: "154.9.247.40"
+    port: 443
+    uuid: "3963f2bd-4aea-4461-b8e5-d485c76de9ce"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I"
+      short-id: "67e88077ab331caa"
     flow: "xtls-rprx-vision"
 
 proxy-groups:
@@ -151,6 +191,9 @@ proxy-groups:
       - "🇹🇼_5"
       - "🇹🇼_6"
       - "🇹🇼_7"
+      - "🇹🇼_8"
+      - "🇹🇼_9"
+      - "🇹🇼_10"
 
 
   - name: "Load Balance"
@@ -166,6 +209,9 @@ proxy-groups:
       - "🇹🇼_5"
       - "🇹🇼_6"
       - "🇹🇼_7"
+      - "🇹🇼_8"
+      - "🇹🇼_9"
+      - "🇹🇼_10"
 
 rules:
   - MATCH,PROXY

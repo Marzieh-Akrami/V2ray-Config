@@ -65,7 +65,7 @@ proxies:
     server: "130.49.189.158"
     port: 43558
     cipher: "chacha20-ietf-poly1305"
-    password: "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4="
+    password: "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
     udp: true
   - name: "🇦🇱_2"
     type: ss
@@ -79,63 +79,35 @@ proxies:
     server: "130.49.189.158"
     port: 43558
     cipher: "chacha20-ietf-poly1305"
-    password: "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+    password: "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     udp: true
   - name: "🇦🇱_4"
     type: ss
     server: "130.49.189.158"
     port: 43558
     cipher: "chacha20-ietf-poly1305"
-    password: "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+    password: "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
     udp: true
   - name: "🇦🇱_5"
     type: ss
     server: "130.49.189.158"
     port: 43558
     cipher: "chacha20-ietf-poly1305"
-    password: "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+    password: "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
     udp: true
   - name: "🇦🇱_6"
     type: ss
     server: "130.49.189.158"
     port: 43558
     cipher: "chacha20-ietf-poly1305"
-    password: "PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs="
+    password: "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
     udp: true
   - name: "🇦🇱_7"
     type: ss
     server: "130.49.189.158"
     port: 43558
     cipher: "chacha20-ietf-poly1305"
-    password: "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    udp: true
-  - name: "🇦🇱_8"
-    type: ss
-    server: "130.49.189.158"
-    port: 43558
-    cipher: "chacha20-ietf-poly1305"
-    password: "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
-    udp: true
-  - name: "🇦🇱_9"
-    type: ss
-    server: "130.49.189.158"
-    port: 43558
-    cipher: "chacha20-ietf-poly1305"
-    password: "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
-    udp: true
-  - name: "🇦🇱_10"
-    type: ss
-    server: "130.49.189.158"
-    port: 43558
-    cipher: "chacha20-ietf-poly1305"
-    password: "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
-    udp: true
-  - name: "🇦🇱_11"
-    type: ss
-    server: "130.49.189.158"
-    port: 43558
-    cipher: "chacha20-ietf-poly1305"
-    password: "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
+    password: "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4="
     udp: true
 
 proxy-groups:
@@ -160,10 +132,6 @@ proxy-groups:
       - "🇦🇱_5"
       - "🇦🇱_6"
       - "🇦🇱_7"
-      - "🇦🇱_8"
-      - "🇦🇱_9"
-      - "🇦🇱_10"
-      - "🇦🇱_11"
 
 
   - name: "Load Balance"
@@ -179,10 +147,6 @@ proxy-groups:
       - "🇦🇱_5"
       - "🇦🇱_6"
       - "🇦🇱_7"
-      - "🇦🇱_8"
-      - "🇦🇱_9"
-      - "🇦🇱_10"
-      - "🇦🇱_11"
 
 rules:
   - MATCH,PROXY

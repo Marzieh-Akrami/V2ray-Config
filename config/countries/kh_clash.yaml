@@ -69,29 +69,22 @@ proxies:
     udp: true
   - name: "🇰🇭_2"
     type: ss
-    server: "164.37.216.9"
+    server: "164.37.216.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇰🇭_3"
     type: ss
-    server: "164.37.216.18"
+    server: "164.37.216.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇰🇭_4"
-    type: ss
-    server: "164.37.216.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇰🇭_5"
     type: vmess
-    server: "164.37.216.17"
-    port: 1270
+    server: "164.37.216.15"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -99,7 +92,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: "xmfhlpy.com"
-  - name: "🇰🇭_6"
+  - name: "🇰🇭_5"
     type: vless
     server: "164.37.216.16"
     port: 52014
@@ -113,7 +106,7 @@ proxies:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
     flow: "xtls-rprx-vision"
-  - name: "🇰🇭_7"
+  - name: "🇰🇭_6"
     type: vless
     server: "164.37.216.7"
     port: 52014
@@ -149,7 +142,6 @@ proxy-groups:
       - "🇰🇭_4"
       - "🇰🇭_5"
       - "🇰🇭_6"
-      - "🇰🇭_7"
 
 
   - name: "Load Balance"
@@ -164,7 +156,6 @@ proxy-groups:
       - "🇰🇭_4"
       - "🇰🇭_5"
       - "🇰🇭_6"
-      - "🇰🇭_7"
 
 rules:
   - MATCH,PROXY

@@ -67,6 +67,60 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "wVLeGJNfDXwqQflLCSryq2"
     udp: true
+  - name: "🇷🇺_2"
+    type: vless
+    server: "176.108.251.220"
+    port: 9443
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.io.ozone.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
+      short-id: ""
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_3"
+    type: vless
+    server: "81.163.22.114"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "oecxdhvdfbmwptoldi.fcloudservices.lat"
+    client-fingerprint: "ios"
+  - name: "🇷🇺_4"
+    type: vless
+    server: "91.132.190.191"
+    port: 443
+    uuid: "86fc90d5-67de-46cb-b1b9-c98067c80df9"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "www.wildberries.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
+      short-id: "793396d68d218397"
+    flow: "xtls-rprx-vision"
+  - name: "🇷🇺_5"
+    type: vless
+    server: "187.52.41.236"
+    port: 19478
+    uuid: "c7e6ab00-89dd-48b5-acf0-759eb3ade519"
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: "m.vk.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "yTp9bUl9Y7NPqJWS8cLP4lhmvHw4XcILWQg9F0ZbBwE"
+      short-id: "c4e81a2b7d90f13e"
+    network: grpc
+    grpc-opts:
+      grpc-service-name: "MediaStreamService"
 
 proxy-groups:
   - name: "PROXY"
@@ -84,6 +138,10 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇷🇺_1"
+      - "🇷🇺_2"
+      - "🇷🇺_3"
+      - "🇷🇺_4"
+      - "🇷🇺_5"
 
 
   - name: "Load Balance"
@@ -93,6 +151,10 @@ proxy-groups:
     interval: 300
     proxies:
       - "🇷🇺_1"
+      - "🇷🇺_2"
+      - "🇷🇺_3"
+      - "🇷🇺_4"
+      - "🇷🇺_5"
 
 rules:
   - MATCH,PROXY
